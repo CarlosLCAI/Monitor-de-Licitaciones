@@ -955,7 +955,7 @@
   },
   {
     "folder_id": "23707/2026",
-    "estado": "ADJ",
+    "estado": "RES",
     "titulo": "Redacción de Proyecto, Dirección de Obra, Coordinación de Seguridad y Salud, Topográfico para Acondicionamiento Ambiental y Recreativo en el Entorno de la Ermita San Miguel de Torremolinos, Programa de Ayuda a Inversiones (PAI), cofinanciado por la Unión Europea – Fondo Europeo de Desarrollo Regional (FEDER) en el Marco del Programa operativo Plurirregional de España POPE 2021-2027.",
     "updated": "2026-07-29T16:02:20.333+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mTUc%2BL8kRqNSYrkJkLlFdw%3D%3D",
@@ -983,10 +983,10 @@
       "fecha_analisis": "2026-07-30T05:54:11.123315+00:00"
     },
     "fecha_captura": "2026-07-30",
-    "estado_anterior": "EV",
-    "resultado": "adjudicada",
-    "estado_cambiado_el": "2026-11-06",
-    "estado_updated": "2026-11-06T15:18:07.545+01:00",
+    "estado_anterior": "ADJ",
+    "resultado": "formalizada",
+    "estado_cambiado_el": "2026-11-29",
+    "estado_updated": "2026-11-27T23:02:09.109+01:00",
     "docs_adicionales": [
       {
         "nombre": "Modelo Declaracion Responsable con declaracion PYME.docx",

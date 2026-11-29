@@ -12355,5 +12355,42 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-11-28"
+  },
+  {
+    "folder_id": "2026CONTRA000099",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "La realización de los trabajos de Redacción de Proyecto, Dirección Facultativa y Coordinación de Seguridad y Salud de las obras de restauración y puesta en valor del paraje Nacimiento de la Villa de Antequera.\r\n",
+    "updated": "2026-11-27T23:13:08.748+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SxAcSsd%2B7LdJ8Trn0ZPzLw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71242000",
+      "71247000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pjmPeZ%2BXjNYXCBPE/JWg%2BmsM3HrEnUXcHL11Psf%2BJenwp8Hp8Y0r0W1ema7ygRuhGrSB4dRuSpYRGyFPTHpR4WJ/IlL97GYsp3tXP00PK9D6CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Y%2BHSAaYSexO9pM4HsiZ/U1US%2BrnnprKZP6ydakl6%2BqPj39YI4RVEqm19j9loN8PmOLIaaPKTgtzk3TKvnRSA8jvTeSi76IwIyaHrCJbGmM6HAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [
+      {
+        "nombre": "espd-request.xml",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5hPfAbgKrbM8/rsTma9Sc8ZOXtavyhQ9OpnBLrn4JhUZmOiYesXlWPXdoqqE5Oim3qanBxJPWeThsjCwHL37L0mYLoaMQo1dzbKJMlA3zAPfdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "nombre": "espd-request.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1VycsAYBSlGCNBJvKq/nND%2BHJ7TqA1gm/eFV3OVZS2LTo1dfzl1jK/DTvnbhJ2FHHPwJ/de3Vk75szuNjAiF5K0nY4FGV31ZhKKc/EeI4KYC1/zDIE0Kw/PWNnLS0Z0z"
+      }
+    ],
+    "organo": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
+    "importe": "156718.59",
+    "importe_num": 156718.59,
+    "fecha_limite": "2026-12-14",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-11-29"
   }
 ]
