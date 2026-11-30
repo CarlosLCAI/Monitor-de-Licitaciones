@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "folder_id": "V-10/26-03",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de control y vigilancia del proyecto de mejora del Ramal de Guardamar del Segura. Renovación hms 75,3 a 87,6 (AC/Guardamar del Segura). Cofinanciado por el Fondo Europeo de Desarrollo Regional en el Marco del Programa Operativo Plurirregional de España FEDER 2021-2027",
+    "updated": "2026-11-29T12:56:42.827+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a2xy4mqQvz2Izo3LHNPGcQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71520000",
+      "71311100",
+      "71530000",
+      "71540000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YmN42k6YIoWP%2BWmIUrxwmfkNiM6/sy2usKFVHp%2B1ZNHZ7NpwlLJEHm1m/uUCykoRh7eo%2B2VUNnipMd5Gt/M7pfFgD7wqmd4%2BZaTXzje9dhlt/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XRA27PlKmc70D%2BFDPTkM/orytnpIh6V5ZTpfH/0tPJbU3nQrINelw7ahBGh7AwgT5NS%2Bl7Pn/1xn2EBqn0oXaRVfiI9K1L7Zk6t4BbZrWOnfdyQgZAdTm3EfcUAC7CJ6",
+    "docs_adicionales": [],
+    "organo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+    "importe": "175827.82",
+    "importe_num": 193410.6,
+    "fecha_limite": "2027-01-12",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles"
+  },
+  {
+    "folder_id": "V-10/26-02",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de dirección, control y vigilancia de la obras correspondientes al Proyecto de renovación de la red de Vistabella. mejora del abastecimiento a Benejúzar (AC/Varios), cofinanciado por el Fondo Europeo de Desarrollo Regional en el Marco del Programa Operativo Plurirregional de España FEDER 2021-2027.",
+    "updated": "2026-11-29T11:56:51.610+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1g2%2FKBErx9%2FE6P%2FuLemXRw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71520000",
+      "71540000",
+      "71530000",
+      "71311100"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z%2B6zc2CxjvGoOCKHLGKWQfJbqDC8xjKocduIQq/VYJozoQf3VEPd3YoTzSsfNMQq1rhW8epBJMmqFsDHN6lvaJyBdt23tvSz/UnG4HwJssoC1/zDIE0Kw/PWNnLS0Z0z",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SLEdQSZaIdjRbvvup4MNUM4ZyHlgds/kOPdbnxoZJNF4KRyQhbraVWjuWVGzyX8TOs7hwXTRCaFC54xBpbXogKnz4x0ChLtacQXm7auDEZ6HAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [],
+    "organo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
+    "importe": "199024.35",
+    "importe_num": 218926.79,
+    "fecha_limite": "2027-01-12",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles"
+  }
+]

@@ -1,62 +1,51 @@
 [
   {
-    "folder_id": "2026CONTRA000099",
+    "folder_id": "AYAL-2026000234",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "La realización de los trabajos de Redacción de Proyecto, Dirección Facultativa y Coordinación de Seguridad y Salud de las obras de restauración y puesta en valor del paraje Nacimiento de la Villa de Antequera.\r\n",
-    "updated": "2026-11-27T23:13:08.748+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SxAcSsd%2B7LdJ8Trn0ZPzLw%3D%3D",
-    "es_andalucia": true,
-    "cpv_match": true,
-    "cpv_codes": [
-      "71242000",
-      "71247000"
-    ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pjmPeZ%2BXjNYXCBPE/JWg%2BmsM3HrEnUXcHL11Psf%2BJenwp8Hp8Y0r0W1ema7ygRuhGrSB4dRuSpYRGyFPTHpR4WJ/IlL97GYsp3tXP00PK9D6CYyL7SIrUOBFfNf52ZqA",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Y%2BHSAaYSexO9pM4HsiZ/U1US%2BrnnprKZP6ydakl6%2BqPj39YI4RVEqm19j9loN8PmOLIaaPKTgtzk3TKvnRSA8jvTeSi76IwIyaHrCJbGmM6HAj0WEJrB5sP7amrh2jBD",
-    "docs_adicionales": [
-      {
-        "nombre": "espd-request.xml",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5hPfAbgKrbM8/rsTma9Sc8ZOXtavyhQ9OpnBLrn4JhUZmOiYesXlWPXdoqqE5Oim3qanBxJPWeThsjCwHL37L0mYLoaMQo1dzbKJMlA3zAPfdyQgZAdTm3EfcUAC7CJ6"
-      },
-      {
-        "nombre": "espd-request.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1VycsAYBSlGCNBJvKq/nND%2BHJ7TqA1gm/eFV3OVZS2LTo1dfzl1jK/DTvnbhJ2FHHPwJ/de3Vk75szuNjAiF5K0nY4FGV31ZhKKc/EeI4KYC1/zDIE0Kw/PWNnLS0Z0z"
-      }
-    ],
-    "organo": "Teniente de Alcalde de Contratación del Ayuntamiento de Antequera",
-    "importe": "156718.59",
-    "importe_num": 156718.59,
-    "fecha_limite": "2026-12-14",
-    "tipo_contrato": "2",
-    "tipo_contrato_match": true,
-    "procedimiento": "1",
-    "procedimiento_match": true,
-    "importe_match": true,
-    "fuente": "perfiles"
-  },
-  {
-    "folder_id": "742/2026",
-    "estado": "PUB",
-    "resultado": null,
-    "titulo": "Contrato de servicios de direccion de obra Reparaciones en cementerio municipal y Refuerzo mediante pilotes de un talud",
-    "updated": "2026-11-27T20:59:38.731+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4cDsBTsz8g1rSd8H4b2soA%3D%3D",
+    "titulo": "servicios para la Redacción de Proyecto de Ejecución y Dirección de Obra de Espacio Dotacional Público en Antiguo Solar de Correos y Urbanización de su Entorno (Almería)",
+    "updated": "2026-11-29T13:11:50.616+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZQaXKabRuUTmnwcj%2BxbdTg%3D%3D",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
       "71000000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AoSuaAKlgMlD4S9pK%2B8pqAobaSlMl/0VSEk0IoEoV1HKCFz6ze%2B43dy/7lxZIBv07lWYXk5KgPF6ILbqljjdeMMkdK4ucSz4Q2sO28DpyAD3GVhXrFFqN7yFncy7YfRK",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ptclmQux/h1Z2fofEVJhDgUqCdJv9oo/HlIjsooRv8QnifxFHiwyeYX8hYQ5K1yZd0Z12IuSa2f23qIA/bgoC3g7JZtAGWI%2BbogoOiMorpSCx2e6p7hqtlp2aFupgHMr",
-    "docs_adicionales": [],
-    "organo": "Alcaldía del Ayuntamiento de Jimena",
-    "importe": "6573.96",
-    "importe_num": 6573.96,
-    "fecha_limite": "2026-12-14",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ab%2B8Mp%2BBS3Adgunz3Tpf5xgzumWPqOLeVGp5cabWl8X0fRwiMqpkhMD0qhNQyBHGpaUsdTAc2quwtaJV4em0xIT/q3UB%2BPfPurdrwxMcVEg//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=S4Vi5H37N7otQd3P8nyzXdIlBvyok2K5ltbE7X3nzZo1CoAPj0guuvFi7ew2krn/DpGmDYQDwA8TiVEM2zpHezFmKN5bICLsnRkQ88J6utF45ClyWkoJ44mKM70IFcOu",
+    "docs_adicionales": [
+      {
+        "nombre": "informe tecnico criterios.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yMp6h3aBXBDBpe7d4VkfNN8BUyVSIhC87iccHKjuLL4XHRfAzoYWCWdm4gsxNIYZVJf5922g1miNBp4wNg5rw6EV9qVmCgC31d07in0KuHBt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "nombre": "Certificado acuerdo Proyecto Solar Correos.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rWKwxkPweB4Kr0aUJuTzh2xoAQ0fRsinKYc54gdyZmyP/U5y2%2BwibDZPxPSxU9z8sQ84kr27%2BtSmkWdFrGvwR9f09oE/Dtq1WSGiB44fhcXDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "nombre": "informe necesidad.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=S66w0IGm1Q873%2BXgoqHm8VH92tzBoznM9ZnyJVXGcwQ%2BXjUCAFid/Rpkuz5lNP51iswg%2Bhwd2kemrb2131sEG57QMPQOFmm8aJAD5zGW/1BJOVDbGCDM%2BMigrvuVS7Rv"
+      },
+      {
+        "nombre": "DEUC.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IXkQu8Qs7og3ARiGokDGaRvBMpIY4dAFWxF5/03Y/b1MicxlTc8SPE7pePd6thEaJImTsBdCKT5OtJeL6Uk7BHaoTry6WL5hb3f2BCBtTBX3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "nombre": "README.txt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TPiauPpJSnzwrx8Ti/3zG6dfaKb4PQDbtbX/O/Y8%2ByxDNzzp7t1QShBD6LPAgD2PpuugkZqwdFljtniGQrl1aflBL7oRBNnBjAn/D5Rb8wmCx2e6p7hqtlp2aFupgHMr"
+      },
+      {
+        "nombre": "DEUC.xml",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Xnm6Bpt25R1sKtarcKIkYuNyrHtsrpckgv9ld4fYzONJKSZgsRhZOA0AiLUm620y8Ts3%2B2lXssyaHEcmhGSmXI9/6GAdEp79QcNt7E1U9NLfdyQgZAdTm3EfcUAC7CJ6"
+      }
+    ],
+    "organo": "Comisión Ejecutiva de la Gerencia Municipal de Urbanismo del Ayuntamiento de Almería",
+    "importe": "307487.2",
+    "importe_num": 307487.2,
+    "fecha_limite": "2026-12-28",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
-    "procedimiento": "9",
+    "procedimiento": "1",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles"
