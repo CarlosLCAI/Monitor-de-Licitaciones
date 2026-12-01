@@ -1,60 +1,111 @@
 [
   {
-    "folder_id": "V-10/26-03",
+    "folder_id": "2026/00088S",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "Servicio de control y vigilancia del proyecto de mejora del Ramal de Guardamar del Segura. Renovación hms 75,3 a 87,6 (AC/Guardamar del Segura). Cofinanciado por el Fondo Europeo de Desarrollo Regional en el Marco del Programa Operativo Plurirregional de España FEDER 2021-2027",
-    "updated": "2026-11-29T12:56:42.827+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a2xy4mqQvz2Izo3LHNPGcQ%3D%3D",
+    "titulo": "La presente licitación tiene por objeto la contratación con una Empresa externa en los diferentes lotes en los que se divide el contrato para ejecutar varios mantenimientos en las instalaciones del CRMF Imserso San Fernando, de acuerdo con el Pliego de Prescripciones Técnicas.",
+    "updated": "2026-11-30T19:55:35.630+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GDVhNnSNI%2FGGCFcHcNGIlQ%3D%3D",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
-      "71520000",
-      "71311100",
-      "71530000",
-      "71540000"
+      "50000000",
+      "45259000",
+      "50000000",
+      "50413200",
+      "50800000",
+      "50700000",
+      "50411000",
+      "50000000",
+      "50800000",
+      "50532400",
+      "50750000",
+      "50000000",
+      "90733000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YmN42k6YIoWP%2BWmIUrxwmfkNiM6/sy2usKFVHp%2B1ZNHZ7NpwlLJEHm1m/uUCykoRh7eo%2B2VUNnipMd5Gt/M7pfFgD7wqmd4%2BZaTXzje9dhlt/o8fNevwsujgRzaBbugn",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XRA27PlKmc70D%2BFDPTkM/orytnpIh6V5ZTpfH/0tPJbU3nQrINelw7ahBGh7AwgT5NS%2Bl7Pn/1xn2EBqn0oXaRVfiI9K1L7Zk6t4BbZrWOnfdyQgZAdTm3EfcUAC7CJ6",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=D%2B4AeYs0rEiC2EH6l2Er6rWtRFm09JKAX7xJeU/oJVjze28NHKE1aIImZ1q1XmSJpXVp1fYQ%2B8CY2eMNwzCGd2OHr1VBokjgRWwvnRHCGeFJOVDbGCDM%2BMigrvuVS7Rv",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=G6TtM3zlVLh4iBt0rco2IwOu4Cv32KHtRtgCO2Z2lsTcy4qf2eSFXIOjVn4XU/C8%2BTxrzc6WljPwyngEuo55/wjILiPbCNpVT%2B6O3KUUnqL3GVhXrFFqN7yFncy7YfRK",
     "docs_adicionales": [],
-    "organo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
-    "importe": "175827.82",
-    "importe_num": 193410.6,
-    "fecha_limite": "2027-01-12",
+    "organo": "Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz",
+    "importe": "139302.52",
+    "importe_num": 139302.52,
+    "fecha_limite": "2026-12-15",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
-    "procedimiento": "1",
+    "procedimiento": "9",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles"
   },
   {
-    "folder_id": "V-10/26-02",
+    "folder_id": "2026GpE00011",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "Servicio de dirección, control y vigilancia de la obras correspondientes al Proyecto de renovación de la red de Vistabella. mejora del abastecimiento a Benejúzar (AC/Varios), cofinanciado por el Fondo Europeo de Desarrollo Regional en el Marco del Programa Operativo Plurirregional de España FEDER 2021-2027.",
-    "updated": "2026-11-29T11:56:51.610+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1g2%2FKBErx9%2FE6P%2FuLemXRw%3D%3D",
+    "titulo": "servicio de recogida de basuras",
+    "updated": "2026-11-30T13:24:36.327+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KaioNOXTNAh4zIRvjBVCSw%3D%3D",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
-      "71520000",
-      "71540000",
-      "71530000",
-      "71311100"
+      "90513000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z%2B6zc2CxjvGoOCKHLGKWQfJbqDC8xjKocduIQq/VYJozoQf3VEPd3YoTzSsfNMQq1rhW8epBJMmqFsDHN6lvaJyBdt23tvSz/UnG4HwJssoC1/zDIE0Kw/PWNnLS0Z0z",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SLEdQSZaIdjRbvvup4MNUM4ZyHlgds/kOPdbnxoZJNF4KRyQhbraVWjuWVGzyX8TOs7hwXTRCaFC54xBpbXogKnz4x0ChLtacQXm7auDEZ6HAj0WEJrB5sP7amrh2jBD",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CpD4apuPbXofAZhVTifX/EHfZ3MZdpjCw9uZ/bvBMEwDvAD7/fAxYgMKzMQFuHcvgDbVupP3kaZ4DCnQhd0jOwrnqBrVm5xeFwTUw5dFSu1t/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=PLg3FBjgDYzuveG1CZn%2Bpgsre7l4mzxtmPmRf0zr8hFvMw3Mj%2Bp2gKn75qK5CSIshgPZcyPFve5hFtqCz4koVRk1emXPYzppHO4cpjo%2BAwHVTD3T98KC0nSgQFM0q%2B5s",
     "docs_adicionales": [],
-    "organo": "Comité Ejecutivo de la Mancomunidad de los Canales del Taibilla",
-    "importe": "199024.35",
-    "importe_num": 218926.79,
-    "fecha_limite": "2027-01-12",
+    "organo": "Dirección del Centro Penitenciario Puerto I",
+    "importe": "76224.6",
+    "importe_num": 76224.6,
+    "fecha_limite": "2026-12-15",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
-    "procedimiento": "1",
+    "procedimiento": "9",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles"
+  },
+  {
+    "folder_id": "CONTR 2026 0000370263",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "d.o, css, responsab contrato obra accesibilidad 10 vp c/ marin, 12 (al0979)",
+    "updated": "2026-11-30T12:42:37.683+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040002",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447726",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447725",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO EDITABLES.ODT",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447737"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447738"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447739"
+      },
+      {
+        "nombre": "Memoria justificativa inicio expte contratacion.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447736"
+      }
+    ],
+    "organo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+    "importe": "4800.00",
+    "importe_num": 4800.0,
+    "fecha_limite": "2027-01-08",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "SERVICIOS DIRECCIÓN DE OBRA, COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE OBRA Y RESPONSABLE DEL CONTRATO OBRAS DE ADECUACIÓN EN MATERIA DE ACCESIBILIDAD Y ACTUACIONES DE MEJORA Y MANTENIMIENTO DE EDIFICIO DE 10 VP CALLE MARÍN, 12 ALMERÍA (AL-0979).",
+    "junta_consultado": "2026-12-01"
   }
 ]

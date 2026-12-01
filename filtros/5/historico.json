@@ -1373,7 +1373,7 @@
   },
   {
     "folder_id": "P4104500F-2026/000369-PEA",
-    "estado": "ADJ",
+    "estado": "RES",
     "titulo": "Servicios de instalación y mantenimiento de electricidad general en el alumbrado público y en los edificios municipales así como la intervención en los actos públicos del municipio, siempre en lo referente a instalaciones eléctricas",
     "updated": "2026-09-29T10:25:00.208+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aKLPm8xvl8uzz8fXU2i3eQ%3D%3D",
@@ -1398,10 +1398,10 @@
       "fecha_analisis": "2026-09-30T10:02:50.207619+00:00"
     },
     "fecha_captura": "2026-09-30",
-    "estado_anterior": "PUB",
-    "resultado": "adjudicada",
-    "estado_cambiado_el": "2026-11-06",
-    "estado_updated": "2026-11-05T13:35:39.721+01:00"
+    "estado_anterior": "ADJ",
+    "resultado": "formalizada",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T12:17:04.840+01:00"
   },
   {
     "folder_id": "SDA33/2026",
@@ -3668,8 +3668,8 @@
   },
   {
     "folder_id": "SC 118/2026",
-    "estado": "ADJ",
-    "resultado": "adjudicada",
+    "estado": "RES",
+    "resultado": "formalizada",
     "titulo": "Servicio integral de producción técnica de sonido, iluminación y medios auxiliares para los eventos de Navidad 2026-2027.",
     "updated": "2026-10-09T12:31:19.883+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zwgVHTqZjqAeIBJRHQiPkQ%3D%3D",
@@ -3691,9 +3691,9 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fecha_captura": "2026-10-10",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-27",
-    "estado_updated": "2026-11-26T14:09:57.393+01:00",
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T14:16:56.025+01:00",
     "docs_adicionales": [
       {
         "nombre": "ANEXOS SC 118-26.docx",
@@ -3890,7 +3890,7 @@
   },
   {
     "folder_id": "Exp 03/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio de retirada, carga, transporte, y tratamiento de lixiviados generados en el Centro de Gestión de Residuos de Lorca (Murcia), conforme a las características que figuran en el presente Pliego y en el de Prescripciones Técnicas.",
     "updated": "2026-10-10T13:57:17.530+02:00",
@@ -3922,7 +3922,10 @@
         "nombre": "03 CCP Anexos.docx",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Rahdi/CnmpekNPvdMu7XVwRLhrqfdX9mjCJ27uydqamX4%2BIbv7klnCSJew2hMb6GWL4Y3iJch89q4heI45ACPhhBHMrldIdJs%2BXuqi/%2BKRv6CYyL7SIrUOBFfNf52ZqA"
       }
-    ]
+    ],
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T16:13:31.259+01:00"
   },
   {
     "folder_id": "5100075094 - MOT Rebarbado comp. motor",
@@ -5937,7 +5940,7 @@
   },
   {
     "folder_id": "033_2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de una Contract Research Organization (CRO)",
     "updated": "2026-10-20T09:36:38.422+02:00",
@@ -5947,7 +5950,7 @@
     "cpv_codes": [
       "73200000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5%2BT805YeJhhUTwhGgqzhJdTPvgYpT7S98Rv6WRlJgBbrdMSCmgL%2Bi5xirUsf259//53Yd%2BSGgave3m3S8hl0NBcVwsa6kD811/Ui9OspXsA//q7NB2iMZvNyf0xrJmjt",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RFapTf5fosrpVWopojgk8XM6OSzyniILAw10fMHD/cDeTaiKkg5JxIjU0%2BVbk96oY5GZNYAz7Krl9UOqOq2P%2BGuRUCmTpDhzIscLaUe1crNJOVDbGCDM%2BMigrvuVS7Rv",
     "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1VR3hOvsmzk2BkeZftdMtIysxiv0iu5ShiigGnU2FPpyQc9VZj9jiXn4JUIY3p8BQmc8JJsvr6XNe7%2BKtD67dKIxoAklf/XCJ2tF19Mnd4eCx2e6p7hqtlp2aFupgHMr",
     "docs_adicionales": [
       {
@@ -5969,7 +5972,11 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-10-21"
+    "fecha_captura": "2026-10-21",
+    "pliego_cambiado_el": "2026-12-01",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T14:28:48.764+01:00"
   },
   {
     "folder_id": "5187/2026",
@@ -6507,7 +6514,7 @@
   },
   {
     "folder_id": "2026/3764",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de servicios para la redacción de los proyectos de ejecución, dirección de obras y coordinación de seguridad y salud para las obras de reparación de infraestructuras urbanas en el Municipio de Loja. Contrato financiado con cargo a las ayudas de la AGE, a través del MPT, previstas en el art. 7 del RD-Ley 5/2026, de 17 de febrero. Financiación prevista 227.845,29 euros.  ",
     "updated": "2026-10-28T18:07:37.439+01:00",
@@ -6598,7 +6605,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-10-28"
+    "fecha_captura": "2026-10-28",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T19:47:10.098+01:00"
   },
   {
     "folder_id": "SE 368/26",
@@ -7454,8 +7464,8 @@
   },
   {
     "folder_id": "EMG 150-26",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Contratación de los servicios de transporte y gestión de residuos peligrosos, localizados en Jaén (Andalucía)",
     "updated": "2026-10-30T10:31:29.140+01:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qxgat1poOBTIGlsa0Wad%2Bw%3D%3D",
@@ -7489,9 +7499,9 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-10-30",
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-11-18",
-    "estado_updated": "2026-11-17T16:43:00.836+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T14:11:11.481+01:00"
   },
   {
     "folder_id": "TEC0007223",
@@ -8845,7 +8855,7 @@
   },
   {
     "folder_id": "V-09/26-11",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio de dirección, control y vigilancia de las obras correspondientes al Proyecto 06/26 de restauración de fachada del edificio de oficinas centrales de la MCT (MU/CARTAGENA).",
     "updated": "2026-11-05T13:12:34.874+01:00",
@@ -8872,7 +8882,10 @@
     "fecha_captura": "2026-11-06",
     "descartado": true,
     "descartado_fecha": "2026-11-19T08:30:54.172Z",
-    "descartado_por": "Luis Hens del Campo"
+    "descartado_por": "Luis Hens del Campo",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T14:42:14.345+01:00"
   },
   {
     "folder_id": "16026/2026",
@@ -9246,7 +9259,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000183724",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "mantenimiento mecanizado de infraestructuras preventvas incendios forestale",
     "updated": "2026-11-06T14:41:27.708+01:00",
@@ -9279,7 +9292,9 @@
     "fecha_captura": "2026-11-07",
     "fecha_limite_anterior": "2026-11-23",
     "fecha_limite_cambiada_el": "2026-11-24",
-    "estado_updated": "2026-11-23T14:42:02.921+01:00"
+    "estado_updated": "2026-11-30T19:41:41.495+01:00",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01"
   },
   {
     "folder_id": "Servicios  4/2026",
@@ -13206,5 +13221,117 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-11-30"
+  },
+  {
+    "folder_id": "2026/00088S",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "La presente licitación tiene por objeto la contratación con una Empresa externa en los diferentes lotes en los que se divide el contrato para ejecutar varios mantenimientos en las instalaciones del CRMF Imserso San Fernando, de acuerdo con el Pliego de Prescripciones Técnicas.",
+    "updated": "2026-11-30T19:55:35.630+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GDVhNnSNI%2FGGCFcHcNGIlQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "50000000",
+      "45259000",
+      "50000000",
+      "50413200",
+      "50800000",
+      "50700000",
+      "50411000",
+      "50000000",
+      "50800000",
+      "50532400",
+      "50750000",
+      "50000000",
+      "90733000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=D%2B4AeYs0rEiC2EH6l2Er6rWtRFm09JKAX7xJeU/oJVjze28NHKE1aIImZ1q1XmSJpXVp1fYQ%2B8CY2eMNwzCGd2OHr1VBokjgRWwvnRHCGeFJOVDbGCDM%2BMigrvuVS7Rv",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=G6TtM3zlVLh4iBt0rco2IwOu4Cv32KHtRtgCO2Z2lsTcy4qf2eSFXIOjVn4XU/C8%2BTxrzc6WljPwyngEuo55/wjILiPbCNpVT%2B6O3KUUnqL3GVhXrFFqN7yFncy7YfRK",
+    "docs_adicionales": [],
+    "organo": "Dirección Gerente del Centro de Recuperación de Personas con Discapacidad Física (IMSERSO) Cádiz",
+    "importe": "139302.52",
+    "importe_num": 139302.52,
+    "fecha_limite": "2026-12-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-01"
+  },
+  {
+    "folder_id": "2026GpE00011",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "servicio de recogida de basuras",
+    "updated": "2026-11-30T13:24:36.327+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KaioNOXTNAh4zIRvjBVCSw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "90513000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CpD4apuPbXofAZhVTifX/EHfZ3MZdpjCw9uZ/bvBMEwDvAD7/fAxYgMKzMQFuHcvgDbVupP3kaZ4DCnQhd0jOwrnqBrVm5xeFwTUw5dFSu1t/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=PLg3FBjgDYzuveG1CZn%2Bpgsre7l4mzxtmPmRf0zr8hFvMw3Mj%2Bp2gKn75qK5CSIshgPZcyPFve5hFtqCz4koVRk1emXPYzppHO4cpjo%2BAwHVTD3T98KC0nSgQFM0q%2B5s",
+    "docs_adicionales": [],
+    "organo": "Dirección del Centro Penitenciario Puerto I",
+    "importe": "76224.6",
+    "importe_num": 76224.6,
+    "fecha_limite": "2026-12-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-01"
+  },
+  {
+    "folder_id": "CONTR 2026 0000370263",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "d.o, css, responsab contrato obra accesibilidad 10 vp c/ marin, 12 (al0979)",
+    "updated": "2026-11-30T12:42:37.683+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040002",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447726",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447725",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO EDITABLES.ODT",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447737"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447738"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447739"
+      },
+      {
+        "nombre": "Memoria justificativa inicio expte contratacion.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/447736"
+      }
+    ],
+    "organo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+    "importe": "4800.00",
+    "importe_num": 4800.0,
+    "fecha_limite": "2027-01-08",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "SERVICIOS DIRECCIÓN DE OBRA, COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE OBRA Y RESPONSABLE DEL CONTRATO OBRAS DE ADECUACIÓN EN MATERIA DE ACCESIBILIDAD Y ACTUACIONES DE MEJORA Y MANTENIMIENTO DE EDIFICIO DE 10 VP CALLE MARÍN, 12 ALMERÍA (AL-0979).",
+    "junta_consultado": "2026-12-01",
+    "fecha_captura": "2026-12-01"
   }
 ]

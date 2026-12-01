@@ -419,7 +419,7 @@
   },
   {
     "folder_id": "4372/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de servicios de dirección y coordinación de seguridad y salud de las obras de construcción de un Puente sobre el Río Pereilas T.M. Coín, financiado con cargo a las ayudas de la Administración General del Estado, a través del Ministerio de Política Territorial Y Memoria Democrática, Previstas en el artículo 7 del Real Decreto-Ley 5/2026, de 17 de febrero.",
     "updated": "2026-10-16T12:50:56.931+02:00",
@@ -472,7 +472,10 @@
         "nombre": "Documento 2__- Planos.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FXYHpWx6xs4Zbg7I7YQZC2/YNwnrAmSbfWN7zZz836KXC4ploPXmYK0hKjOsMajXxMCtv2fQ1Ov1WbkxA4Ded6PUsgJOrs8ke93dQ6p0wzNt/o8fNevwsujgRzaBbugn"
       }
-    ]
+    ],
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T13:28:21.709+01:00"
   },
   {
     "folder_id": "1/2026",

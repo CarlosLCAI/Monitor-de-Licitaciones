@@ -184,8 +184,8 @@
   },
   {
     "folder_id": "17300/2026",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Redacción de Proyecto Básico y de Ejecución, Estudio de Seguridad y Salud, Dirección de Obra y Coordinación de Seguridad y Salud para las obras de medidas de ahorro energético recogidas en el Plan Director de eficiencia energética del conjunto de edificios municipales de Mairena del Aljarafe.",
     "updated": "2026-10-05T09:24:49.370+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MxUNmADdwXd70UvEyYJSGw%3D%3D",
@@ -212,14 +212,6 @@
     "fecha_captura": "2026-10-07",
     "docs_adicionales": [
       {
-        "nombre": "Memoria justificativa Rectificada.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AWsmtDKHDuGYRFlWy9kYxP/xGPTKdPe/qu8s0OIBDkliyWRJJ38PIEIzJ2ix9VrJf0mweowZrnGQXN%2BTZh%2B%2Bld1DjmlmV50y1KAhYdrf2kPDdQD9RyhUmzT4jZ2In4zL"
-      },
-      {
-        "nombre": "Anexo II.odt",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/BVoTciG7JmlepoO4PMBuTriHFFaX4IDB2jbAxxWjmOJQnRubJLw3sRwKKMFYTRJwWy4vNMkx9ttG3yVOHfd/vVqKTPxV43fIrbPdI11sa73GVhXrFFqN7yFncy7YfRK"
-      },
-      {
         "nombre": "PLIEGO TIPO.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UYjcHxO%2BLBQAAbhpnLtcKqw0WyKDXLVCcas/rtcIyOrA9JWtTpS8rrQ3NsPzVnQrw12JV3F9BTvJZLltD6jtPxbNI6SWPeY%2BYIrFpV9KuI%2BHAj0WEJrB5sP7amrh2jBD"
       },
@@ -228,17 +220,25 @@
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=92CMJiY9WT01NtHcH4KA41BOxmu6tBdaAh/9AWbK3SEx5IivKEHtGbhNOl3IA8g0ZW3h4KqN8Jsy3P6Af/jDexGiwuMlWtYkPLpu%2BMDOzqb3GVhXrFFqN7yFncy7YfRK"
       },
       {
-        "nombre": "Providencia de inicio.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XrsljOTue4npU2gL5Xq6bO5JA0ym2up0uvvtvdVG0x/8xa3MmO0yepWOIy2TW0yKJsLcwQdwgFZ3HEdQUmie1vXdZzy/CdfPGQDCEv06NUGCx2e6p7hqtlp2aFupgHMr"
+        "nombre": "Memoria justificativa Rectificada.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AWsmtDKHDuGYRFlWy9kYxP/xGPTKdPe/qu8s0OIBDkliyWRJJ38PIEIzJ2ix9VrJf0mweowZrnGQXN%2BTZh%2B%2Bld1DjmlmV50y1KAhYdrf2kPDdQD9RyhUmzT4jZ2In4zL"
       },
       {
         "nombre": "RESOLUCION Aprobacion gasto pliegos y procedimiento.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zOurWu9TXXqy3hyuIb13ucBipNMqkKYM8wryM%2BAk3AP0M/CrIhEWVuoOiL0vlgcyW0G0n9sDFpTOSiT58sIihhu3AFNfrBzMiJCIVrKRfV97QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "nombre": "Providencia de inicio.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XrsljOTue4npU2gL5Xq6bO5JA0ym2up0uvvtvdVG0x/8xa3MmO0yepWOIy2TW0yKJsLcwQdwgFZ3HEdQUmie1vXdZzy/CdfPGQDCEv06NUGCx2e6p7hqtlp2aFupgHMr"
+      },
+      {
+        "nombre": "Anexo II.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/BVoTciG7JmlepoO4PMBuTriHFFaX4IDB2jbAxxWjmOJQnRubJLw3sRwKKMFYTRJwWy4vNMkx9ttG3yVOHfd/vVqKTPxV43fIrbPdI11sa73GVhXrFFqN7yFncy7YfRK"
       }
     ],
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-11-10",
-    "estado_updated": "2026-11-09T13:56:38.273+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T10:51:06.567+01:00"
   },
   {
     "folder_id": "2026/49819Q",
@@ -1841,7 +1841,7 @@
   },
   {
     "folder_id": "4372/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de servicios de dirección y coordinación de seguridad y salud de las obras de construcción de un Puente sobre el Río Pereilas T.M. Coín, financiado con cargo a las ayudas de la Administración General del Estado, a través del Ministerio de Política Territorial Y Memoria Democrática, Previstas en el artículo 7 del Real Decreto-Ley 5/2026, de 17 de febrero.",
     "updated": "2026-10-16T12:50:56.931+02:00",
@@ -1894,7 +1894,10 @@
         "nombre": "Documento 2__- Planos.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FXYHpWx6xs4Zbg7I7YQZC2/YNwnrAmSbfWN7zZz836KXC4ploPXmYK0hKjOsMajXxMCtv2fQ1Ov1WbkxA4Ded6PUsgJOrs8ke93dQ6p0wzNt/o8fNevwsujgRzaBbugn"
       }
-    ]
+    ],
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T13:28:21.709+01:00"
   },
   {
     "folder_id": "2026-17",
@@ -2574,7 +2577,7 @@
   },
   {
     "folder_id": "3008/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Dirección de obra y coordinación de seguridad y salud de los proyectos acogidos al Real Decreto-Ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura",
     "updated": "2026-10-20T14:18:48.128+02:00",
@@ -2584,8 +2587,8 @@
     "cpv_codes": [
       "71000000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bVlPeWPwuTTCHRp9j2ERTNUtcWkkf9eitJr782nSXMsKgO0g96xThhMKyqOyF0Y69bU/JtYAm/Icbt0%2BKF6Zut7cC36u9QpLdVnnpOM5O7J45ClyWkoJ44mKM70IFcOu",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jYBN/4uXRrEJWSU%2B%2B8rCYv2WF%2BygmKr%2BuUwk/6d11HzoQCoy03F15pZ3GxwperZbQX1CjX8I4by3peNDtndzMmexej93E2tY0KC0oB2kvDXDdQD9RyhUmzT4jZ2In4zL",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Hpsc5jfAXjKP2FupxHufT/B5wGPGP1dzwrJux8LcvCrH%2B9fNGo65wVrlQ2I9kSsW6Amq7vPDAWnpnLo7/OQUASOxvfCrwebua23GKxnbFsDVTD3T98KC0nSgQFM0q%2B5s",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BAjhYRaafIGxm%2B6HKml7husV53JEWrsFjKTnfv7Xu1xglbeqqsOq1cQDcgW0NhT3hrNMttCVPcwxdSe7yih25UUSCxtKYNMXPlayOeHXySmCx2e6p7hqtlp2aFupgHMr",
     "docs_adicionales": [],
     "organo": "Alcaldía del Ayuntamiento de Vilches",
     "importe": "72689.22",
@@ -2600,7 +2603,10 @@
     "fecha_captura": "2026-10-21",
     "fecha_limite_anterior": "2026-11-04",
     "fecha_limite_cambiada_el": "2026-11-11",
-    "estado_updated": "2026-11-10T12:41:19.372+01:00"
+    "estado_updated": "2026-11-30T12:06:01.533+01:00",
+    "pliego_cambiado_el": "2026-12-01",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01"
   },
   {
     "folder_id": "8/2026 (652/2026)",
@@ -3875,7 +3881,7 @@
   },
   {
     "folder_id": "2026/3764",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de servicios para la redacción de los proyectos de ejecución, dirección de obras y coordinación de seguridad y salud para las obras de reparación de infraestructuras urbanas en el Municipio de Loja. Contrato financiado con cargo a las ayudas de la AGE, a través del MPT, previstas en el art. 7 del RD-Ley 5/2026, de 17 de febrero. Financiación prevista 227.845,29 euros.  ",
     "updated": "2026-10-28T18:07:37.439+01:00",
@@ -3966,7 +3972,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-10-28"
+    "fecha_captura": "2026-10-28",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T19:47:10.098+01:00"
   },
   {
     "folder_id": "2908/2026",
@@ -5727,7 +5736,7 @@
   },
   {
     "folder_id": "110/26",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de del servicio de redacción del proyecto y Estudio de Seguridad y Salud para Aula de formación \"Atunara\" en La Línea de la Concepción",
     "updated": "2026-11-09T11:49:09.824+01:00",
@@ -5750,7 +5759,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-10"
+    "fecha_captura": "2026-11-10",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-01",
+    "estado_updated": "2026-11-30T09:18:06.127+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000179890",
@@ -6483,7 +6495,7 @@
       "71000000",
       "45260000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2cHgNV2KneHgtr0PQ7wfh61R7Gc37282wE0JFljNvkhCM/4DVcS9DjUAKviJPfYKlKL51raVNtA469kvO1xD%2BFGPDzZLQArENmO1FZLiUvJ7QB3HKyQaFUExmUVQCerk",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OWRU/b6PARESmSReWeh2jeMjevgZvnPO0G4FHT3jnvfILMZSNDNb0IFdyWbSuBuDG2u26AUSPl9uJY4HCKgIsnx4FaDePKR5f65Gjhj3BHf6CYyL7SIrUOBFfNf52ZqA",
     "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=osA%2BRrMQi7e1z0QxWAFh9wwMSJI44CNzb/eqvZfFgrcG7IqzCiwxcyKUcnHFL3PNsthwmOTQHH7/LEcgbkDAzDn4YwaaVj37wT5yTFDkdxeCx2e6p7hqtlp2aFupgHMr",
     "docs_adicionales": [
       {
@@ -6504,7 +6516,8 @@
     "fecha_captura": "2026-11-13",
     "fecha_limite_anterior": "2026-12-14",
     "fecha_limite_cambiada_el": "2026-11-27",
-    "estado_updated": "2026-11-25T10:52:07.477+01:00"
+    "estado_updated": "2026-11-25T10:52:07.477+01:00",
+    "pliego_cambiado_el": "2026-12-01"
   },
   {
     "folder_id": "476/2026",
@@ -9252,5 +9265,46 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-11-30"
+  },
+  {
+    "folder_id": "C-51-26",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "contratación de obras correspondientes al proyecto de rehabilitación de tramo de tubería de abastecimiento de diámetro 800mm. zona la leala. t.m. de benalmádena y torremolinos\r\n lote 1. ejecución de las obras.\r\n lote 2. dirección facultativa completa y asistencia técnica  y coordinacion de seguridad y salud para la supervisión de las obras.\r\n",
+    "updated": "2026-11-30T09:18:52.723+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uyqxqHo8ct54zIRvjBVCSw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "45000000",
+      "71000000",
+      "71500000",
+      "71540000",
+      "71520000",
+      "45000000",
+      "71520000",
+      "71540000",
+      "71500000",
+      "71000000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IvonBKXWpKqgziDovIOVzQYGgFh/kw3HcIp5enpB8TfIIapcvApdH%2BwvtYNimUhxVTVItY1UQlgyr%2B83z8oL%2BZC7vKQlTQo4B00GfIKgeTXVTD3T98KC0nSgQFM0q%2B5s",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vBqyZTVXHzF6rBLiXp%2BZoMHCFrFVaEF5eBxDSO9661JME3r9LwjIkZA%2B62%2BLEo%2Bxe3kMONV/Yc%2BLkoxvEr0rE9uetEVG7/u5ye5vtTsk8SO1aXEvq3KHa/AEHgtDrQw0",
+    "docs_adicionales": [
+      {
+        "nombre": "PROYECTO.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7vaSFzrgdLBWQbgL/y9TlVnn54U8Q3Sx2hBlX9EMK4feeLE48HRuCrJ8jg9xwZljrBdHIOk/ERz6NJiEgJpE0DWgSp1aRAVEjwj7ScfrgGL3GVhXrFFqN7yFncy7YfRK"
+      }
+    ],
+    "organo": "Consejería delegada de ACOSOL, S.A.U.",
+    "importe": "1051203.77",
+    "importe_num": 1051203.77,
+    "fecha_limite": "2026-12-16",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-01"
   }
 ]
