@@ -276,8 +276,8 @@
   },
   {
     "folder_id": "CONTR 2026 0000312315",
-    "estado": "ADJ",
-    "resultado": "adjudicada",
+    "estado": "RES",
+    "resultado": "formalizada",
     "titulo": "Servicio de Prevención Ajeno",
     "updated": "2026-10-06T15:41:28.398+02:00",
     "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014055",
@@ -300,9 +300,9 @@
     "fecha_captura": "2026-10-07",
     "junta_consultado": "2026-10-09",
     "descripcion": "Servicio de prevención ajeno en las especialidades de seguridad en el trabajo, higiene industrial y ergonomía y psicosociología aplicada",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-11",
-    "estado_updated": "2026-11-10T20:41:15.933+01:00"
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-02",
+    "estado_updated": "2026-12-01T13:42:28.063+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000239512",
