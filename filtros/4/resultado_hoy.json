@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "folder_id": "CONTR 2026 0000329418",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "sº asistencia técnica dirección obras embalse guadalcacín-part.a peruela",
+    "updated": "2026-12-02T09:42:37.806+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040406",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71356200"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448472",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448471",
+    "docs_adicionales": [
+      {
+        "nombre": "PPTP.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448475"
+      },
+      {
+        "nombre": "Memoria Justificativa tras IG.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448476"
+      },
+      {
+        "nombre": "DEUC PDF.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448479"
+      },
+      {
+        "nombre": "DEUC xml.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448480"
+      },
+      {
+        "nombre": "Nota Informativa- Enlace Proyectos Obra.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449225"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449132"
+      }
+    ],
+    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
+    "importe": "382901.75",
+    "importe_num": 459482.1,
+    "fecha_limite": "2027-01-19",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "SERVICIO ASISTENCIA TÉCNICA PARA DIRECCIÓN DE OBRA, CONTROL DE CALIDAD Y COORDINACIÓN DE SEGURIDAD Y SALUD OBRAS CONSTRUCCIÓN CONDUCCIÓN DE ABASTECIMIENTO DE AGUA DESDE EL EMBALSE DE GUADALCACÍN HASTA EL PARTIDOR DE LA PERUELA. T.M. S.JOSE (CADIZ)",
+    "junta_consultado": "2026-12-03"
+  }
+]
