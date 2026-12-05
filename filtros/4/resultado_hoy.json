@@ -1,55 +1,64 @@
 [
   {
-    "folder_id": "CONTR 2026 0000329418",
+    "folder_id": "CONTR 2026 0000357030",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "sº asistencia técnica dirección obras embalse guadalcacín-part.a peruela",
-    "updated": "2026-12-02T09:42:37.806+01:00",
-    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040406",
+    "titulo": "DO,DEO y Coord.Seg/Salud durante la ejecución obras edificio CRAO Mengíbar.",
+    "updated": "2026-12-03T11:42:08.725+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040659",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
-      "71356200"
+      "71200000",
+      "71300000"
     ],
-    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448472",
-    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448471",
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449015",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449014",
     "docs_adicionales": [
       {
-        "nombre": "PPTP.PDF",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448475"
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449037"
       },
       {
-        "nombre": "Memoria Justificativa tras IG.PDF",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448476"
+        "nombre": "Informe de insuficiencia de medios.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449038"
       },
       {
-        "nombre": "DEUC PDF.PDF",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448479"
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449039"
       },
       {
-        "nombre": "DEUC xml.XML",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/448480"
+        "nombre": "Instrucciones SiREC.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449041"
       },
       {
-        "nombre": "Nota Informativa- Enlace Proyectos Obra.PDF",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449225"
+        "nombre": "Documento Europeo Único de Contratación (DEUC) formato pdf.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449042"
       },
       {
-        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449132"
+        "nombre": "Documento Europeo Único de Contratación (DEUC) formato xml.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449043"
+      },
+      {
+        "nombre": "Cláusula de información básica a licitadores.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449044"
+      },
+      {
+        "nombre": "Nota informativa descarga proyecto de obra.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449045"
       }
     ],
-    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
-    "importe": "382901.75",
-    "importe_num": 459482.1,
-    "fecha_limite": "2027-01-19",
+    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. Secretaría General Técnica (En Transición)",
+    "importe": "260558.37",
+    "importe_num": 312670.04,
+    "fecha_limite": "2027-01-04",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "agregadas",
-    "descripcion": "SERVICIO ASISTENCIA TÉCNICA PARA DIRECCIÓN DE OBRA, CONTROL DE CALIDAD Y COORDINACIÓN DE SEGURIDAD Y SALUD OBRAS CONSTRUCCIÓN CONDUCCIÓN DE ABASTECIMIENTO DE AGUA DESDE EL EMBALSE DE GUADALCACÍN HASTA EL PARTIDOR DE LA PERUELA. T.M. S.JOSE (CADIZ)",
-    "junta_consultado": "2026-12-03"
+    "descripcion": "DO, DEO y Coord.Seg/Salud durante ejecución obras Edificio CRAO en Mengíbar (Jaén).",
+    "junta_consultado": "2026-12-05"
   }
 ]

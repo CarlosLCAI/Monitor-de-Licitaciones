@@ -9306,5 +9306,68 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-01"
+  },
+  {
+    "folder_id": "CONTR 2026 0000357030",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "DO,DEO y Coord.Seg/Salud durante la ejecución obras edificio CRAO Mengíbar.",
+    "updated": "2026-12-03T11:42:08.725+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1040659",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71200000",
+      "71300000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449015",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449014",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449037"
+      },
+      {
+        "nombre": "Informe de insuficiencia de medios.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449038"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449039"
+      },
+      {
+        "nombre": "Instrucciones SiREC.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449041"
+      },
+      {
+        "nombre": "Documento Europeo Único de Contratación (DEUC) formato pdf.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449042"
+      },
+      {
+        "nombre": "Documento Europeo Único de Contratación (DEUC) formato xml.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449043"
+      },
+      {
+        "nombre": "Cláusula de información básica a licitadores.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449044"
+      },
+      {
+        "nombre": "Nota informativa descarga proyecto de obra.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449045"
+      }
+    ],
+    "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. Secretaría General Técnica (En Transición)",
+    "importe": "260558.37",
+    "importe_num": 312670.04,
+    "fecha_limite": "2027-01-04",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "DO, DEO y Coord.Seg/Salud durante ejecución obras Edificio CRAO en Mengíbar (Jaén).",
+    "junta_consultado": "2026-12-05",
+    "fecha_captura": "2026-12-05"
   }
 ]
