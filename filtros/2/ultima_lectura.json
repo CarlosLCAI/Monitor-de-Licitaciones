@@ -1,9 +1,9 @@
 {
-  "fecha_hora": "2026-12-06T01:16:43.325648+00:00",
-  "paginas": 15,
-  "total_entries_leidas": 6314,
+  "fecha_hora": "2026-12-07T01:30:03.501271+00:00",
+  "paginas": 13,
+  "total_entries_leidas": 5102,
   "nuevas_filtradas": 0,
-  "total_entries_acumulado": 955477,
+  "total_entries_acumulado": 960579,
   "feeds": [
     {
       "nombre": "perfiles",
@@ -15,16 +15,16 @@
     {
       "nombre": "agregadas",
       "estado": "ok",
-      "paginas": 3,
-      "entradas": 1188,
+      "paginas": 2,
+      "entradas": 642,
       "ultima_entrada": "2026-12-03T18:41:56.664000+01:00"
     },
     {
       "nombre": "menores",
       "estado": "ok",
-      "paginas": 10,
-      "entradas": 4580,
-      "ultima_entrada": "2026-12-05T03:00:58.146000+01:00"
+      "paginas": 9,
+      "entradas": 3914,
+      "ultima_entrada": "2026-12-06T02:52:53.113000+01:00"
     }
   ]
 }
