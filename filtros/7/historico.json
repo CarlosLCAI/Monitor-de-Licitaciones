@@ -9264,7 +9264,118 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-30"
+    "fecha_captura": "2026-11-30",
+    "revision_ia": {
+      "informe": "## Bloque 1 – Características Principales del Contrato\n\n### Objeto de la licitación\nContrato de servicios (exp. **C-2026-39-GMU**) de **redacción del proyecto de ejecución y dirección de obra** de un espacio dotacional público en el antiguo solar de Correos y la urbanización de su entorno (Almería). Incluye el levantamiento cartográfico del edificio existente bajo rasante y del espacio urbano colindante. Órgano de contratación: Comisión Ejecutiva de la Gerencia Municipal de Urbanismo. Procedimiento abierto, tres sobres, licitación electrónica (PLACSP).\n\nObjetivos:\n- Proyecto de ejecución con el contenido del art. 233 LCSP y la normativa sectorial (residuos, seguridad y salud, etc.).\n- Dirección facultativa hasta la recepción: medición general, documentación final de obra, legalización de instalaciones, liquidación e informe al final del periodo de garantía.\n- Levantamiento de cartografía del solar (parcialmente edificado bajo rasante) y de su entorno.\n\nDetalle técnico: el PPT no se ha recibido, por lo que **su detalle técnico no se ha analizado**. El PCAP remite a él como documento contractual.\n\n### División en lotes\nNo hay división en lotes. El Anexo I lo justifica por la complejidad y la coordinación entre proyecto y dirección de obra.\n\n### Características del contrato\n- **Presupuesto base de licitación:** 307.487,20 € sin IVA; IVA 21 % = 64.572,31 €; total **372.059,51 €**.\n- **Valor estimado:** 307.487,20 € (costes directos 266.222,68 €, indirectos 10 % 26.622,27 € y beneficio industrial 5 % 14.642,25 €). Contrato sujeto a regulación armonizada.\n- **Plazo de ejecución:** redacción del proyecto en **5 meses**. La dirección de obra dura lo que dure la ejecución de las obras (estimada en **18 meses**), más la liquidación y el informe de vicios ocultos. Inicio previsto en enero de 2027. Sin prórroga.\n- **Honorarios:** no varían por cambios en el PEM, en el presupuesto final ni por prórrogas de obra.\n- **Revisión de precios:** no. **Variantes:** no.\n- **Plazo de presentación:** 30 días naturales desde el envío del anuncio al DOUE, hasta las 23:59 del último día. **No consta la fecha concreta** en el texto recibido. Consultas hasta 12 días naturales antes del fin de plazo, solo por PLACSP.\n- **Forma de presentación:** exclusivamente electrónica, a través de la Herramienta de Preparación y Presentación de Ofertas de PLACSP. Se admite el envío en dos fases (huella y oferta en 24 h).\n- **Trabajos específicos:** levantamiento cartográfico. El Anexo I menciona posibles afecciones arqueológicas, pero **no impone un trabajo de arqueología**. Zona de Conjunto Histórico.\n- **Garantías:** provisional no; definitiva **5 %** del importe de adjudicación sin IVA. No hay plazo de garantía del contrato (apartado 44).\n- **Subcontratación:** permitida solo para labores accesorias (delineación, mediciones, maquetación, estudios sectoriales). La **revisión final del proyecto, su firma y la dirección de obra** deben ejecutarse directamente por el contratista. Penalidad del 20 % del subcontrato por incumplimiento de las condiciones.\n- **Cesión:** no permitida.\n- **UTE:** admitida (arts. 69 LCSP y Anexo VII).\n\n## Bloque 2 – Solvencia\n\n### Económica y financiera\nBasta cumplir **uno** de los dos medios:\n- **Volumen anual de negocio** del año de mayor volumen de los tres últimos concluidos ≥ **461.230,80 €** (1,5 × valor estimado). Se acredita con cuentas anuales depositadas en el Registro Mercantil.\n- **Seguro de responsabilidad civil profesional** ≥ **300.000 €**, vigente hasta el fin del plazo de ofertas. Se acredita con certificado del asegurador y compromiso de renovación. Vale un compromiso vinculante de suscripción si se resulta adjudicatario.\n\nEl apartado 43 del Anexo I dice que el seguro es medio de solvencia \"técnica o profesional\" y remite al Anexo II 2.1 (solvencia económica). ⚠ REVISAR — incoherencia menor de clasificación, sin efecto práctico.\n\nClasificación empresarial: **no exigida**.\n\n### Técnica y profesional\n- No se piden proyectos de referencia ni importes. Solo se pide una descripción del equipo técnico con su experiencia, trabajos similares y titulación, mediante currículum y copia compulsada del título o certificado colegial.\n- **Equipo mínimo** (cada puesto debe ocuparlo una persona distinta, es obligación esencial del art. 211 f) LCSP y lleva penalidades):\n\n| Función | Titulación | Antigüedad mínima de la titulación |\n|---|---|---|\n| Redactor del proyecto | Arquitecto | 5 años |\n| Dirección de obra | Arquitecto | 5 años |\n\n- Habilitación profesional (Anexo II, I.1): titulación de arquitecto. La documentación se aporta solo por el propuesto como adjudicatario.\n- Hay que presentar declaración responsable con nombres y cualificación del personal (Anexo II-A) y compromiso de adscripción de medios (Anexo II-B).\n- **Subcontratación de puestos:** la firma del proyecto y la dirección de obra no pueden subcontratarse (Anexo I, 35). Sí se pueden integrar medios externos (art. 75 LCSP) con el Anexo II-C, o concurrir en UTE.\n- Certificados ISO: no exigidos.\n- No consta criterio de mejora por experiencia adicional del equipo.\n\n## Bloque 3 – Criterios de Adjudicación\n\n### Automáticos (fórmulas)\n**Oferta económica: 20 puntos.** Pi = (oferta más económica / oferta i) × 20. La oferta más económica obtiene 20 y las ofertas al tipo de licitación obtienen 0. No hay otros criterios automáticos (Anexo XV: \"no se establecen\").\n\nOfertas anormalmente bajas (Anexo XVI, 3), según el número de licitadores:\n- **Uno:** baja > 25 puntos, o > 22 puntos con ≥ 90 % de la puntuación cualitativa.\n- **Dos:** > 20 puntos respecto a la otra oferta, o > 17 puntos con ≥ 90 % cualitativo.\n- **Tres:** > 10 puntos bajo la media (y se excluye por encima del tope de la media), o > 8 puntos con puntuación cualitativa un 15 % superior a la media. Baja > 25 puntos siempre desproporcionada.\n- **Cuatro o más:** > 10 puntos bajo la media (con recálculo), o > 8 puntos con puntuación cualitativa un 15 % superior a la media.\n- También puede considerarse anormal una oferta cercana al umbral con puntuación técnica muy alta.\n\n### Juicio de valor\n**Propuesta de intervención: 80 puntos** (Sobre DOS).\n- Contenido: propuesta básica de plantas, alzados, secciones y volumetría, bajo y sobre rasante, y del espacio urbano colindante. Aparcamiento bajo rasante. Usos de interés público sobre rasante. PEM estimado ≤ **6,5 M€**.\n- Extensión máxima: a una cara, **6 A4 + 8 A3 + 1 A2** con escala gráfica. No se fija letra ni interlineado. Si se supera, puede excluirse solo en caso de ventaja clara y ostensible.\n\n| Subcriterio | Puntos |\n|---|---|\n| 1) Coherencia de la implantación con la ordenación, calidad paisajística y patrimonial, funcionalidad del conjunto y adecuación al entorno, y viabilidad económica | hasta 50 (escala 50 / 40 / 25 / 15 / 10 / 0) |\n| 2) Funcionalidad interior (usos, materiales, mantenimiento, durabilidad, eficiencia energética) | hasta 30 (escala 30 / 20 / 10 / 5 / 0) |\n\nValora un comité de tres personas expertas del Ayuntamiento (Jefa de Planeamiento, Jefe de Información y Patrimonio, Jefe del Servicio Jurídico).\n\n**Reparto total:** 80 puntos de juicio de valor y 20 de precio. El peso del precio es bajo.\n\n### Umbrales mínimos de puntuación\nSí hay umbral: la oferta con menos del **50 % de los 80 puntos (menos de 40 puntos)** en el juicio de valor queda excluida y no se tiene en cuenta para la oferta más ventajosa.\n\nDesempate: porcentaje de trabajadores con discapacidad superior al legal, después mayor porcentaje de fijos con discapacidad y por último sorteo.\n\n## Bloque 4 – Forma de Pago\n\n- **Pagos parciales** (Anexo I, 40):\n  - **50 %** a la supervisión técnica del proyecto de ejecución.\n  - **40 %** durante la ejecución de las obras, proporcional a la ejecución material.\n  - **5 %** con el Certificado Final de Obra y la liquidación económica.\n  - **5 %** con el informe técnico al finalizar el periodo de garantía.\n- Estimación de anualidades: 2027 = 204.991,47 € base (248.039,68 € con IVA); 2028 = 102.495,73 € base (124.019,83 € con IVA). El gasto está sometido a condición suspensiva de crédito.\n- La Administración aprueba la conformidad en 30 días y paga en 30 días desde esa aprobación. Hay intereses de demora conforme a la Ley 3/2004.\n- Facturación electrónica por FACe. Códigos: oficina contable GE0001086, órgano gestor y unidad tramitadora LA0004811.\n- No hay abono a cuenta de actuaciones preparatorias (apartado 38, no) ni valoraciones parciales (apartado 39, no).\n- ⚠ REVISAR — el último 5 % se vincula al informe de fin de garantía, pero el apartado 44 dice que no procede plazo de garantía. Hay que aclarar cuándo se cobra ese 5 %.\n- **Penalidades:**\n  - Demora: 0,60 € por cada 1.000 € del precio (IVA excluido) por día.\n  - Incumplimiento de obligaciones medioambientales, sociales o laborales: 5 % del precio.\n  - Condiciones especiales de ejecución (medioambientales: videoconferencia y papel 0): 1 % (leve), hasta 5 % (grave) o hasta 10 % (muy grave).\n  - Subcontratación irregular: 20 % del subcontrato.\n  - Incumplimiento de criterios de adjudicación: 1 %, hasta 5 % o 10 %.\n  - Cumplimiento defectuoso y otras penalidades del apartado 41: no activadas, pero el clausulado general prevé tramos del 1 %, 5 % y 10 %.\n  - Máximo por penalidad: 10 % del precio. Total: máximo 50 %.\n- Los compromisos de adscripción del equipo son obligación esencial (Anexo II).\n- Propiedad de los trabajos del Ayuntamiento. Confidencialidad 5 años.\n- No hay revisión de precios. Modificaciones solo según el art. 205 LCSP.\n\n## Bloque 5 – Documentación a Presentar\n\n### Sobre UNO (A) – Documentación administrativa\n- **DEUC**: uno por empresa en UTE y uno por cada entidad cuya solvencia se integre. Solo se rellena la Sección A de la Parte IV.\n- **Anexo II-A – Declaración de nombres y cualificación del personal** responsable de la ejecución: arquitecto redactor y arquitecto director de obra, con años de experiencia.\n- **Anexo II-B – Compromiso de adscripción de medios personales y materiales** (puestos no acumulables).\n- **Anexo II-C – Compromiso de integración de solvencia con medios externos** (si procede), con el DEUC de la entidad externa.\n- **Anexo IV – Declaración de empresas extranjeras** (si procede).\n- **Anexo V – Declaración del art. 129 LCSP**. Solo es obligatoria si el apartado 32 del Anexo I designa organismo informante. ⚠ REVISAR — el apartado 32 está vacío.\n- **Anexo VI – Empresas del mismo grupo**.\n- **Anexo VII – Compromiso de UTE** (si procede).\n- **Anexo VIII – Datos a efectos de notificaciones**: el correo debe coincidir con el del registro en PLACSP.\n- **Anexo IX – Declaración de subcontratación**, con la parte a subcontratar referida al presupuesto base.\n- **Anexo X – Subcontratación de servidores**, solo si se tratan datos personales por cuenta del responsable.\n- **Anexo XI – Discapacidad (2 %), cumplimiento laboral y plan de igualdad**.\n- **Anexo XII – Declaración de confidencialidad** (una por sobre, si procede).\n- **Relación de documentos** incluidos en el sobre (índice).\n- Garantía provisional: no se exige.\n- Todos los documentos deben ir firmados con firma electrónica cualificada.\n\n### Sobre DOS (B) – Criterios de juicio de valor: propuesta de intervención\n- **Propuesta técnica** (Anexo XIV): descripción y justificación, cuadro de superficies, características constructivas, estimación del PEM (≤ 6,5 M€), plantas, alzados con fachadas colindantes, secciones y detalles. Máximo 6 A4 + 8 A3 + 1 A2.\n- **Declaración de confidencialidad** (Anexo XII), si procede.\n\n### Sobre TRES (C) – Criterios evaluables mediante fórmulas: oferta económica\n- **Anexo XV – Proposición económica**: importe en cifras y letra, con el IVA 21 % como partida independiente. Debe ir firmada y fechada. Se excluyen las ofertas que superen el presupuesto base o con errores.\n- No se exige documentación adicional distinta del precio.\n- **Declaración de confidencialidad**, si procede (nunca sobre el precio).\n\n### Documentación posterior (solo el propuesto como adjudicatario)\nSe requiere por PLACSP en **10 días hábiles**.\n- Personalidad y capacidad: escrituras, poder bastanteado por la Asesoría Jurídica del Ayuntamiento y DNI del representante.\n- Solvencia económica: cuentas anuales o certificado y compromiso del seguro de RC ≥ 300.000 €.\n- Solvencia técnica y habilitación: CV del equipo y copia compulsada del título o certificado colegial de los arquitectos (≥ 5 años de antigüedad).\n- Compromiso de disposición de medios externos (Anexo II-C), si procede.\n- Certificados de estar al corriente con la AEAT y la Seguridad Social (o Anexo XIII), y certificado o justificante del IAE.\n- **Garantía definitiva del 5 %** del importe de adjudicación sin IVA.\n- Si tiene 50 o más trabajadores: RNT, plan de igualdad inscrito, cumplimiento del 2 % de discapacidad.\n- Declaración de protección de menores (Anexo XVII), solo si aplica.\n- Antes de la formalización: Anexo XX (servidores), escritura de UTE y pago de los anuncios.\n\n## Bloque 6 – Conclusiones / Análisis Preliminar\n\n### Precio y duración\nEl presupuesto de 307.487,20 € sin IVA cubre **23 meses** de trabajo (5 de proyecto y 18 de dirección de obra), es decir, unos **13.400 €/mes**. Para un PEM de hasta 6,5 M€, equivale aproximadamente al **4,7 %** del PEM. El precio se calcula con el convenio de oficinas y estudios técnicos y es **ajustado** para proyecto y dirección de obra con cartografía, en un Conjunto Histórico con posible afección arqueológica y obra bajo rasante. El precio puntúa solo 20 puntos, con una fórmula proporcional que penaliza poco las bajas altas. El riesgo de baja temeraria se rige por los umbrales del Anexo XVI. La demora cuesta 0,60 € por cada 1.000 € de precio y día, unos 184 €/día.\n\n### Comparativa con el perfil de CAI\n\n| Requisito | Exigencia | Perfil CAI | Resultado |\n|---|---|---|---|\n| Volumen de negocio | ≥ 461.230,80 € | 1.876.061 € (2024, declarada). La cifra certificada por la AEAT es 1.559.018 €. Cubre en ambos casos | Cumple (a confirmar cuentas depositadas) |\n| Seguro RC | ≥ 300.000 € (alternativo al volumen) | 2.500.000 € (certificado de 2026 pendiente de aportar [SIN VERIFICAR]) | Cumple (a confirmar) |\n| Trabajos similares | No se exigen | — | N/A |\n| Clasificación | No exigida | No consta | Sin problema |\n| ISO | No exigidas | ISO 9001 y 14001 | N/A |\n| Arquitecto redactor (5 años de antigüedad de titulación, firma directa) | Arquitecto | Carmen Torralba Loyo (titulada en 2014, colegiada nº 1.969, jefa de área) | Cumple, a confirmar el colegio |\n| Arquitecto director de obra (persona distinta, 5 años) | Arquitecto | Ángela Trueba Argamasilla (2016, colegiada confirmada) | Cumple |\n\n**Valoración del equipo.** La antigüedad se interpreta como años desde la titulación. La titulación de Torralba es de 2014 y la de Trueba de 2016, ambas con más de 5 años. Belén Fernández tiene máster habilitante y actividad desde 2022, por lo que ya tendría poco más de 4 años. Carlos Lanzat no está colegiado y su título no está archivado. Habrá que aportar copia compulsada de los títulos o certificados colegiales. El pliego no exige colegiación expresa, pero acepta el certificado colegial como alternativa al título compulsado. Ambos puestos son no subcontratables y deben ser personas distintas.\n\n**Puntos de atención:**\n- Experiencia en proyectos de espacio público y urbanización (B-001 a B-019) y direcciones de obra de urbanización, y proyectos de edificación y equipamientos (Plaza de la Constitución, La Línea; Huelin-Ayala), aunque sin necesidad de acreditarlos en solvencia. Puede aprovecharse en la propuesta técnica.\n- Para el levantamiento cartográfico hay que subcontratar la topografía (permitida como labor accesoria).\n- Para arqueología, estructuras de aparcamiento bajo rasante y CSS no hay perfil propio. Se puede cubrir con UG21 y colaboradores externos o subcontratas.\n\n### Semáforo de presentación\n**Color: VERDE.**\n- **Cumplimiento:** 4 de 4 requisitos de admisibilidad (volumen de negocio, seguro RC, arquitecto redactor con 5 años y arquitecto director de obra distinto con 5 años). No hay clasificación, ISO ni proyectos de referencia exigidos.\n- **Pendiente de acreditar (no es incumplimiento):** certificado del seguro 2026 [SIN VERIFICAR], cuentas anuales depositadas (existe discrepancia AEAT/declarada, ambas superan el mínimo), copia del título o certificado colegial compulsado de las dos arquitectas.\n- **Subcontratación de lo que falte:** no hay carencias. Los dos puestos clave no son subcontratables, pero CAI los cubre con plantilla propia.\n\nDATOS PARA EL EXCEL",
+      "usa_ppt": false,
+      "uso": {
+        "entrada": 363979,
+        "salida": 9153,
+        "cache_leida": 0,
+        "cache_escrita": 25538
+      },
+      "coste_estimado_usd": 0.8833,
+      "semaforo": "verde",
+      "semaforo_motivo": "CAI cumple volumen de negocio, seguro y los dos arquitectos exigidos (redactor y director de obra distintos, titulados más de 5 años); sin clasificación ni proyectos de referencia exigidos.",
+      "datos_excel": {
+        "info": {
+          "valor_estimado": 307487.2,
+          "iva_pct": 21,
+          "fecha_presentacion": null,
+          "plazo_ejecucion": "Proyecto 5 meses; dirección de obra durante las obras (est. 18 meses) más liquidación e informe de vicios ocultos",
+          "consultas": "Hasta 12 días naturales antes del fin del plazo, solo por PLACSP",
+          "garantia_provisional": "No",
+          "garantia_definitiva": "5 % del importe de adjudicación (sin IVA)",
+          "seguro_rc": "≥ 300.000 € (alternativo al volumen de negocio)",
+          "lotes": "No hay lotes",
+          "revision_precios": "No",
+          "plazo_garantia": "No procede plazo de garantía (apartado 44)",
+          "ute": "Admitida (Anexo VII)",
+          "subcontratacion": "Permitida solo en labores accesorias (delineación, mediciones, maquetación, estudios sectoriales). Revisión final y firma del proyecto y dirección de obra: ejecución directa. Penalidad 20 % del subcontrato",
+          "umbral_tecnico": "50 % de los 80 puntos de juicio de valor (menos de 40 puntos, excluido)"
+        },
+        "solvencia": {
+          "nota": "Se acredita por volumen de negocio O por seguro RC. Clasificación no exigida. Cada puesto del equipo lo ocupa una persona distinta (obligación esencial). Integración de medios externos y UTE permitidas; firma del proyecto y dirección de obra no subcontratables.",
+          "economica": [
+            {
+              "nombre": "Volumen anual de negocio",
+              "valor": "≥ 461.230,80 € (1,5 × valor estimado), año de mayor volumen de los 3 últimos concluidos",
+              "acreditacion": "Cuentas anuales depositadas en el Registro Mercantil",
+              "cai": "cumple",
+              "cai_nota": "1.876.061 € declarados en 2024 (AEAT 1.559.018 €); cuentas por confirmar"
+            },
+            {
+              "nombre": "Seguro de responsabilidad civil profesional",
+              "valor": "≥ 300.000 € vigente hasta fin del plazo de ofertas (o compromiso vinculante)",
+              "acreditacion": "Certificado del asegurador y compromiso de renovación",
+              "cai": "cumple",
+              "cai_nota": "Póliza Caser 2,5 M€; certificado 2026 pendiente de aportar"
+            }
+          ],
+          "tecnica": [
+            {
+              "nombre": "Descripción del equipo técnico y experiencia",
+              "valor": "Equipo con experiencia y titulación; no se piden proyectos de referencia ni importes",
+              "acreditacion": "Currículum del equipo con copia compulsada del título o certificado colegial",
+              "cai": "cumple",
+              "cai_nota": "Equipo de arquitectura disponible en plantilla"
+            }
+          ],
+          "equipo": [
+            {
+              "nombre": "Redactor del proyecto",
+              "valor": "Arquitecto, ≥ 5 años de antigüedad de titulación",
+              "acreditacion": "CV y título compulsado o certificado colegial",
+              "cai": "cumple",
+              "cai_nota": "Titulación de 2014, colegiada",
+              "cai_personas": "Carmen Torralba Loyo (Arquitecta, jefa de área, titulada 2014, colegiada nº 1.969; colegio por confirmar)"
+            },
+            {
+              "nombre": "Director de obra",
+              "valor": "Arquitecto, ≥ 5 años de antigüedad de titulación, distinto del redactor",
+              "acreditacion": "CV y título compulsado o certificado colegial",
+              "cai": "cumple",
+              "cai_nota": "Titulación de 2016, colegiada confirmada",
+              "cai_personas": "Ángela María Trueba Argamasilla (Arquitecta, titulada 2016, colegiada confirmada por la dirección) | Carmen Torralba Loyo (solo si el redactor es otra persona; pliego exige personas distintas)"
+            }
+          ]
+        },
+        "juicio_valor": [
+          {
+            "nombre": "Propuesta de intervención",
+            "puntos": 80,
+            "paginas_a4": 6,
+            "paginas_a3": 8,
+            "formato": "A una cara; 6 A4 + 8 A3 + 1 A2 con escala gráfica. No fija letra ni interlineado",
+            "acreditacion": "Sobre DOS: descripción, cuadro de superficies, características constructivas, estimación del PEM (≤ 6,5 M€), plantas, alzados, secciones y detalles",
+            "apartados": [
+              {
+                "nombre": "Coherencia de implantación, calidad paisajística y patrimonial, funcionalidad conjunto y viabilidad económica",
+                "puntos": 50,
+                "filas": 1
+              },
+              {
+                "nombre": "Funcionalidad interior (usos, materiales, mantenimiento, durabilidad, eficiencia energética)",
+                "puntos": 30,
+                "filas": 1
+              }
+            ]
+          }
+        ],
+        "formulas": [
+          {
+            "nombre": "Oferta económica",
+            "puntos": 20,
+            "formula": "Pi = (OME / Oi) × 20; Pi = puntuación de la empresa i; OME = oferta más económica; Oi = oferta valorada. Ofertas al tipo de licitación = 0 puntos",
+            "acreditacion": "Anexo XV – Proposición económica en Sobre TRES"
+          }
+        ],
+        "otros": [],
+        "umbral": "Mínimo 50 % de los 80 puntos de juicio de valor (40 puntos) para continuar en el proceso"
+      },
+      "fecha_analisis": "2026-12-09T11:39:34.035370+00:00",
+      "solicitada_por": "Luis Hens del Campo"
+    }
   },
   {
     "folder_id": "C-51-26",
