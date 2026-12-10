@@ -1,7 +1,7 @@
 [
   {
     "folder_id": "2026/SP03032003/00000336E",
-    "estado": "EV",
+    "estado": "ADJ",
     "titulo": "Asistencia técnica para la redacción del proyecto de ejecución, dirección de obra y coordinación de seguridad y salud de las obras de rehabilitación de la iglesia catedral de las fuerzas armadas en Madrid",
     "updated": "2026-07-29T09:58:38.838+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6j7M4JvyHOI3vLk2DU2Ddg%3D%3D",
@@ -28,10 +28,10 @@
       "fecha_analisis": "2026-07-30T05:55:08.016640+00:00"
     },
     "fecha_captura": "2026-07-30",
-    "estado_anterior": "PUB",
-    "resultado": null,
-    "estado_cambiado_el": "2026-10-02",
-    "estado_updated": "2026-09-29T14:03:30.515+02:00",
+    "estado_anterior": "EV",
+    "resultado": "adjudicada",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-03T10:31:30.351+01:00",
     "docs_adicionales": [
       {
         "nombre": "DEUC DIGENIN.pdf",

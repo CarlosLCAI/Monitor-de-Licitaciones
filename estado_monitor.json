@@ -1,10 +1,8 @@
 {
-  "estado": "parcial",
-  "fecha": "2026-12-09T04:20:44.208346+00:00",
+  "estado": "ok",
+  "fecha": "2026-12-10T10:43:54.287822+00:00",
   "mensaje": "",
-  "avisos": [
-    "El feed «perfiles» de la Plataforma no trae entradas nuevas desde hace 201 horas (posible caída de la Plataforma): pueden estar sin aparecer licitaciones nuevas."
-  ],
-  "ultima_lectura_ok": "2026-12-09T04:20:44.208346+00:00",
-  "ejecucion": "https://github.com/CarlosLCAI/Monitor-de-Licitaciones/actions/runs/48227678141"
+  "avisos": [],
+  "ultima_lectura_ok": "2026-12-10T10:43:54.287822+00:00",
+  "ejecucion": "https://github.com/CarlosLCAI/Monitor-de-Licitaciones/actions/runs/48506037095"
 }

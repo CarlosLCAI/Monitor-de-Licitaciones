@@ -1,30 +1,30 @@
 {
-  "fecha_hora": "2026-12-09T04:20:14.592168+00:00",
-  "paginas": 5,
-  "total_entries_leidas": 1100,
-  "nuevas_filtradas": 0,
-  "total_entries_acumulado": 712604,
+  "fecha_hora": "2026-12-10T08:35:31.547682+00:00",
+  "paginas": 20,
+  "total_entries_leidas": 8757,
+  "nuevas_filtradas": 8,
+  "total_entries_acumulado": 721361,
   "feeds": [
     {
       "nombre": "perfiles",
       "estado": "ok",
-      "paginas": 1,
-      "entradas": 1,
-      "ultima_entrada": "2026-11-30T20:07:41.554000+01:00"
+      "paginas": 13,
+      "entradas": 6170,
+      "ultima_entrada": "2026-12-07T19:57:06.908000+01:00"
     },
     {
       "nombre": "agregadas",
       "estado": "ok",
       "paginas": 1,
-      "entradas": 2,
-      "ultima_entrada": "2026-12-07T19:12:53.055000+01:00"
+      "entradas": 4,
+      "ultima_entrada": "2026-12-09T15:14:31.562000+01:00"
     },
     {
       "nombre": "menores",
       "estado": "ok",
-      "paginas": 3,
-      "entradas": 1097,
-      "ultima_entrada": "2026-12-08T23:03:18.501000+01:00"
+      "paginas": 6,
+      "entradas": 2583,
+      "ultima_entrada": "2026-12-10T02:44:34.420000+01:00"
     }
   ]
 }

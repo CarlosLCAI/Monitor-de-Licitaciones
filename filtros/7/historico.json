@@ -1266,8 +1266,8 @@
   },
   {
     "folder_id": "35453/2026",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Servicio de prevención ajeno de riesgos laborales en las especialidades de medicina del trabajo, higiene industrial y la gestión de los riesgos psicosociales y examen ginecológico y de mamas",
     "updated": "2026-10-13T15:17:24.881+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tb2WecRWe907%2B9FIQYNjeQ%3D%3D",
@@ -1299,9 +1299,9 @@
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xQtMXnYO1MvJ04tXn56RI9TPoYjIiIhVPRkamoDlkdrw/Ftfrbd05X7trM%2Bmy2L6sw21noeK7yznCQBDtJSia4rhwuEvtE%2BJitCjboFMs0lJOVDbGCDM%2BMigrvuVS7Rv"
       }
     ],
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-10-21",
-    "estado_updated": "2026-10-21T14:38:58.818+02:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T10:00:52.112+01:00"
   },
   {
     "folder_id": "2026/000654-PEAS",
@@ -5460,7 +5460,7 @@
   },
   {
     "folder_id": "5510/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Contrato de servicios de asistencia técnica para la Dirección de obra, Dirección de la ejecución y Coordinación de seguridad y salud de la obra \"Teatro Municipal\" de La Algaba.",
     "updated": "2026-11-06T13:41:24.939+01:00",
@@ -5495,7 +5495,10 @@
     "fecha_captura": "2026-11-06",
     "revisado_humano": true,
     "revisado_fecha": "2026-11-09T16:20:27.083Z",
-    "revisado_por": "CarlosLCAI"
+    "revisado_por": "CarlosLCAI",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-03T13:55:59.444+01:00"
   },
   {
     "folder_id": "Expte.5631/2026",
@@ -5850,7 +5853,7 @@
   },
   {
     "folder_id": "825/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio de redacción de proyectos, estudios de seguridad y salud, dirección técnica de obras y coordinación de seguridad y salud para el \r\nAyuntamiento de Chimeneas.",
     "updated": "2026-11-10T10:26:08.755+01:00",
@@ -5892,7 +5895,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-11"
+    "fecha_captura": "2026-11-11",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T11:54:24.294+01:00"
   },
   {
     "folder_id": "307/2026",
@@ -6171,20 +6177,24 @@
       "71317210",
       "71200000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=j7JLZZPS4JmSxfbDcI2xKu4gwioCL0k6PL506fa8Yp97z3UxOkoAn4ai%2BRDhikI2rSx9zJpP7pdyqkCYIo1LNItytGYoWyw6zv8YWVlieOyCx2e6p7hqtlp2aFupgHMr",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v9F7vGH2nxGMU5kiRETTNbTJfk1bhtopx7FIwzjigNmuQ3O8O99AtnY5RAmkbSK5e4hpUfFiQvJriDM1JxKojaws9NjZqvHOhvsPlAbQ8cL6CYyL7SIrUOBFfNf52ZqA",
     "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CAI6Ufe7NPY3HelkQ2blyh25Hm39ifBlD3pnoN4S35OfzO%2BkGSBMeUBzSn3wMl/mflsitAFKUogY7qPU1flKEPFD/fSZ0Mn1/wZ1i4%2BYdLx7QB3HKyQaFUExmUVQCerk",
     "docs_adicionales": [],
     "organo": "Alcaldía del Ayuntamiento de Cogollos de la Vega",
     "importe": "50359.53",
     "importe_num": 50359.53,
-    "fecha_limite": "2026-12-10",
+    "fecha_limite": "2027-01-04",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "9",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-12"
+    "fecha_captura": "2026-11-12",
+    "pliego_cambiado_el": "2026-12-10",
+    "fecha_limite_anterior": "2026-12-10",
+    "fecha_limite_cambiada_el": "2026-12-10",
+    "estado_updated": "2026-12-03T11:41:55.764+01:00"
   },
   {
     "folder_id": "1870/2026",
@@ -6750,7 +6760,7 @@
   },
   {
     "folder_id": "1289/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio de prevención de riesgos laborales en el Ayuntamiento de Huércal de Almería.",
     "updated": "2026-11-17T13:40:02.360+01:00",
@@ -6786,7 +6796,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-18"
+    "fecha_captura": "2026-11-18",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T11:03:01.689+01:00"
   },
   {
     "folder_id": "1218/2026/PAS",
@@ -6861,7 +6874,7 @@
   },
   {
     "folder_id": "3179/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicios para la redacción del proyecto, dirección facultativa y coordinación de seguridad y salud de la actuación para la reparación de los daños en la carretera de acceso al municipio de Villanueva del Arzobispo, en el marco del Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos",
     "updated": "2026-11-16T21:52:38.852+01:00",
@@ -6896,7 +6909,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-18"
+    "fecha_captura": "2026-11-18",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T12:07:37.752+01:00"
   },
   {
     "folder_id": "2026/4417",
@@ -7060,7 +7076,7 @@
   },
   {
     "folder_id": "2026/000895-PEAS",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicios de coordinación en materia de seguridad y salud y actividades preventivas, así como la coordinación de actividades empresariales del programa de Cuaresma en el patio de la Diputación de Sevilla 2027.",
     "updated": "2026-11-16T12:43:48.602+01:00",
@@ -7089,7 +7105,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-18"
+    "fecha_captura": "2026-11-18",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T14:26:43.597+01:00"
   },
   {
     "folder_id": "3625/2026",
@@ -7292,7 +7311,7 @@
   },
   {
     "folder_id": "2026 1746",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "La adjudicación administrativa de la prestación de los servicios en materia de coordinación en seguridad y salud en fase de ejecución de la obras incluidas en el proyecto de mantenimiento de infraestructuras, edificios y zonas verdes que forman parte del canon de la empresa municipal Desarrollo Urbanístico De El Ejido, S.L.",
     "updated": "2026-11-19T15:33:28.389+01:00",
@@ -7315,7 +7334,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-20"
+    "fecha_captura": "2026-11-20",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T14:07:05.736+01:00"
   },
   {
     "folder_id": "2193/2026",
@@ -9480,5 +9502,332 @@
     "descripcion": "DO, DEO y Coord.Seg/Salud durante ejecución obras Edificio CRAO en Mengíbar (Jaén).",
     "junta_consultado": "2026-12-05",
     "fecha_captura": "2026-12-05"
+  },
+  {
+    "folder_id": "2940/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Asistencia técnica para la redacción del proyecto constructivo, dirección de obra y coordinación de seguridad y salud de las obras de mejora de los encauzamientos de la Rambla de Albuñol y sus tributarios, Rambla de Aldayar y Arroyo Barranquillo, frente al riesgo de inundación. T.M. Albuñol Granada.",
+    "updated": "2026-12-07T13:41:41.158+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YsDsxVkJ1rOTylGzYmBF9Q%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71300000",
+      "71322000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3NAdFgXpGJrc1Vrp7FeCcW%2BkgLRSAy9Yp6yNYbqbw1sUZ7PVNf8ysbUSk9bbjJ73dh%2Ba129AFTbK7J5FnkL%2BgcIr6UBijzksbyemq2vOJJv3GVhXrFFqN7yFncy7YfRK",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wRA0lfsCH5Q/CwkinAmzeSckWuotoya3gvvaWsw%2BsnCcrvHbqITHnRFAk5FPUcmOJqPrlhZpd5yfE7EJvPeoEXStSc7CxXvejTTOJs9T8sSHAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [],
+    "organo": "Junta de Gobierno Local del Ayuntamiento de Albuñol",
+    "importe": "332000",
+    "importe_num": 332000.0,
+    "fecha_limite": "2027-01-08",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "3992/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "El objeto de la presente licitación, es la contratación de servicios para la redacción del  Proyecto, asunción de la Dirección facultativa y Coordinación de Seguridad y Salud de la obra necesaria para la  mejora del ciclo integral del agua en la Avenida Andalucía, del término municipal de Cúllar Vega.",
+    "updated": "2026-12-04T13:43:53.547+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wzT1QOIfel0%2B1TMyIiZmzw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71000000",
+      "71520000",
+      "71317210",
+      "71322000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FFZedfGb6JqOa2peFrAQIh3JeyDP/11bZSnQxBAFIRb9wtgA/Bpqk5pY26GxkSkdolMsCmUyt/EJAlsqDxfJ7y7YhxkchIwjP/s10fEzLhaCx2e6p7hqtlp2aFupgHMr",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rBt7dWmCyGUdiVy/n0DY/jgDqwDOpwOEbP71IeThtKbFN%2BbEtolnpcTd9n4Ayt3iCA4IWWNtkosudRhkYCU1roCiUKjRNCckmGBK3q6LzCZt/o8fNevwsujgRzaBbugn",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO VIII  COMPROMISO INTEGRACION DE LA SOLVENCIA CON MEDIOS EXTERNOS.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pbiy6lT%2BCVpBpc48RYXeloP9Q1FHKvebIQ5CjInC31c9W%2Bb1y1VGCnu%2Buq1kEAYFX/5RFLE8bCmTmRhyMypWQKZj2pfCTimrFHA%2BtCNJ8Fn3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "nombre": "ANEXO I INSTRUCCIONES PARA LA CUMPLIMIENTACION DEL DEUC.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=elbgiCfCHqJ2emC5VKZgJNk1Go12ZKuAUcWMww%2BPELGF0T6leJRab3%2By%2BBUTS1FTyeXKgmAg8%2BaEHk2Z2e%2BqAHxdQfB164G8KOrMrZVYaZM//q7NB2iMZvNyf0xrJmjt"
+      },
+      {
+        "nombre": "ANEXO VI MODELO DECLARACION AUSENCIA DE CONFLICTO DE INTERES  DACI.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=o3DIpbmjwaPFULWJsYSZMaj919OwYrPZg/we%2BQ%2B/o60CuWsOWNBpS7xA5MeMiOWEQWdYHsCXiMbwtOIXCtET4o2dv3OfOBfziQmUbWI/04j3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "nombre": "ANEXO VII MODELO OFERTA ECONOMICA Y REDUCCION PLAZO DE REDACCION DEL PROYECTO.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VI3xA2IjraSbbNiyq5c3%2BjajtnVBFp/A1N7JWN9iUhf0nUfpkWeSUFDpLneizRxr5LlmKS4eW0%2BKCI7FYNB98nSmcw5pK0EokrHeNhx/i18C1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "nombre": "ANEXO IV  DECLARACON UNION DE EMPRESAS.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=i6ACKann6S2UOXNIOyZS19dDURXUU5AcBdjHBLM/n4hhXS8CbWRwKNwZ1KwJTlqtlb8dxsTfz41TNuDh6piGIkfK8SfXPaw2wxjXpoAJwbTVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "nombre": "ANEXO V  DECLARACION EN MATERIA DE SUBCONTRATACION.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/AktjH0YQyDEj1oPcxrDmLCJLP8MaQlbFrNpanYVKlLK6tqXAFPaV56PIuPxxEFVXy85l3LQXqgUYR7VMah2yoDQcqtqIe8nrXnncUF5w7Jt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "nombre": "ANEXO II DECLARACION SOBRE SI PROCEDERA O NO A INTEGRAR LA SOLVENCIA CON MEDIOS EXTERNOS.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5I4jIhvFLZVxqQQ/V%2BFgCFixjdfP%2B0H9KWopHDkcxgCg1aBFXjcKN2ExzPMWgfoNJ/z8D325hR2ztZOPMPb0V3RFYFeb8vg4qeIqbxd0Lc57QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "nombre": "ANEXO III COMPROMISO ADSCRIPCION DE MEDIOS PARA LA EJECUCION  DEL CONTRATO.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6AFhD/Vir2yUQLZyTSnpGgCq0RTqcD06Ov6hqVrwlYFfxLCyiujyDJS/Dj1H1FgeoYEbEqMLBWnEcCwS6VLWnUvi7j1GaXF0SYAIpLOy9gYZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "nombre": "espd-request.xml",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=op/KdTCf1zUyafLusjPKuVWER1q%2BF8pEjsADH7M60f0L2Pli0tYbECC6TcBHYgspqZFlg0V1FiggETg0RGyPEWytU3p1v5YPAVMWZjCn3r3VTD3T98KC0nSgQFM0q%2B5s"
+      }
+    ],
+    "organo": "Alcaldía del Ayuntamiento de Cullar Vega",
+    "importe": "152461.54",
+    "importe_num": 152461.54,
+    "fecha_limite": "2026-12-14",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "138/2026 (Gest 11231/2026)",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacción de proyecto básico y ejecución, intervención arqueológica y seguridad y salud, y ejecución de las obras de conservación y restauración de Bienes de interés cultural en Almuñécar, TRAMO DE ACUEDUCTO ROMANO EN LA CARRERA y FÁBRICA DE SALAZONES EN EL PARQUE DEL MAJUELO, mediante Lotes. Subvencionado por el Patronato Provincial de Turismo de Granada.",
+    "updated": "2026-12-04T11:19:58.838+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=scSla3XB%2BcLkY6rls5tG9A%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "45454100",
+      "71351914",
+      "71317210",
+      "45212350",
+      "71242000",
+      "45454100",
+      "45212350",
+      "71317210",
+      "71242000",
+      "71351914",
+      "45454100",
+      "71242000",
+      "71317210",
+      "45212350",
+      "71351914"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=2WFodurpcCx3/XtVvYrhwERjypI85w/W0OQRL%2BmJl8GAFEYq2Jdkp50/0sjcE/QP0fqLSM8xrfjpHuGv9R6xC5myFMJcPUcgnoI02su1JYAZyAJWGsSt0OzTSTyw9JAs",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8W/hNSW5NRxh31biKU6jehhoRSenWO9ufN2ovp6OuFTPHcsCnGWEP6WrP%2BCgMY3Cu0z3NAN0HHzMD/DWhXQb2qx46NOuH14WX2aRjLZCO0J7QB3HKyQaFUExmUVQCerk",
+    "docs_adicionales": [],
+    "organo": "Alcaldía del Ayuntamiento de Almuñécar",
+    "importe": "129480",
+    "importe_num": 129480.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "PEA/254/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios profesionales de redacción de anteproyecto conceptual con contenido de proyecto básico y proyecto de ejecución, dirección de obra, asistencia técnica en licitación y documentación final de obra para la 'Actuación Integral de Regeneración de la Avenida Dr. Viel - Avenida Ronda La Mina', sitas en el Término Municipal de Lebrija (Sevilla).",
+    "updated": "2026-12-04T09:55:22.181+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XVgj64LTTeo3vLk2DU2Ddg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71251000",
+      "71247000",
+      "71248000",
+      "71322000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CgBl4aTm83f7XlBFDyWuckmv84hvwDJqN0bNmmliIu5X60jMZdfwTYLxcBozMkMwLiCCAvoFgWWBZAYKElGuwcJo0rMWSJnHAJmziUQxhu5t/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tNwlYv/hZDsqbyG3VqFftJSHcHvaKgXbPrTMHsnk4Aqw27PxinEtXP8UHvUNV1Eova/w7cmwnoLHrEPvxXDFjewNmMCqqF1k4NCQHUJwj0LDdQD9RyhUmzT4jZ2In4zL",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO IX- DACI EXTERNO.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kX/V19/Fz/bG1kAt6GFeltcd4XPWElQtg3kwXmKPXQ%2BXLX8L7dr93GKO7kSj4Fy4XWay1JVmCpaxeataXzfku2B8C1Ikl9mhwz%2BjyzH4SMNJOVDbGCDM%2BMigrvuVS7Rv"
+      },
+      {
+        "nombre": "ANEXO XII- REQUISITOS FONDOS FEDER.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=GSpgfLtFv9gUO22Gy2L32aZ5jsztapW2Qo3oaHp6V7d9DT3YNVsujdhtTmszOf276GfdQKh/Iq8RyIdJH38DlI75TrRJWcPm73X3I%2BK7UYWCx2e6p7hqtlp2aFupgHMr"
+      },
+      {
+        "nombre": "ANEXO III- DECLARACION RESPONSABLE.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pDwzB2fYByYwSTGgMzR1uWrROW9JIKD3dfjDe7dr1sJkDhVzGlIL5anmyCsiL5nPdF56/IGZ%2BMsHhnQV1UrXTj2VSk5wD2eYCXBixYKl81B45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "nombre": "ANEXO X- AUTORIZACION  FONDOS EUROPEOS.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=njpMz/NmzOeBRQckJr6muIcDQFc8URRGd2DJW4MbojaQ7%2BK%2BfqdejAXA8ZdrSng39/iFxMXdYKjpaQCHJiYUEp1QxZsxO34sIdlDURTZGuzfdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "nombre": "ANEXO V A VIII-OPCIONALES.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gb7WzUJWd4qtKvhT61w9rTMaIOcugLy63QB1dd7z%2BXIkdoWHrg1pyGPQH3lQlMmoYhMqrm9/smwblXHpTaGSQUvofSkLWtnq%2Bor2wS6KCN33GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "nombre": "ANEXO IV- MODELO DE PROPOSICION ECONOMICA Y AUTOBAREMACION.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1CJeB324NzlhmTGcEVC39Y8bdXOeq4UwrM6zjZb8S63qD%2BnbMihJ9m%2Bt9p5i7sEpmrwM3eAu55p6owmDDc1qpfTtvLA7uDVohTExNUfPeQQ//q7NB2iMZvNyf0xrJmjt"
+      },
+      {
+        "nombre": "ANEXO XI-DNSH.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=iVlyB8cejnFHnWHR0YlbQztqwlqu1oZL7D8S/5X/G3jDj7lTpZPPPOQRYF/aS%2BAuoJCJ6JyEyg6Oz3AjRWebN7PSEu0C0hxPf/yQbZ/E3xFt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "nombre": "ANEXO II- INSTRUCCIONES DEUC.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Njs2izLIDP7P2Z04AwJSez5ulCdx96x38f0UI3eKG1kIHPYq72hBE4U3JvvylbMCrH1Qf0cceUydx2qZo%2BR7Wufpt0%2BcLJ3jZEnhnanaWGbDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "nombre": "DEUC.xml",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wGSSzG7Es%2BDniwbr4AMv3aDNeIceFQa/ZsZlT0/Bho4YVWEQXFEA3SIbo%2BYW5tZWp2Ggc/8dFeAuYqi1Iqo0Vw7W6bwnlW1OFUkgjOKMdyYC1/zDIE0Kw/PWNnLS0Z0z"
+      }
+    ],
+    "organo": "Teniente Alcalde, Delegado de Contratación del Ayuntamiento de Lebrija",
+    "importe": "158604.76",
+    "importe_num": 158604.76,
+    "fecha_limite": "2026-12-21",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "523/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios para la redacción de proyectos técnicos, direcciones facultativas y coordinaciones de seguridad y salud para las actuaciones promovidas por el ayuntamiento de campillo de arenas en el marco del Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos",
+    "updated": "2026-12-03T22:08:08.376+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QxR3c8QPTC0tm4eBPtV6eQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71242000",
+      "71520000",
+      "71247000",
+      "71317210"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6Vp1jmUx4NaCdR8P/MgMu8WUA8DzvMY%2B2yjR3ZfTfLMP9Us5d5oMpTqEL%2B6olgLGVs14e2K9tEz3j7a0gmREgCvFbMTvEJGb%2B5pnKjU7gTV45ClyWkoJ44mKM70IFcOu",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ou/pBVVpz8fPmOI0OvHcFOTSJjkhxPGhR/E2ibxQV5Sf6yTTfob30o6QUM0A5ioL6a9bLmJsyL4lqvMjFJdd63Q0m8RgKBU9rF%2BQid8zJi/VTD3T98KC0nSgQFM0q%2B5s",
+    "docs_adicionales": [
+      {
+        "nombre": "Cuadro resumen.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lKRg09CStjl/nMDpBVQSTBKpSQZ0aioMdUxd7NkUiV5nWhQUMV69RzxfAZq93NhuUzu%2BJlxfMjVKbGV2jbzvZ09hfLbk2yIMmaB1WFlRjfCHAj0WEJrB5sP7amrh2jBD"
+      },
+      {
+        "nombre": "Anexos.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KBxdr4vPL1Lkb%2B4GFS9n0yZVY6Pb8xst5xh1xtHeXHtJCcmJuijUzn3Eba39bzgIozec6zUNBetcy0OGdJhL8f0COMf4T9UhfB/yoYyEMA76CYyL7SIrUOBFfNf52ZqA"
+      }
+    ],
+    "organo": "Alcaldia del Ayuntamiento de Campillo de Arenas",
+    "importe": "160385.27",
+    "importe_num": 160385.27,
+    "fecha_limite": "2026-12-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "P4103000H-2026/000107-PEA",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Contrato de Servicios. Procedimiento abierto simplificado.",
+    "updated": "2026-12-03T14:32:52.825+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5hZSJ5sNdkGdkQsA7ROvsg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71356200",
+      "71242000",
+      "71247000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8Ur%2BBoNYWKyQttow86G%2BQSHJY/0a6WQZHQOOpbTASRLOD5yJiD0GmkW3nmxzaj4BybjmOg/%2B00LlEryM8TH7nFyemPpS240CG/lcGAGMGLJt/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SbacyD1Lg8xvcPhIComPcKYw2bhFuPk06RKJwMYIn%2BsmUWz4pt9YXFguz9WSU3HeJOPvaJkuZu7gSI4Ek5yLSD/XlS568iYxPxJDI1RqjKo//q7NB2iMZvNyf0xrJmjt",
+    "docs_adicionales": [],
+    "organo": "Alcaldía del Ayuntamiento de Castilleja del Campo",
+    "importe": "51685",
+    "importe_num": 51685.0,
+    "fecha_limite": "2026-12-23",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "CA-0145-2026-00-A",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Contratación de los trabajos de redacción  Modificación Puntual del PGOU, referida al Sistema general Viario 1.3. entre Acceso Sur y Sistema General Parque Urbano P.3.2.2. del PGOU de Algeciras.",
+    "updated": "2026-12-03T13:29:35.864+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EEk1ZKGfeNEadbH3CysQuQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71410000",
+      "71310000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bkJwShLOJTyujkWkaHknq8zI%2BQ04dXS1fRr/XE2m3wthIghOC/aqMkLGSFsDnJIgdIr8ZthBoltDkcCPTJteF2qRUG7FigsyxU6xEk4mdpA//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zfdAViCSk%2B%2BbFAvuk6lGjcsssckdYjR5g1QB9ylsCYiiu2c99w8kM9g4rAowknzeHAyA31XeoSq/AZpyi9A6pT3sXuHQWdU4bnscuBM7lluHAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [],
+    "organo": "Delegación Especial del Estado en el Consorcio de la Zona Franca de Cádiz",
+    "importe": "55000",
+    "importe_num": 55000.0,
+    "fecha_limite": "2027-01-22",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "2026/AR46U/00002166E",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "(TA) Contrato de servicio para el estudio técnico del sistema de seguridad de la Base Naval de Rota.",
+    "updated": "2026-12-03T13:18:09.472+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2xiZuA2A3%2BwIYE3ZiZ%2BxmQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71300000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xk5UmdT1SZVj6qJ3IKFwK9w6o/3/zVvxxytWC65YIG6t9bwcJayWfX%2BNOo3KO6UuK9z85ET5vsNxPAf7tMbb6lS6jhOH6AY5f2WvgyJklDHVTD3T98KC0nSgQFM0q%2B5s",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vA83ILVlxaZ/caBZ61CyP045qUb2GHN/4sJzLfrBafD1d0MlBgxlrhcc5lVnoeGllSS%2BFIbhToqlp41D/yepDUVT68gFdKXwiijS3biNekPfdyQgZAdTm3EfcUAC7CJ6",
+    "docs_adicionales": [],
+    "organo": "Intendente de Rota",
+    "importe": "33057.85",
+    "importe_num": 33057.85,
+    "fecha_limite": "2027-01-04",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "2",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
   }
 ]

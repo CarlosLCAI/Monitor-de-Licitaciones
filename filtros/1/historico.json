@@ -1604,7 +1604,7 @@
   },
   {
     "folder_id": "P4107100B-2026/001234-PEA",
-    "estado": "EV",
+    "estado": "ADJ",
     "titulo": "Redacción proyecto reforma Casa Consistorial y Dirección Facultativa",
     "updated": "2026-08-17T13:34:05.266+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lOR%2BxjnAtpWS81gZFETWmA%3D%3D",
@@ -1629,10 +1629,10 @@
       "fecha_analisis": "2026-08-18T03:53:36.357536+00:00"
     },
     "fecha_captura": "2026-08-18",
-    "estado_anterior": "PUB",
-    "resultado": null,
-    "estado_cambiado_el": "2026-10-15",
-    "estado_updated": "2026-10-15T13:19:39.457+02:00"
+    "estado_anterior": "EV",
+    "resultado": "adjudicada",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-03T12:53:59.833+01:00"
   },
   {
     "folder_id": "5456/2026",
@@ -1676,7 +1676,7 @@
   },
   {
     "folder_id": "55/2026",
-    "estado": "EV",
+    "estado": "ADJ",
     "titulo": "Servicio asistencia técnica destinado a disponer de un equipo técnico cualificado para redacción de Proyectos Básicos y de Ejecución, elaboración de Estudios Básicos de Seguridad y Salud, y realización de los trabajos, correspondientes a actuaciones de mejora de accesibilidad e instalación de ascensores en edificios residenciales de vivienda colectiva beneficiarios ayudas Municipal 2024.",
     "updated": "2026-08-24T12:35:29.309+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VVaCe715rqCAAM7L03kM8A%3D%3D",
@@ -1701,8 +1701,8 @@
       "fecha_analisis": "2026-08-25T03:55:52.711452+00:00"
     },
     "fecha_captura": "2026-08-25",
-    "resultado": null,
-    "estado_updated": "2026-11-11T07:48:14.977970+00:00",
+    "resultado": "adjudicada",
+    "estado_updated": "2026-12-04T13:43:40.864+01:00",
     "docs_adicionales": [
       {
         "nombre": "espd-request.pdf",
@@ -1712,7 +1712,9 @@
         "nombre": "espd-request.xml",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=lrcqFC85QxmRtdmDdbeNd9ZctXPzxOPS1agsC9oWn8VGYBDvU74zJuhg0/CDLx7CfFSz%2Bh8eY7emn4MZ4EYLzY/2DD8mmWk2i0f7yZ96XiuB0nvVKRzfe4rpHcnlPhSZ"
       }
-    ]
+    ],
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-10"
   },
   {
     "folder_id": "453/2026",
@@ -3458,8 +3460,8 @@
   },
   {
     "folder_id": "CONT26088",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Servicio temporal de limpieza de muelles públicos, limpieza de superficies de depósito y almacenaje, recogida de residuos sólidos no peligrosos, desratizazción, desinsectación, desinfección, control de plagas y poblaciones de animales y mantenimiento de jardinería y riego de la zona de servicio del Puerto de Sevilla. ",
     "updated": "2026-10-28T09:12:08.683+01:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MZdqo2hXY9W8ebB%2FXTwy0A%3D%3D",
@@ -3485,9 +3487,9 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-10-28",
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-11-18",
-    "estado_updated": "2026-11-17T07:02:42.404+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-10",
+    "estado_updated": "2026-12-04T13:26:13.742+01:00"
   },
   {
     "folder_id": "1/2026",
@@ -4754,20 +4756,24 @@
       "71317210",
       "71200000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=j7JLZZPS4JmSxfbDcI2xKu4gwioCL0k6PL506fa8Yp97z3UxOkoAn4ai%2BRDhikI2rSx9zJpP7pdyqkCYIo1LNItytGYoWyw6zv8YWVlieOyCx2e6p7hqtlp2aFupgHMr",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v9F7vGH2nxGMU5kiRETTNbTJfk1bhtopx7FIwzjigNmuQ3O8O99AtnY5RAmkbSK5e4hpUfFiQvJriDM1JxKojaws9NjZqvHOhvsPlAbQ8cL6CYyL7SIrUOBFfNf52ZqA",
     "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CAI6Ufe7NPY3HelkQ2blyh25Hm39ifBlD3pnoN4S35OfzO%2BkGSBMeUBzSn3wMl/mflsitAFKUogY7qPU1flKEPFD/fSZ0Mn1/wZ1i4%2BYdLx7QB3HKyQaFUExmUVQCerk",
     "docs_adicionales": [],
     "organo": "Alcaldía del Ayuntamiento de Cogollos de la Vega",
     "importe": "50359.53",
     "importe_num": 50359.53,
-    "fecha_limite": "2026-12-10",
+    "fecha_limite": "2027-01-04",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "9",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-12"
+    "fecha_captura": "2026-11-12",
+    "pliego_cambiado_el": "2026-12-10",
+    "fecha_limite_anterior": "2026-12-10",
+    "fecha_limite_cambiada_el": "2026-12-10",
+    "estado_updated": "2026-12-03T11:41:55.764+01:00"
   },
   {
     "folder_id": "1583/2026",
@@ -5831,5 +5837,103 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-11-28"
+  },
+  {
+    "folder_id": "2026/163",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "servicio de asistencia técnica consistente en levantamiento topográfico, redacción del proyecto de ejecución, dirección de obra y coordinación de seguridad y salud. reurbanización de la calle fuente. Atajate.málaga.",
+    "updated": "2026-12-04T14:11:44.851+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PL%2FCl6Q5a2Sqb7rCcv76BA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1FEOClUqEhVv56wvWKI19Va/UGvUGYOFXJOYWzvxc27hbFFmb4jnf0EpdRnvhQV7FxtDiAX2n36ae/FudruSaNH79hhTmmqoKb7bRZgdBKDfdyQgZAdTm3EfcUAC7CJ6",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=i3tqmlzZc/nNCxAuBS23r2atJuwuGnuA8IKiYLqQXI%2BsF4ZOvAhLs0iAXuMdCnRkA6b%2BMxr72Ii41I/HiL1EhOt68H6ZwYwD6GySuk6j9U1t/o8fNevwsujgRzaBbugn",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO II PROPUESTA ECONOMICA.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ybtYKenPhQcCz6jW2FW9enZYt/6ZxocQBbpxSV5cCjMT1L90lS59fO6sk6gp0/eXsAmFQhtGpAKUhn4MTNxPmbgYomte285IW7dUTtnNrd3fdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "nombre": "ANEXO I DECLARACION RESPONSABLE.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=x7lNejRAgkXr5GBN0zqooEy8TrHlV%2BqvgTabMQlPoKL5HfsNrh04UZ0fJ44masWQJorHoDHl7fQagwfDmw/j90QDCPvgbn0QuyZYNLUQsV%2B1aXEvq3KHa/AEHgtDrQw0"
+      }
+    ],
+    "organo": "Alcaldía del Ayuntamiento de Atajate",
+    "importe": "20608.88",
+    "importe_num": 20608.88,
+    "fecha_limite": "2026-12-19",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "CA-0145-2026-00-A",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Contratación de los trabajos de redacción  Modificación Puntual del PGOU, referida al Sistema general Viario 1.3. entre Acceso Sur y Sistema General Parque Urbano P.3.2.2. del PGOU de Algeciras.",
+    "updated": "2026-12-03T13:29:35.864+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EEk1ZKGfeNEadbH3CysQuQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71410000",
+      "71310000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bkJwShLOJTyujkWkaHknq8zI%2BQ04dXS1fRr/XE2m3wthIghOC/aqMkLGSFsDnJIgdIr8ZthBoltDkcCPTJteF2qRUG7FigsyxU6xEk4mdpA//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zfdAViCSk%2B%2BbFAvuk6lGjcsssckdYjR5g1QB9ylsCYiiu2c99w8kM9g4rAowknzeHAyA31XeoSq/AZpyi9A6pT3sXuHQWdU4bnscuBM7lluHAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [],
+    "organo": "Delegación Especial del Estado en el Consorcio de la Zona Franca de Cádiz",
+    "importe": "55000",
+    "importe_num": 55000.0,
+    "fecha_limite": "2027-01-22",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "DEA-CON 11/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios de Asistencia Técnica Multidisciplinar para la Redacción de Planes Especiales de Adecuación Ambiental y Territorial de Agrupaciones de edificaciones irregulares -PEAAT-, en determinados ámbitos del término municipal de Chiclana de la Frontera (Cádiz). ",
+    "updated": "2026-12-03T10:20:23.297+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ekVJ9uFy54hq1DdmE7eaXg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "79100000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Kxn7XWR5rgTXqYF06%2BV8ikUY3yRwDDvQ0Chd45NnxYQCaDoU0yp4PurmeMfOEiBRMSpGPiVIz8EuwFQUuLy5ghDsnyxYuN8mgJNZnUousXCB0nvVKRzfe4rpHcnlPhSZ",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Gmazn46JfXYZdsRkoFuP7tSUOEbjYjhutIiEG4PGaHVeGecV/6Mal846xkqUoIWE212XkFdcrHTI6/B4ViIWORE9wNDLTJsv7AJeoZ6eRZtt/o8fNevwsujgRzaBbugn",
+    "docs_adicionales": [
+      {
+        "nombre": "Modelo Curriculum Vitae miembros Equipo Redactor -incluir Sobre 3- PEAAT 11 26.ods",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Uzzel1tapk64T8m/TwAzY0YjkMY6gszM0DZDvp%2B2E/t1ubCpidVoutuFOPgpREedsKW5sikyCW8KgtyazMPtR80cn6o4pDjv8ALo77yzV17fdyQgZAdTm3EfcUAC7CJ6"
+      }
+    ],
+    "organo": "Dirección de Chiclana Natural S.A.",
+    "importe": "999000",
+    "importe_num": 999000.0,
+    "fecha_limite": "2027-01-04",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-10"
   }
 ]
