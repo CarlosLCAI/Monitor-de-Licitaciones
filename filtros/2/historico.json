@@ -956,7 +956,7 @@
   },
   {
     "folder_id": "PCO001202500843",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Concurso anónimo de proyectos con intervención de jurado para la rehabilitación del edificio claustral del Pazo de Arenaza, situado en Iñás, Oleiros, para ampliar su espacio de trabajo colaborativo (Coworking)",
     "updated": "2026-10-14T15:18:04.941+02:00",
@@ -989,7 +989,10 @@
         "nombre": "PCAP CAST.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=R4qebMyFQ%2Bxu%2BKx026mloj5QlHEp4GZco1RpX6ajM5McKnDuY59IwjphEGkNX/UdxSiIdNVnMt1fxW1O12FUoOWyhIUvMZlYndJjGm4yC636CYyL7SIrUOBFfNf52ZqA"
       }
-    ]
+    ],
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-11",
+    "estado_updated": "2026-12-09T17:50:09.750+01:00"
   },
   {
     "folder_id": "CONC2026000055",

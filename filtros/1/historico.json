@@ -853,8 +853,16 @@
         "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=a20ac93b-ccf3-4f14-a214-c936a12c6b94"
       },
       {
+        "nombre": "deuc.zip",
+        "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=9716dedd-0f57-4f34-839a-6cf1059a5775"
+      },
+      {
         "nombre": "029_adj_RESOL_MODIFICIACION_firm.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=tP/drgEe/HODT0jKVSDi4FBOTFwlxhdlCAYwh/jdePI5qhybBx4014zCXfgQXtYU1XHk55lTQgEhfI/7UKWkK32oH7Ig/AU0wG0qBVqTUqLVTD3T98KC0nSgQFM0q%2B5s&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D"
+      },
+      {
+        "nombre": "modelos.zip",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=INd6kZAoAlvf5a4KydPCI3mP%2BnfZcW/vvM4ynIDkxTyqsla205uHhA/rg6dnjFYK/Kx%2BqFpeOQajxUMJzbARid0%2BcJ6mf7mZYVk3blpSIg145ClyWkoJ44mKM70IFcOu"
       },
       {
         "nombre": "ANEXOII_SOLICITUD DE PARTICIPACION_nueva cat.docx",
@@ -863,14 +871,6 @@
       {
         "nombre": "RESOL_MODIFICACION CATEGORIAS_firmada.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IhN/EZDvVAaSOnKEgesVKQYipQhr6/fEpz8liT6QxU52srHjrBor3uKKXrJAHWmNe%2BgbGvuSSY85Joqh0HfaHz5CoInR2MpjBVMkNBlGIBuB0nvVKRzfe4rpHcnlPhSZ"
-      },
-      {
-        "nombre": "deuc.zip",
-        "url": "https://contrataciondelestado.es/wps/wcm/connect/PLACE_es/Site/area/docAccCmpnt?srv=cmpnt&cmpntname=GetDocumentsById&source=library&DocumentIdParam=9716dedd-0f57-4f34-839a-6cf1059a5775"
-      },
-      {
-        "nombre": "modelos.zip",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=INd6kZAoAlvf5a4KydPCI3mP%2BnfZcW/vvM4ynIDkxTyqsla205uHhA/rg6dnjFYK/Kx%2BqFpeOQajxUMJzbARid0%2BcJ6mf7mZYVk3blpSIg145ClyWkoJ44mKM70IFcOu"
       }
     ],
     "estado_anterior": "PUB",
@@ -2514,8 +2514,8 @@
   },
   {
     "folder_id": "REPARACION TORRE NOROESTE DEL CASTILLO  ZAGRA",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Contrato de Servicio de Redacción de Proyecto, Dirección de Obra, Dirección de ejecución de Obra y Coordinación de Seguridad y Salud para las Obras de Reparación de la Torre Noroeste del Castillo de Zagra, mediante Procedimiento Abierto y Licitación Electrónica.",
     "updated": "2026-10-06T14:55:27.194+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=R5Firk9x0%2BecCF8sV%2BqtYA%3D%3D",
@@ -2583,9 +2583,9 @@
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1FD61jYkNNS6p7HJ1TGHQTy/0tC0jlshvlBKm4J1aLMeam3liiVk%2BSwADQPq%2BvlFqH/JOJm0krKEKbHutCQaJ9IVFrEuKl/Zc7vzPv7VyJQ//q7NB2iMZvNyf0xrJmjt"
       }
     ],
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-10-26",
-    "estado_updated": "2026-10-26T11:21:26.303+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-11",
+    "estado_updated": "2026-12-09T11:23:16.663+01:00"
   },
   {
     "folder_id": "P4102900J-2026/000099-PEAS",
@@ -5935,5 +5935,39 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-10"
+  },
+  {
+    "folder_id": "230/2026-SER-011-007",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de Redacción del Proyecto Básico y de Ejecución, Estudio de Seguridad y Salud, Levantamiento Topográfico, Dirección de Obra, Dirección de Ejecución Material y Coordinación de Seguridad y Salud de la nueva conducción de abastecimiento de Olvera. Financiado al 100 % por la AGE, Ministerio de Política Territorial y Memoria Democrática, art. 7 RDL 5/2026, de 17 de febrero..",
+    "updated": "2026-12-09T09:41:19.869+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=z7g3PSMA4pazz8fXU2i3eQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71247000",
+      "71317210"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4Od%2BhMumHxPMo3r9D5SIghVxQfu2Ce9VBDutfss82BXdR5x3t27Of6bi/L6Fd3xbQHYEJbtq7oKgES8k7lE4MYQ0xWkppv84ZRwdRHBaW3%2B1aXEvq3KHa/AEHgtDrQw0",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BkFLefBxiszcH%2BK2l491kCAEd8WyMsGjPBCeeAb8n1NHzQTXnvnT5OtwTpm73Q3KQ6rjGoSuW130ym3GkxKPaKtQojHPpOUtzspYNGKyWGq1aXEvq3KHa/AEHgtDrQw0",
+    "docs_adicionales": [
+      {
+        "nombre": "anexos modelos.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KgFOa/mm5B4h3hr/Yd0AfAc/VwuBUXXVEBeiOsv24tEnT8obHG1coYO/H833G2FFdaBBoOJs2gmDFdh/tq6%2BEIV4y/b8NpKe5n8JrI7B4fKB0nvVKRzfe4rpHcnlPhSZ"
+      }
+    ],
+    "organo": "Presidencia de la Mancomunidad de Municipios de la Sierra de Cádiz",
+    "importe": "150500",
+    "importe_num": 150500.0,
+    "fecha_limite": "2026-12-24",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-11"
   }
 ]
