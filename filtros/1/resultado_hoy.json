@@ -1,30 +1,43 @@
 [
   {
-    "folder_id": "230/2026-SER-011-007",
+    "folder_id": "T26040901",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "Servicio de Redacción del Proyecto Básico y de Ejecución, Estudio de Seguridad y Salud, Levantamiento Topográfico, Dirección de Obra, Dirección de Ejecución Material y Coordinación de Seguridad y Salud de la nueva conducción de abastecimiento de Olvera. Financiado al 100 % por la AGE, Ministerio de Política Territorial y Memoria Democrática, art. 7 RDL 5/2026, de 17 de febrero..",
-    "updated": "2026-12-09T09:41:19.869+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=z7g3PSMA4pazz8fXU2i3eQ%3D%3D",
+    "titulo": "Proyectos y dirección de obras de la ampliación de talleres en las instalaciones de TUSSAM.",
+    "updated": "2026-12-11T10:56:41.714+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o7j39cWsK6NrSd8H4b2soA%3D%3D",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
       "71240000",
+      "71315000",
+      "71245000",
       "71247000",
-      "71317210"
+      "71248000",
+      "71317210",
+      "71242000",
+      "71223000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4Od%2BhMumHxPMo3r9D5SIghVxQfu2Ce9VBDutfss82BXdR5x3t27Of6bi/L6Fd3xbQHYEJbtq7oKgES8k7lE4MYQ0xWkppv84ZRwdRHBaW3%2B1aXEvq3KHa/AEHgtDrQw0",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BkFLefBxiszcH%2BK2l491kCAEd8WyMsGjPBCeeAb8n1NHzQTXnvnT5OtwTpm73Q3KQ6rjGoSuW130ym3GkxKPaKtQojHPpOUtzspYNGKyWGq1aXEvq3KHa/AEHgtDrQw0",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BK/VB8B8NF5Z6exPUM8ThWFrfcGaJiyy40V7srnhjHkEkgvki%2BhHKnnfuh/bBSRJBZc/7U/5bk0VLsFf/ftnTAL4AWokfs6xZrZIm/AKJh36CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZR%2BnOHL9xrsG/LiWp7FdAeoVSqN7UGYQGM20rZRD0hFCy1XKnO3jufAU2hDaha5gs2vbIUpFZ0qAil%2BO/7J71tUL0wg1%2BRcBQY3mA4oNQBgC1/zDIE0Kw/PWNnLS0Z0z",
     "docs_adicionales": [
       {
-        "nombre": "anexos modelos.docx",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=KgFOa/mm5B4h3hr/Yd0AfAc/VwuBUXXVEBeiOsv24tEnT8obHG1coYO/H833G2FFdaBBoOJs2gmDFdh/tq6%2BEIV4y/b8NpKe5n8JrI7B4fKB0nvVKRzfe4rpHcnlPhSZ"
+        "nombre": "ANEXO 5 PCAP PLAN DE CONTRATAS.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z96kejSL7PtIJOPYDtVt/Q92svii8%2BqjfYfj4ZSzf/B9/MPZ10QyvqYanbpnwO1aP8hQryByZDyz04%2B1VIJ8%2BWZR1%2BOi/c9Pl6YRqSQ8oIz6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 2 Anexo 1b Plano talleres inicial.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Nvda/lwTkhVaJD72%2BKeDEr8nlOCi1sL%2Bn4dutOdCVeEtGiUqQJyuekjg9MKkNTslN%2BKZUVCfi9TF%2BcjsYVmH8d8FuMhNq5YbqdLFlV3n0MT6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 1 Anexo 1a Plano general de planta.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tBrzojMMJNGT0PyDG%2BS44xWFaVfr5hYTImVVmfkzYw%2ByUO42wwQNVUseGSMn1j269d5DsKELBGbq3dEryADtFWpn0N/VKe/4Heb4bBmfBNu1aXEvq3KHa/AEHgtDrQw0"
       }
     ],
-    "organo": "Presidencia de la Mancomunidad de Municipios de la Sierra de Cádiz",
-    "importe": "150500",
-    "importe_num": 150500.0,
-    "fecha_limite": "2026-12-24",
+    "organo": "Comisión Ejecutiva de Transportes Urbanos de Sevilla, SAM",
+    "importe": "108000",
+    "importe_num": 108000.0,
+    "fecha_limite": "2026-12-28",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",

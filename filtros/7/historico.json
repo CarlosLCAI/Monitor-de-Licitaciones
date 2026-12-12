@@ -7115,7 +7115,7 @@
   },
   {
     "folder_id": "3625/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Creación de espacio educativo y cultural , Fase 1: Centro de Educación infantil con aparcamientos y tratamiento de parcela interior, en parcela  E.P., Sector 12-C, Altos del Albardinar, Mojácar (Almería).",
     "updated": "2026-11-16T09:55:08.193+01:00",
@@ -7153,7 +7153,9 @@
     "pliego_cambiado_el": "2026-11-21",
     "fecha_limite_anterior": "2026-11-30",
     "fecha_limite_cambiada_el": "2026-11-21",
-    "estado_updated": "2026-11-20T11:35:28.911+01:00"
+    "estado_updated": "2026-12-11T08:33:28.433+01:00",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-12"
   },
   {
     "folder_id": "2026/4026",
@@ -8327,7 +8329,7 @@
   },
   {
     "folder_id": "G8260/2026-C33/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "El objeto de contrato es la prestación de los servicios\r\nprofesionales necesarios para la Redacción de Proyecto, así\r\ncomo la Dirección de Obra, Dirección de Ejecución de Obra\r\ny Coordinación de Seguridad y Salud para la Remodelación\r\ndel PARQUE DEL AGUA en el municipio de Maracena",
     "updated": "2026-11-23T12:43:41.289+01:00",
@@ -8380,7 +8382,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-24"
+    "fecha_captura": "2026-11-24",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-12",
+    "estado_updated": "2026-12-11T12:20:58.585+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000373931",
@@ -10111,5 +10116,89 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-11"
+  },
+  {
+    "folder_id": "1934/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de coordinador en materia de seguridad y salud durante la ejecución de las obras sin proyecto a ejecutar por DUE en el TM de El Ejido",
+    "updated": "2026-12-11T11:15:15.953+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F%2BvzIqxR8UMS7pcxhTeWOg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71000000",
+      "71317210"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1dDCRTGsKuXVgPsYzH7NKu0DpWNMzLXHbx7EZ6uh0gJSFumwM4DkY3zlpUy7YvZnNV4/m7qzdkgnWF58uWDH7KgY5K2vg0gbK9NBebriUsb6CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0HAz9LZXWLCAwlXLZ2aT58mGuzOTYIctdPTirI19n1kv3SLI6M5KtLGHpQHjm19rpZs8YPNkMxGkqVROhz2W/7aQa7jQ/qVO1VUSP/hBGO5t/o8fNevwsujgRzaBbugn",
+    "docs_adicionales": [
+      {
+        "nombre": "1934-2026 ANEXOS.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jc9rLve2ymX%2BB4NQlPJQkGOiYzobbUlMPxQPfdDuoOR9d0SOT5xhc68FegLx%2B6frccSXXTNLcyzVYg3vq6C/iKuJ4BJVlUd%2BUlqqgw6NYN0C1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "nombre": "1934-2026 ANEXOS.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=YeiBP%2BFLnNiyLcllftlNltgO/fKQXHzbUn17ICA8LNcUrIugy0rHztnpWCJ79hRzyTISLb1ZfKrgsOqhKlJvHK4%2BLfgRj7E0bXuoGWLlUQd45ClyWkoJ44mKM70IFcOu"
+      }
+    ],
+    "organo": "Consejo de Administración de Desarrollo Urbanístico de El Ejido, S.L.",
+    "importe": "12000",
+    "importe_num": 28800.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "14",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "T26040901",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Proyectos y dirección de obras de la ampliación de talleres en las instalaciones de TUSSAM.",
+    "updated": "2026-12-11T10:56:41.714+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o7j39cWsK6NrSd8H4b2soA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71315000",
+      "71245000",
+      "71247000",
+      "71248000",
+      "71317210",
+      "71242000",
+      "71223000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BK/VB8B8NF5Z6exPUM8ThWFrfcGaJiyy40V7srnhjHkEkgvki%2BhHKnnfuh/bBSRJBZc/7U/5bk0VLsFf/ftnTAL4AWokfs6xZrZIm/AKJh36CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZR%2BnOHL9xrsG/LiWp7FdAeoVSqN7UGYQGM20rZRD0hFCy1XKnO3jufAU2hDaha5gs2vbIUpFZ0qAil%2BO/7J71tUL0wg1%2BRcBQY3mA4oNQBgC1/zDIE0Kw/PWNnLS0Z0z",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO 5 PCAP PLAN DE CONTRATAS.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z96kejSL7PtIJOPYDtVt/Q92svii8%2BqjfYfj4ZSzf/B9/MPZ10QyvqYanbpnwO1aP8hQryByZDyz04%2B1VIJ8%2BWZR1%2BOi/c9Pl6YRqSQ8oIz6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 2 Anexo 1b Plano talleres inicial.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Nvda/lwTkhVaJD72%2BKeDEr8nlOCi1sL%2Bn4dutOdCVeEtGiUqQJyuekjg9MKkNTslN%2BKZUVCfi9TF%2BcjsYVmH8d8FuMhNq5YbqdLFlV3n0MT6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 1 Anexo 1a Plano general de planta.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tBrzojMMJNGT0PyDG%2BS44xWFaVfr5hYTImVVmfkzYw%2ByUO42wwQNVUseGSMn1j269d5DsKELBGbq3dEryADtFWpn0N/VKe/4Heb4bBmfBNu1aXEvq3KHa/AEHgtDrQw0"
+      }
+    ],
+    "organo": "Comisión Ejecutiva de Transportes Urbanos de Sevilla, SAM",
+    "importe": "108000",
+    "importe_num": 108000.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
   }
 ]

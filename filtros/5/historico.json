@@ -10683,7 +10683,7 @@
     "cpv_codes": [
       "71400000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=68gt1Oz//x2FOPIJUvGWDmkRuf4CAtOkOKEfygzvkheRLrKzW7CimITottMIk0PFuLEWY9nrhUsSgMbn6o/UZpy0cDUvQtB39Hh7%2Bhi%2BDrAZyAJWGsSt0OzTSTyw9JAs",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=chYctSTHTncFoPzHKDm1uVsfDM3KgQBeX3cCtl5QqJtoCR%2BNx8antJIvlPqlQQPkJgi79JOtZMGJsp/QhRK%2BvlyhgVZAwtwSfbYDgDhBO9D3GVhXrFFqN7yFncy7YfRK",
     "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ugyHVU%2BOn62i0uWhf0AFGC%2BNML9VtHXNZr3VZwiiiSeMJxHOIIAFhIGL48sqBw4w7NCo1ZCRcoGijo57CyxSJJp9058o2/jB%2BN7V7zCEF%2Bo//q7NB2iMZvNyf0xrJmjt",
     "docs_adicionales": [
       {
@@ -10738,7 +10738,7 @@
     "organo": "Alcaldía del Ayuntamiento de Paterna de Rivera",
     "importe": "99414.05",
     "importe_num": 99414.05,
-    "fecha_limite": "2026-12-03",
+    "fecha_limite": "2026-12-31",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "9",
@@ -10953,7 +10953,11 @@
     },
     "revisado_humano": true,
     "revisado_fecha": "2026-11-16T10:47:59.923Z",
-    "revisado_por": "Belén Fernández"
+    "revisado_por": "Belén Fernández",
+    "pliego_cambiado_el": "2026-12-12",
+    "fecha_limite_anterior": "2026-12-03",
+    "fecha_limite_cambiada_el": "2026-12-12",
+    "estado_updated": "2026-12-11T13:21:46.439+01:00"
   },
   {
     "folder_id": "2026/00057",
@@ -12037,7 +12041,7 @@
   },
   {
     "folder_id": "G8260/2026-C33/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "El objeto de contrato es la prestación de los servicios\r\nprofesionales necesarios para la Redacción de Proyecto, así\r\ncomo la Dirección de Obra, Dirección de Ejecución de Obra\r\ny Coordinación de Seguridad y Salud para la Remodelación\r\ndel PARQUE DEL AGUA en el municipio de Maracena",
     "updated": "2026-11-23T12:43:41.289+01:00",
@@ -12090,7 +12094,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-24"
+    "fecha_captura": "2026-11-24",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-12",
+    "estado_updated": "2026-12-11T12:20:58.585+01:00"
   },
   {
     "folder_id": "0633/2026",
@@ -14232,5 +14239,205 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-11"
+  },
+  {
+    "folder_id": "262/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "La prestación del servicio de representación en el mercado eléctrico para la venta de los excedentes de energía generados por la instalación solar fotovoltaica ubicada en el depósito del Chaparral, titularidad del Consorcio. ",
+    "updated": "2026-12-11T14:09:22.513+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=P5V6bS%2FbZxB6nTs9LZ9RhQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71314000",
+      "79415000",
+      "71314200"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/unUGvu%2BwKgiLYHXSJ6CQ0fVrPzFdwwcH9KNAsPehzBni9ARIMbkBndtDeafrBdr1CM7/Wh%2BHOMWbDjf%2BIRmterVGlDLjl4pU0BFAXjTDjuB0nvVKRzfe4rpHcnlPhSZ",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jV/XoHwJFqu59/Qd4hQDyozxpgGrS0w8kFCyOd%2BF9UQiulpR%2BomNhDU158cnp5tOdK0JBh/9hc5eZImOgPGl9GW/hN9W2KFsTKH6mLGaxnwZyAJWGsSt0OzTSTyw9JAs",
+    "docs_adicionales": [],
+    "organo": "Asamblea del Consorcio para el Desarrollo de la Vega Sierra Elvira",
+    "importe": "3744",
+    "importe_num": 6240.0,
+    "fecha_limite": "2026-12-29",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "SE2026/64",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de Sonorización, Iluminación, Equipo Complementario, Asistencia Técnica y Producción, para la programación de la Concejalía de Cultura.",
+    "updated": "2026-12-11T13:40:57.046+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kwatAOSYNeA36J9Lctlsuw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71318100",
+      "71356200",
+      "32342410",
+      "92370000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=24vnleX5Y/rlzGAW5ITSsXHDhWhCnxHP7MAiyyRXCoPJYvpiIPwextHucrZiXADNFHb1fPZ5QfzgtdvMOilM3QdJnqRC0C1FdfDnljX7ZYoC1/zDIE0Kw/PWNnLS0Z0z",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1uzAViQGq71KxYaWhraCKakliEVofQRw34ViqHmWHYn1mYhWkrmKeqnue9vVKA0xlUZxq7WaXE71QEykThIzSKv%2BpylYOUTKSvGXv8esb5wC1/zDIE0Kw/PWNnLS0Z0z",
+    "docs_adicionales": [
+      {
+        "nombre": "Anexo I Presentacion Ofertas - PDF RELLENABLE.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=I8fN756Y%2BZN6qaQefnjx1HL27WOHqgvNNl9pXT8kPmSxj2n8//sOq4BnJn8vC2awNPTxJKBwTDqsHO29qS%2BqcBXkQoHNX/bahkJZ2vV5HI1JOVDbGCDM%2BMigrvuVS7Rv"
+      },
+      {
+        "nombre": "DEUC SE2026 64.xml",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kcbHdy%2BRMGjMu6haHVfSdXlOWkLxUUz779CR77gTd3oTyqeQnBxStRoCdRXkWQtXDncONpqzj4D8qIytL3CyLiiOsdKijcHeu5f/iDzVw8%2BB0nvVKRzfe4rpHcnlPhSZ"
+      }
+    ],
+    "organo": "Junta de Gobierno Local del Ayuntamiento de Cartagena",
+    "importe": "150000",
+    "importe_num": 150000.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "T26040901",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Proyectos y dirección de obras de la ampliación de talleres en las instalaciones de TUSSAM.",
+    "updated": "2026-12-11T10:56:41.714+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o7j39cWsK6NrSd8H4b2soA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71315000",
+      "71245000",
+      "71247000",
+      "71248000",
+      "71317210",
+      "71242000",
+      "71223000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BK/VB8B8NF5Z6exPUM8ThWFrfcGaJiyy40V7srnhjHkEkgvki%2BhHKnnfuh/bBSRJBZc/7U/5bk0VLsFf/ftnTAL4AWokfs6xZrZIm/AKJh36CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZR%2BnOHL9xrsG/LiWp7FdAeoVSqN7UGYQGM20rZRD0hFCy1XKnO3jufAU2hDaha5gs2vbIUpFZ0qAil%2BO/7J71tUL0wg1%2BRcBQY3mA4oNQBgC1/zDIE0Kw/PWNnLS0Z0z",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO 5 PCAP PLAN DE CONTRATAS.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z96kejSL7PtIJOPYDtVt/Q92svii8%2BqjfYfj4ZSzf/B9/MPZ10QyvqYanbpnwO1aP8hQryByZDyz04%2B1VIJ8%2BWZR1%2BOi/c9Pl6YRqSQ8oIz6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 2 Anexo 1b Plano talleres inicial.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Nvda/lwTkhVaJD72%2BKeDEr8nlOCi1sL%2Bn4dutOdCVeEtGiUqQJyuekjg9MKkNTslN%2BKZUVCfi9TF%2BcjsYVmH8d8FuMhNq5YbqdLFlV3n0MT6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 1 Anexo 1a Plano general de planta.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tBrzojMMJNGT0PyDG%2BS44xWFaVfr5hYTImVVmfkzYw%2ByUO42wwQNVUseGSMn1j269d5DsKELBGbq3dEryADtFWpn0N/VKe/4Heb4bBmfBNu1aXEvq3KHa/AEHgtDrQw0"
+      }
+    ],
+    "organo": "Comisión Ejecutiva de Transportes Urbanos de Sevilla, SAM",
+    "importe": "108000",
+    "importe_num": 108000.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "2026/107Z",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "La prestación de los servicios técnicos de sonorización e iluminación necesarios para el desarrollo de los distintos eventos programados por las Concejalías de Festejos, Turismo, Comercio, Cultura, Juventud y Deportes, entre otras, del Ayuntamiento de San Pedro del Pinatar. ",
+    "updated": "2026-12-11T10:43:42.007+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Pp3qQNcfj47%2B9FIQYNjeQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "51313000",
+      "71318100"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=am234Q5njFw6eSA1AHIHpuU8NOA2G9m244dAMu8n9Fwa5e8QEdmtxynfu7dLaYlPOI9fykABUHMI6YeU%2B6a2sFhbrEyJ4ZFaDMMAqbopq2J45ClyWkoJ44mKM70IFcOu",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=sL0AJoiW1Q2a7sdJQMrxqWa%2BQebDfVOD19HZHGeBStPBcM405Gkikfy4JpUEkKzm7umaIlojLCrfAIdvSnU5IK00kvqIda02hqjNEPhotDKB0nvVKRzfe4rpHcnlPhSZ",
+    "docs_adicionales": [],
+    "organo": "Junta de Gobierno del Ayuntamiento de San Pedro del Pinatar",
+    "importe": "146000",
+    "importe_num": 481800.0,
+    "fecha_limite": "2027-01-11",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "90/2026 (Presidencia de la Mancomunidad)",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Prestación del servicio de recogida periódica de residuos de papel y cartón generados en las oficinas de la Mancomunidad de Municipios Juncaril-Asegra, incluyendo su retirada de las instalaciones, transporte y entrega a un gestor autorizado\r\npara su correcta gestión y posterior reciclaje, de conformidad con la normativa medioambiental vigente. ",
+    "updated": "2026-12-11T10:30:23.298+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zBVcOeze9pXua%2Fi14w%2FPLA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "90511400"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=h8wvjhxW6FK02AMFG8GajFlDArUuD%2Bh3mx22AiUuuFMo2Hl6i69fI4SZVnd%2BcOVvDDkTVMbvF8jZCEW6GnYZNgUFtrI0DJmo5X5qO2u%2BeDbDdQD9RyhUmzT4jZ2In4zL",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K2rA9JzP7XlcdGJGIZIZr8r5u/SMG3B5Q5tP4ZlJoegN4guFP9WfeLCVptg/4pq6IeQUH%2B/PWcRx4mZMh3qGyxUYVgMGvn9TOfhHK%2BEp5wTDdQD9RyhUmzT4jZ2In4zL",
+    "docs_adicionales": [],
+    "organo": "Presidencia de la Mancomunidad de Municipios de Juncaril-Asegra, Albolote-Peligros",
+    "importe": "600",
+    "importe_num": 600.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "14",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "TSA0084025",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "UT2 Servicio de contenedores, transporte y gestión de residuos, para las obras de remediación ambiental de residuos mineros y emplazamientos afectados por la minería en los TT.MM. De Cartagena-La Unión.",
+    "updated": "2026-12-11T09:59:46.188+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jh6goY4x8bbN3k3tjedSGw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "90500000",
+      "90500000",
+      "90500000",
+      "90500000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LHeAgyvOb5s/o5OZaVL319nQQo4NSCtRhm1MhnOlmoOVLYLeY9Uy002uBPk9RVf9JAshobncj/8D4bdmj96PAQoBSNX8LeCGH8rTcvEBswuHAj0WEJrB5sP7amrh2jBD",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=sXKFto/QLE0Ut0KdA/gdmYuNDhab0Az7oEWjz%2BXbR58mDB6GSeKZngRqd1LWT1kDO8oVOtpG/ieovw7lQjYI%2B4gg90xpMCSVKpICnaOGI3R7QB3HKyQaFUExmUVQCerk",
+    "docs_adicionales": [],
+    "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+    "importe": "61570",
+    "importe_num": 61570.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
   }
 ]

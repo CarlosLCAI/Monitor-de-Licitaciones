@@ -4787,7 +4787,7 @@
     "cpv_codes": [
       "71400000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=68gt1Oz//x2FOPIJUvGWDmkRuf4CAtOkOKEfygzvkheRLrKzW7CimITottMIk0PFuLEWY9nrhUsSgMbn6o/UZpy0cDUvQtB39Hh7%2Bhi%2BDrAZyAJWGsSt0OzTSTyw9JAs",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=chYctSTHTncFoPzHKDm1uVsfDM3KgQBeX3cCtl5QqJtoCR%2BNx8antJIvlPqlQQPkJgi79JOtZMGJsp/QhRK%2BvlyhgVZAwtwSfbYDgDhBO9D3GVhXrFFqN7yFncy7YfRK",
     "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ugyHVU%2BOn62i0uWhf0AFGC%2BNML9VtHXNZr3VZwiiiSeMJxHOIIAFhIGL48sqBw4w7NCo1ZCRcoGijo57CyxSJJp9058o2/jB%2BN7V7zCEF%2Bo//q7NB2iMZvNyf0xrJmjt",
     "docs_adicionales": [
       {
@@ -4842,7 +4842,7 @@
     "organo": "Alcaldía del Ayuntamiento de Paterna de Rivera",
     "importe": "99414.05",
     "importe_num": 99414.05,
-    "fecha_limite": "2026-12-03",
+    "fecha_limite": "2026-12-31",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "9",
@@ -5057,7 +5057,11 @@
     },
     "revisado_humano": true,
     "revisado_fecha": "2026-11-16T10:47:59.923Z",
-    "revisado_por": "Belén Fernández"
+    "revisado_por": "Belén Fernández",
+    "pliego_cambiado_el": "2026-12-12",
+    "fecha_limite_anterior": "2026-12-03",
+    "fecha_limite_cambiada_el": "2026-12-12",
+    "estado_updated": "2026-12-11T13:21:46.439+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000354263",
@@ -5297,7 +5301,7 @@
   },
   {
     "folder_id": "G8260/2026-C33/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "El objeto de contrato es la prestación de los servicios\r\nprofesionales necesarios para la Redacción de Proyecto, así\r\ncomo la Dirección de Obra, Dirección de Ejecución de Obra\r\ny Coordinación de Seguridad y Salud para la Remodelación\r\ndel PARQUE DEL AGUA en el municipio de Maracena",
     "updated": "2026-11-23T12:43:41.289+01:00",
@@ -5350,7 +5354,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-24"
+    "fecha_captura": "2026-11-24",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-12",
+    "estado_updated": "2026-12-11T12:20:58.585+01:00"
   },
   {
     "folder_id": "26.114.GCNI3602.PY.04",
@@ -5969,5 +5976,52 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-11"
+  },
+  {
+    "folder_id": "T26040901",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Proyectos y dirección de obras de la ampliación de talleres en las instalaciones de TUSSAM.",
+    "updated": "2026-12-11T10:56:41.714+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o7j39cWsK6NrSd8H4b2soA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71315000",
+      "71245000",
+      "71247000",
+      "71248000",
+      "71317210",
+      "71242000",
+      "71223000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BK/VB8B8NF5Z6exPUM8ThWFrfcGaJiyy40V7srnhjHkEkgvki%2BhHKnnfuh/bBSRJBZc/7U/5bk0VLsFf/ftnTAL4AWokfs6xZrZIm/AKJh36CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ZR%2BnOHL9xrsG/LiWp7FdAeoVSqN7UGYQGM20rZRD0hFCy1XKnO3jufAU2hDaha5gs2vbIUpFZ0qAil%2BO/7J71tUL0wg1%2BRcBQY3mA4oNQBgC1/zDIE0Kw/PWNnLS0Z0z",
+    "docs_adicionales": [
+      {
+        "nombre": "ANEXO 5 PCAP PLAN DE CONTRATAS.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z96kejSL7PtIJOPYDtVt/Q92svii8%2BqjfYfj4ZSzf/B9/MPZ10QyvqYanbpnwO1aP8hQryByZDyz04%2B1VIJ8%2BWZR1%2BOi/c9Pl6YRqSQ8oIz6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 2 Anexo 1b Plano talleres inicial.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Nvda/lwTkhVaJD72%2BKeDEr8nlOCi1sL%2Bn4dutOdCVeEtGiUqQJyuekjg9MKkNTslN%2BKZUVCfi9TF%2BcjsYVmH8d8FuMhNq5YbqdLFlV3n0MT6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "05 1 Anexo 1a Plano general de planta.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tBrzojMMJNGT0PyDG%2BS44xWFaVfr5hYTImVVmfkzYw%2ByUO42wwQNVUseGSMn1j269d5DsKELBGbq3dEryADtFWpn0N/VKe/4Heb4bBmfBNu1aXEvq3KHa/AEHgtDrQw0"
+      }
+    ],
+    "organo": "Comisión Ejecutiva de Transportes Urbanos de Sevilla, SAM",
+    "importe": "108000",
+    "importe_num": 108000.0,
+    "fecha_limite": "2026-12-28",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-12"
   }
 ]
