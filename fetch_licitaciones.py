@@ -1189,7 +1189,13 @@ def leer_feed(nombre, url_inicial, contextos, limite_fecha, fecha_captura_hoy):
         entries = root.findall('atom:entry', NS)
 
         if not entries:
-            break
+            # Página sin entradas: el feed rota su primera página cada noche (a las 03:00) y queda vacía hasta que
+            # se publica algo nuevo; las entradas del día anterior están ya en la página siguiente. Antes se paraba
+            # aquí y no se leía nada (el feed «agregadas» dio 0 entradas el 13 y el 14 de diciembre). Se sigue por el
+            # enlace «siguiente»; si no hay, acaba el bucle.
+            url_actual = get_next_link(root)
+            time.sleep(2)
+            continue
 
         parar = False
         for entry in entries:
