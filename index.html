@@ -458,6 +458,7 @@
     font-size: 15px;
     color: var(--teal-texto);
   }
+  .filtro-resumen { margin: 5px 0 0; font-size: 12px; line-height: 1.35; color: var(--ink-soft); }
   /* Selector de filtros en pastillas: riel redondeado y deslizable, todas las pastillas del mismo ancho */
   .fp-wrap { position: relative; margin: -14px 0 20px; }
   .fp-riel {
@@ -758,6 +759,7 @@
         <span id="filtro-activo-nombre">Todos los filtros</span>
         <button id="btn-detalle-filtro" aria-label="Ver criterios del filtro">⋯</button>
       </div>
+      <p class="filtro-resumen" id="filtro-activo-resumen"></p>
     </div>
     <div>
       <p class="label">Resultados visibles</p>
@@ -2894,6 +2896,41 @@ function actualizarFlechasFiltros() {
   document.getElementById('fp-der').classList.toggle('visible', riel.scrollLeft + riel.clientWidth < riel.scrollWidth - 2);
 }
 
+// Línea corta con los criterios del filtro activo (el detalle completo sigue en el botón «⋯»).
+function textoResumenFiltro(cfg) {
+  if (!cfg) return '';
+  const euros = n => Number(n).toLocaleString('es-ES') + ' €';
+  const etiquetas = (lista, codigos) => (codigos || []).map(c => { const e = lista.find(x => x.code === c); return e ? e.label : c; });
+  const partes = [];
+  if (cfg.region) partes.push(cfg.region);
+  const tipos = etiquetas(TIPOS_CONTRATO, cfg.tipos_contrato_permitidos);
+  if (tipos.length) partes.push(tipos.length <= 2 ? tipos.join(' y ').toLowerCase() : tipos.length + ' tipos de contrato');
+  const procs = etiquetas(PROCEDIMIENTOS, cfg.procedimientos_permitidos);
+  if (procs.length) partes.push(procs.length <= 2 ? procs.join(' y ').toLowerCase() : procs.length + ' procedimientos');
+  const min = cfg.importe_min, max = cfg.importe_max;
+  if (min != null && max != null) partes.push(euros(min) + ' – ' + euros(max));
+  else if (min != null) partes.push('≥ ' + euros(min));
+  else if (max != null) partes.push('≤ ' + euros(max));
+  const estados = cfg.estados_permitidos || [];
+  if (estados.length && !(estados.length === 1 && estados[0] === 'PUB')) partes.push(estados.length + ' estados');
+  const nCpv = (cfg.cpv_permitidos || []).length;
+  partes.push(nCpv ? nCpv + ' CPV' : 'sin filtro de CPV');
+  return partes.join(' · ');
+}
+
+function actualizarResumenFiltro() {
+  const el = document.getElementById('filtro-activo-resumen');
+  if (!el) return;
+  let texto;
+  if (filtroActivoId === ID_VISTA_TODOS) {
+    texto = filtrosManifest.length + ' filtros · ' + datos.length.toLocaleString('es-ES') + ' licitaciones';
+  } else {
+    texto = textoResumenFiltro(filtroConfigActual);
+  }
+  el.textContent = texto;
+  el.title = texto;
+}
+
 function iniciarPastillasFiltros() {
   const riel = document.getElementById('fp-riel');
   let pulsado = false, x0 = 0, s0 = 0, movido = false;
@@ -2942,6 +2979,7 @@ function aplicarDatosFiltro(datosCargados) {
     fechaUltimaLectura = datos.reduce((max, d) => (d.fecha_captura && d.fecha_captura > max) ? d.fecha_captura : max, '');
   }
   document.getElementById('last-update').textContent = fechaUltimaLectura || '—';
+  actualizarResumenFiltro();
   pestanaActiva = 'ultima';
   renderTabs();
   aplicarFiltros();
@@ -3092,6 +3130,7 @@ document.getElementById('btn-guardar-filtro').addEventListener('click', async ()
     if (cacheFiltros[filtroActivoId]) cacheFiltros[filtroActivoId].cfg = nuevoCfg;
     desc.nombre = nuevoCfg.nombre;
     poblarSelectorFiltros();
+    actualizarResumenFiltro();
     estadoEl.className = 'ok';
     estadoEl.textContent = 'Guardado ✓ (el monitor lo usará en la próxima ejecución)';
     document.getElementById('modal-titulo').textContent = nuevoCfg.nombre || 'Criterios del filtro';
