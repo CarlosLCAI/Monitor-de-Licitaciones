@@ -13,6 +13,10 @@ on:
         description: 'Páginas máximas por feed (vacío = 30). Para 14 días hacen falta unas 80'
         required: false
         default: ''
+      filtros:
+        description: 'Ids de filtro a procesar, separados por coma (vacío = todos). Ej.: 8'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -42,6 +46,7 @@ jobs:
           TEAMS_WEBHOOK_URL: ${{ secrets.TEAMS_WEBHOOK_URL }}
           VENTANA_HORAS: ${{ inputs.ventana_horas }}
           MAX_PAGINAS: ${{ inputs.max_paginas }}
+          FILTROS_SOLO: ${{ inputs.filtros }}
         run: python fetch_licitaciones.py
 
       - name: Commit estado actualizado

@@ -1390,6 +1390,14 @@ def registrar_salud_lectura(estado, info_feeds=None, mensaje=""):
 
 def main():
     filtros_desc = cargar_manifiesto_filtros()
+    # Ejecución manual: FILTROS_SOLO="8" (ids separados por coma) procesa únicamente esos filtros y deja intactos los demás
+    # (útil para recuperar días atrás solo con un filtro recién creado). Vacío = todos, que es lo normal.
+    solo = {x.strip() for x in (os.environ.get("FILTROS_SOLO") or "").split(",") if x.strip()}
+    if solo:
+        filtros_desc = [d for d in filtros_desc if d["id"] in solo]
+        if not filtros_desc:
+            raise RuntimeError(f"FILTROS_SOLO={sorted(solo)} no coincide con ningún filtro del manifiesto.")
+        print(f"Solo se procesan los filtros: {', '.join(d['id'] for d in filtros_desc)}")
 
     contextos = []
     for desc in filtros_desc:
