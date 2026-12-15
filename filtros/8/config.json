@@ -1,0 +1,28 @@
+{
+  "nombre": "Consultoría inmobiliaria",
+  "region": "Andalucía",
+  "nuts_prefix": "ES61",
+  "cpv_permitidos": [
+    "79311400",
+    "79311410",
+    "66171000",
+    "79412000",
+    "79300000",
+    "79310000",
+    "79411000",
+    "79411100",
+    "79419000",
+    "70110000",
+    "70111000",
+    "70112000"
+  ],
+  "estados_permitidos": [
+    "PUB"
+  ],
+  "tipos_contrato_permitidos": [
+    "2"
+  ],
+  "procedimientos_permitidos": [],
+  "importe_min": null,
+  "importe_max": null
+}
