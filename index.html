@@ -1802,7 +1802,7 @@ function renderResumenLectura() {
     const ult = new Date(perfiles.ultima_entrada);
     const refLectura = isNaN(fecha) ? Date.now() : fecha.getTime();
     const horasEnLectura = (refLectura - ult.getTime()) / 36e5;
-    if (!isNaN(ult) && horasEnLectura > 36) {
+    if (!isNaN(ult) && horasEnLectura > 54) {
       const aviso = document.createElement('span');
       aviso.style.cssText = 'display:block;margin-top:4px;color:var(--descarte);font-weight:600;';
       aviso.textContent = 'La Plataforma no había publicado entradas nuevas en el feed principal («perfiles») desde el ' +
@@ -2208,7 +2208,7 @@ function tarjetaConsistencia() {
   html += '<p class="st-nota">Cada cuadrado es una lectura (las últimas 60): <span class="st-ok">turquesa</span> = el feed trae entradas nuevas, ' +
     '<span class="st-alerta">rojo</span> = sin entradas nuevas desde la lectura anterior, naranja = error. «Racha máx.» son lecturas seguidas sin novedades; ' +
     '«Mayor antigüedad» es la edad de la última entrada del feed al leerlo. Esto mide lo que publica la Plataforma, no lo que pasa los filtros. ' +
-    'Aviso al abrir el visor si el feed principal lleva más de 4 días parado o el monitor no se ejecuta en 36 h.</p></div>';
+    'Aviso al abrir el visor si el feed principal lleva más de 54 h sin entradas o el monitor no se ejecuta en 36 h.</p></div>';
   return html;
 }
 

@@ -42,6 +42,7 @@ NOMBRE_ESTADO = "estado.json"
 NOMBRE_HISTORICO = "historico.json"
 NOMBRE_RESULTADO_HOY = "resultado_hoy.json"
 NOMBRE_ULTIMA_LECTURA = "ultima_lectura.json"
+HORAS_AVISO_FEED_PRINCIPAL = 54  # aviso si «perfiles» lleva más de 54 h sin entradas (antes 96 h)
 MARGEN_ULTIMA_ENTRADA_H = 6  # horas de solape con la última entrada vista en la lectura anterior
 
 # Se usa solo si la carpeta del filtro "1" no tiene config.json todavía (primera ejecución).
@@ -1433,8 +1434,9 @@ def main():
         try:
             if previo_feeds.get(nombre_feed):
                 desde_previo = datetime.fromisoformat(previo_feeds[nombre_feed]) - timedelta(hours=MARGEN_ULTIMA_ENTRADA_H)
-                # nunca más atrás de 7 días (MAX_PAGINAS acota igualmente el volumen)
-                limite_feed = max(min(limite_fecha, desde_previo), datetime.now(timezone.utc) - timedelta(days=7))
+                # lo que se retrocede por la última entrada anterior no pasa de 7 días (MAX_PAGINAS acota igualmente el volumen),
+                # pero nunca se acorta una ventana más amplia pedida a mano (p. ej. la recuperación de 14 días)
+                limite_feed = min(limite_fecha, max(desde_previo, datetime.now(timezone.utc) - timedelta(days=7)))
                 if limite_feed < limite_fecha:
                     print(f"   (se lee desde {limite_feed.isoformat()}: la última entrada anterior es de {previo_feeds[nombre_feed]})")
         except ValueError:
@@ -1547,7 +1549,7 @@ def main():
                 horas = (datetime.now(timezone.utc) - datetime.fromisoformat(f["ultima_entrada"])).total_seconds() / 3600
             except ValueError:
                 horas = 0
-            if horas > 96:  # un puente largo llega a unas 80 h sin publicaciones
+            if horas > HORAS_AVISO_FEED_PRINCIPAL:  # el feed publica a diario, también fines de semana; fines de semana flojos y retrasos de lectura caben aquí
                 avisos.append(f"El feed «perfiles» de la Plataforma no trae entradas nuevas desde hace {int(horas)} horas "
                               "(posible caída de la Plataforma): pueden estar sin aparecer licitaciones nuevas.")
     escribir_estado_monitor("parcial" if avisos else "ok", "", avisos)

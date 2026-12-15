@@ -17,6 +17,11 @@ on:
 permissions:
   contents: write
 
+# Una sola lectura a la vez: una recuperación larga y la lectura programada no deben escribir los históricos a la vez
+concurrency:
+  group: monitor-licitaciones
+  cancel-in-progress: false
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
