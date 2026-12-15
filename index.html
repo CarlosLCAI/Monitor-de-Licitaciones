@@ -26,6 +26,7 @@
     --teal-suave: #E3F5F5;
     --teal-texto: #055f5f;
     --on-teal: #fff; /* letra sobre fondo turquesa */
+    --pill-txt: #293133; /* gris antracita corporativo (texto de las pastillas de filtro) */
     --h2-fondo: #D9D9D9; /* banda gris de los títulos de segundo nivel del informe IA (letra turquesa) */
     --etiqueta-suave: #9AA0A5;
     --descarte: #D64550; /* rojo de la casilla Descartado */
@@ -54,6 +55,7 @@
     --teal-suave: #1E3B3B;
     --teal-texto: #5BC4C4;
     --on-teal: #E1E6E6;
+    --pill-txt: #CFD3D6;
     --h2-fondo: #3A3E40;
     --etiqueta-suave: #8B9196;
     --descarte: #E0565F;
@@ -450,17 +452,74 @@
   .st-barra { display: flex; height: 10px; gap: 2px; margin-top: 4px; }
   .st-barra i { border-radius: 3px; }
   .filtro-selector-row { display: flex; align-items: center; gap: 6px; }
-  #selector-filtro {
+  #filtro-activo-nombre {
     font-family: 'Barlow Condensed', sans-serif;
     font-weight: 600;
     font-size: 15px;
     color: var(--teal-texto);
-    border: none;
-    background: transparent;
-    padding: 2px 0;
-    cursor: pointer;
   }
-  #selector-filtro option:disabled { color: var(--ink-soft); }
+  /* Selector de filtros en pastillas: riel redondeado y deslizable, todas las pastillas del mismo ancho */
+  .fp-wrap { position: relative; margin: -14px 0 20px; }
+  .fp-riel {
+    position: relative;
+    display: flex;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    overflow-x: auto;
+    scrollbar-width: none;
+    cursor: grab;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .fp-riel::-webkit-scrollbar { display: none; }
+  .fp-riel.arrastrando { cursor: grabbing; user-select: none; }
+  .fp-riel.todos { background: rgba(7, 170, 170, 0.14); border-color: rgba(7, 170, 170, 0.35); }
+  .fp-item {
+    flex: 0 0 168px;
+    box-sizing: border-box;
+    padding: 7px 16px;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--pill-txt);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 600;
+    font-size: 14.5px;
+    letter-spacing: 0.02em;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s;
+  }
+  .fp-item:hover { background: rgba(41, 49, 51, 0.09); }
+  html[data-tema="oscuro"] .fp-item:hover { background: rgba(255, 255, 255, 0.08); }
+  .fp-item.activo, .fp-item.activo:hover { background: var(--teal); color: var(--on-teal); }
+  .fp-riel.todos .fp-item.activo, .fp-riel.todos .fp-item.activo:hover { background: transparent; color: var(--teal-texto); }
+  .fp-flecha {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--pill-txt);
+    font-size: 16px;
+    line-height: 1;
+    cursor: pointer;
+    display: none;
+    z-index: 2;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+  }
+  .fp-flecha:hover { background: var(--teal); color: var(--on-teal); border-color: var(--teal); }
+  .fp-flecha.izq { left: 8px; }
+  .fp-flecha.der { right: 8px; }
+  .fp-flecha.visible { display: block; }
   #btn-detalle-filtro {
     font-family: 'Barlow', sans-serif;
     font-size: 16px;
@@ -694,9 +753,9 @@
       <p class="value teal">Monitor de licitaciones</p>
     </div>
     <div class="filtro-box">
-      <p class="label">Filtro</p>
+      <p class="label">Filtro activo</p>
       <div class="filtro-selector-row">
-        <select id="selector-filtro"></select>
+        <span id="filtro-activo-nombre">Todos los filtros</span>
         <button id="btn-detalle-filtro" aria-label="Ver criterios del filtro">⋯</button>
       </div>
     </div>
@@ -708,6 +767,12 @@
       <p class="label">Última lectura registrada</p>
       <p class="value" id="last-update">—</p>
     </div>
+  </div>
+
+  <div class="fp-wrap" id="fp-wrap">
+    <button class="fp-flecha izq" id="fp-izq" aria-label="Filtros anteriores">‹</button>
+    <div class="fp-riel todos" id="fp-riel" role="group" aria-label="Filtros"></div>
+    <button class="fp-flecha der" id="fp-der" aria-label="Filtros siguientes">›</button>
   </div>
 
   <div class="barra-tabs">
@@ -2794,11 +2859,65 @@ function descriptorFiltro(id) {
 }
 
 function poblarSelectorFiltros() {
-  const select = document.getElementById('selector-filtro');
-  select.innerHTML = '<option value="' + ID_VISTA_TODOS + '">Todos los filtros</option>' + filtrosManifest.map(f =>
-    '<option value="' + f.id + '">' + (f.nombre || ('Filtro ' + f.id)) + '</option>'
-  ).join('');
-  select.value = filtroActivoId;
+  const riel = document.getElementById('fp-riel');
+  const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  const item = (id, nombre) => '<button type="button" class="fp-item" data-id="' + esc(id) + '" title="' + esc(nombre) + '">' + esc(nombre) + '</button>';
+  riel.innerHTML = item(ID_VISTA_TODOS, 'Todos') +
+    filtrosManifest.map(f => item(f.id, f.nombre || ('Filtro ' + f.id))).join('');
+  marcarPastillaActiva(false);
+}
+
+// Resalta la pastilla del filtro activo, tiñe el riel si es «Todos» y centra la pastilla en el riel deslizable.
+function marcarPastillaActiva(animar = true) {
+  const riel = document.getElementById('fp-riel');
+  riel.classList.toggle('todos', filtroActivoId === ID_VISTA_TODOS);
+  let activo = null;
+  riel.querySelectorAll('.fp-item').forEach(b => {
+    const on = b.dataset.id === filtroActivoId;
+    b.classList.toggle('activo', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    if (on) activo = b;
+  });
+  const desc = descriptorFiltro(filtroActivoId);
+  document.getElementById('filtro-activo-nombre').textContent =
+    filtroActivoId === ID_VISTA_TODOS ? 'Todos los filtros' : ((desc && desc.nombre) || ('Filtro ' + filtroActivoId));
+  if (activo) {
+    const izq = activo.offsetLeft - (riel.clientWidth - activo.offsetWidth) / 2;
+    riel.scrollTo({ left: Math.max(0, izq), behavior: animar ? 'smooth' : 'auto' });
+  }
+  actualizarFlechasFiltros();
+}
+
+function actualizarFlechasFiltros() {
+  const riel = document.getElementById('fp-riel');
+  document.getElementById('fp-izq').classList.toggle('visible', riel.scrollLeft > 2);
+  document.getElementById('fp-der').classList.toggle('visible', riel.scrollLeft + riel.clientWidth < riel.scrollWidth - 2);
+}
+
+function iniciarPastillasFiltros() {
+  const riel = document.getElementById('fp-riel');
+  let pulsado = false, x0 = 0, s0 = 0, movido = false;
+  riel.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    pulsado = true; movido = false; x0 = e.clientX; s0 = riel.scrollLeft;
+  });
+  window.addEventListener('pointermove', e => {
+    if (!pulsado) return;
+    const dx = e.clientX - x0;
+    if (!movido && Math.abs(dx) > 5) { movido = true; riel.classList.add('arrastrando'); }
+    if (movido) riel.scrollLeft = s0 - dx;
+  });
+  window.addEventListener('pointerup', () => { pulsado = false; riel.classList.remove('arrastrando'); });
+  // Un arrastre no debe contar como clic sobre la pastilla en la que se soltó
+  riel.addEventListener('click', e => {
+    if (movido) { e.stopPropagation(); e.preventDefault(); movido = false; return; }
+    const b = e.target.closest('.fp-item');
+    if (b && b.dataset.id !== filtroActivoId) cambiarFiltroActivo(b.dataset.id);
+  }, true);
+  riel.addEventListener('scroll', actualizarFlechasFiltros, { passive: true });
+  window.addEventListener('resize', actualizarFlechasFiltros);
+  document.getElementById('fp-izq').addEventListener('click', () => riel.scrollBy({ left: -riel.clientWidth * 0.7, behavior: 'smooth' }));
+  document.getElementById('fp-der').addEventListener('click', () => riel.scrollBy({ left: riel.clientWidth * 0.7, behavior: 'smooth' }));
 }
 
 function rutaFiltro(desc, nombreArchivo) {
@@ -2883,7 +3002,7 @@ async function cambiarFiltroActivo(id) {
   const botonCriterios = document.getElementById('btn-detalle-filtro');
   if (id === ID_VISTA_TODOS) {
     filtroActivoId = id;
-    document.getElementById('selector-filtro').value = id;
+    marcarPastillaActiva();
     botonCriterios.hidden = true;
     document.getElementById('contenido').innerHTML = '<p class="empty">Cargando…</p>';
     aplicarDatosFiltro(await construirVistaTodos());
@@ -2893,7 +3012,7 @@ async function cambiarFiltroActivo(id) {
   if (!desc) return;
   filtroActivoId = id;
   botonCriterios.hidden = false;
-  document.getElementById('selector-filtro').value = id;
+  marcarPastillaActiva();
 
   if (!cacheFiltros[id]) {
     document.getElementById('contenido').innerHTML = '<p class="empty">Cargando…</p>';
@@ -2933,9 +3052,7 @@ iniciarVisor().catch(() => {
     '<div class="empty"><strong>Aún no hay datos</strong>Los ficheros de datos todavía no existen. Aparecerán en cuanto el monitor diario se ejecute por primera vez.</div>';
 });
 
-document.getElementById('selector-filtro').addEventListener('change', (e) => {
-  cambiarFiltroActivo(e.target.value);
-});
+iniciarPastillasFiltros();
 
 document.getElementById('buscar').addEventListener('input', aplicarFiltros);
 document.getElementById('solo-revisadas').addEventListener('change', aplicarFiltros);
