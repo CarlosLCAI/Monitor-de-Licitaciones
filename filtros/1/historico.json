@@ -419,10 +419,10 @@
     "importe": "127438.11",
     "fecha_limite": "2026-07-16",
     "fecha_captura": "2026-07-16",
-    "resultado": "adjudicada",
-    "estado_updated": "2026-11-12T10:30:14.021+01:00",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-13"
+    "resultado": "formalizada",
+    "estado_updated": "2026-12-01T12:37:53.323+01:00",
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-15"
   },
   {
     "folder_id": "SV33/2026",
@@ -2178,8 +2178,8 @@
   },
   {
     "folder_id": "15665/2026",
-    "estado": "ADJ",
-    "resultado": "adjudicada",
+    "estado": "RES",
+    "resultado": "formalizada",
     "titulo": "Servicios Dirección facultativa y Coordinación de Seguridad y Salud fase obra Proyecto de Ejecución del Plan de Asfaltado Municipal del Ayuntamiento de Torremolinos",
     "updated": "2026-10-02T13:56:28.286+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AXKSTUP2r7VQFSeKCRun4Q%3D%3D",
@@ -2204,9 +2204,9 @@
       "fecha_analisis": "2026-10-03T09:25:52.116451+00:00"
     },
     "fecha_captura": "2026-10-03",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-28",
-    "estado_updated": "2026-11-27T13:39:35.209+01:00"
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-15",
+    "estado_updated": "2026-12-02T19:28:18.553+01:00"
   },
   {
     "folder_id": "2026/CTT_01/000027 - 39/26.-CTOS",
@@ -5127,7 +5127,7 @@
   },
   {
     "folder_id": "010/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio redacción Proyecto de Obra  Evacuación Pluviales Cuenca Norte y Sur",
     "updated": "2026-11-19T12:23:26.823+01:00",
@@ -5170,9 +5170,9 @@
     "fuente": "perfiles",
     "fecha_captura": "2026-11-20",
     "pliego_cambiado_el": "2026-11-23",
-    "estado_anterior": "RES",
-    "estado_cambiado_el": "2026-11-21",
-    "estado_updated": "2026-11-20T08:11:57.792+01:00"
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-15",
+    "estado_updated": "2026-12-14T10:02:34.516+01:00"
   },
   {
     "folder_id": "2026/135",
@@ -6023,5 +6023,103 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-12"
+  },
+  {
+    "folder_id": "A41555749-2026/001425-PeAS",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacción del proyecto, dirección facultativa y coordinación de seguridad y salud de las obras de: \"Rehabilitación del parque urbano como refugio climático en Badolatosa \" en Sevilla. Plan de Act. Integrado (PAI) del AUF de Estepa. FEDER",
+    "updated": "2026-12-02T12:45:30.547+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SYvgEEVmMOGkU02jNGj1Fw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71200000",
+      "71242000",
+      "71240000",
+      "71200000",
+      "71242000",
+      "71240000",
+      "71200000",
+      "71242000",
+      "71240000",
+      "71200000",
+      "71240000",
+      "71242000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nwYnG5UXlUCdvrrblS2NzT1jRU8jK86U4T9c6PBffvb2tXR5x0wygXD3WMZBSTIYLNKMcAE67G4liLdRWd%2BE9Eg8IA02oBLcuJhjxbR39/b6CYyL7SIrUOBFfNf52ZqA",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jYBN/4uXRrEJWSU%2B%2B8rCYoToi9ZIVh%2BGojQR3JTbvVrSTKuwrQcpflmLFaOxTzbhx41mDgJZ05ECyfF1EuaxUSGDEouLs8I35kADvaKSNyr6CYyL7SIrUOBFfNf52ZqA",
+    "docs_adicionales": [],
+    "organo": "Gerencia de PRODETUR S.A.U.",
+    "importe": "40909.07",
+    "importe_num": 40909.07,
+    "fecha_limite": "2026-12-17",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-15"
+  },
+  {
+    "folder_id": "8506/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios prestación de un servicio de asistencia técnica especializada para la elaboración de los documentos necesarios para la activación, conservación y puesta en valor del Bien de Interés Cultural \"Castillo de Morón\".",
+    "updated": "2026-12-01T14:28:59.039+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dmkqld3eyUo7u6%2B%2FR7DUoA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71242000",
+      "71241000",
+      "92522000",
+      "71351914",
+      "71420000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fDW6FVWkStEeG71qmnA8GZyk%2BvXA2cNOArF67sdt5UPVAXj9mWfgF%2B47cnajYBNASl3jm554VvEp6YtQADICooTis7JMFbugULqKsTinbKWCx2e6p7hqtlp2aFupgHMr",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UR4k/CIhvDBfNUQ5HFSORySNwQQAzYQfGu/9JJuqmt26xzaPov1Ww8CqrIzZoXxryvJSU%2BfVFwPWRmDcde5s622h1/RPNVKL0Z/ema8ud8GHAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [
+      {
+        "nombre": "COMPROMISO ADSCRIPCION MEDIOS PERSONALES.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=j9AJsEgLu7URX7v6FaJVb9zVRVHmFGFxlZ1uCYPdSxZSo8CmTIcIZhAmQiQcCP6MFZMkoZSnhdHxkHG50U3oIleoCUZp3w5UUa1RUaEfgM3fdyQgZAdTm3EfcUAC7CJ6"
+      },
+      {
+        "nombre": "MODELO SEGURO CAUCION.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Iat3DNOSOPIUuViVEJDDAfn4BcR05AqAvCLsqHHC5mFrDdkxywdJjnJFFD9QzumMQM69ayQ/ktp2R0cHUuQHJ9SAst8LZzduykL0GY8jvTl7QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "nombre": "CUADRO RESUMEN 8506.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Elzmc%2B7byAqiYxoVO5F5hPYzLgI46vJ424AUqFGSibjjq35VWJCNuXpvI%2BGqjaJIG3laOGXOBeHKTzd7MVav7Ld5CjnEMVBlI3BnhHx5ZJrVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "nombre": "DECLARACION RESPONSABLE 8506.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=eTWX4LxBKCNggSFY/MFoxMAnjrhAWubDAwnSrgTSoiC4lS4tDaH7EeMuYhwwG8CA3if/yacC7eBHTaR27YTVRkCbqzGGdUl/wWmXVqqiRFZ45ClyWkoJ44mKM70IFcOu"
+      },
+      {
+        "nombre": "PROPUESTA ECONOMICA 8506.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=naGiamVcA0zQxlED0oOB3//4CG4bz%2BEK0PylC/1p2/SKZpt5MrZoxLiuJkr49/ro%2BWtdlT0zyShcUCRyqFbXH1wtv1v/MR1jR1DZAo9%2BTuMZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "nombre": "MODELO AVAL.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=utbGGia6h5KrYEsV6OjAM9r4pmeqjyCSpRfzFNOsEHlocQ3DezqljGF8ZSvnF3%2B9umzFr3htJBxdlSORvnAnYQCwp5obvZy/uCTTcVM2WWx7QB3HKyQaFUExmUVQCerk"
+      },
+      {
+        "nombre": "CERTIFICADO TITULARIDAD AYTO MORON DE LA FRONTERA.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1NP4M3KX%2Bh2jbpyeTs0Y72TAl3S49eyx/oIVHIWuPSfE3yv7hsTXbNoQrYEDvJGYqrvxC%2B7sRd8YJLfMvFqrVKnYftJhPRzEjq8XwUSjjbv6CYyL7SIrUOBFfNf52ZqA"
+      }
+    ],
+    "organo": "Alcaldía del Ayuntamiento de Morón de la Frontera",
+    "importe": "70000",
+    "importe_num": 70000.0,
+    "fecha_limite": "2026-12-16",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-15"
   }
 ]
