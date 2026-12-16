@@ -11071,7 +11071,10 @@
       },
       "fecha_analisis": "2026-12-16T15:10:28.095691+00:00",
       "solicitada_por": "Luis Hens del Campo"
-    }
+    },
+    "carpeta_descargada": true,
+    "carpeta_descargada_fecha": "2026-12-16T15:26:14.653Z",
+    "carpeta_descargada_por": "Luis Hens del Campo"
   },
   {
     "folder_id": "S-04770-2026",
