@@ -10861,7 +10861,217 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-12-15"
+    "fecha_captura": "2026-12-15",
+    "revision_ia": {
+      "informe": "## Bloque 1 – Características Principales del Contrato\n\n**Documentos analizados:** PCAP (con Anexo I – Características del Contrato) y PPT (PPTP). El texto del PCAP está recortado: faltan las cláusulas 13 a 22 y las páginas 38 a 60. Lo que dependa de ellas (penalidades, subcontratación general, abono, recepción) figura como no localizado. El texto del PPT llega cortado en el apartado 4.1.2, así que no se han leído los puntos 4.2 a 5.3 (abono, certificaciones, liquidación).\n\n### Objeto de la licitación\nServicio de consultoría e ingeniería para redactar el **Proyecto Constructivo de reforma integral de las infraestructuras hidráulicas** (abastecimiento, saneamiento y pluviales) de la **Urbanización El Coto (Mijas)**. La urbanización tiene 36,17 ha, 8.174 m de tubería de abastecimiento y 4.106 m de saneamiento, y está consolidada y en servicio. El contratante es **ACOSOL, S.A.U.** y la actuación se financia con el Canon de Mejora Local de Mijas. Expediente **100-26**.\n\nObjetivos:\n- Investigar y diagnosticar las redes existentes (abastecimiento, saneamiento, pluviales, depósitos y bombeos).\n- Definir soluciones coordinadas entre las tres redes y con los servicios afectados.\n- Garantizar la continuidad del servicio durante las obras (fases de obra, bypass, bombeos provisionales).\n- Realizar la tramitación ambiental, sectorial y del dominio público hidráulico.\n- Entregar el proyecto constructivo con modelos y datos digitales/GIS.\n\n### División en lotes\nNo hay división en lotes. Se justifica por la unidad funcional de la prestación.\n\n### Características del contrato\n- **Valor estimado (sin IVA):** **203.331,14 €**.\n- **Presupuesto base de licitación (IVA 21 % incluido):** **246.030,68 €**.\n- **Prórrogas y modificaciones:** no se prevén. **Revisión de precios:** no procede.\n- **Plazo de ejecución:** **8 meses**, con hitos que son puntos de parada obligatorios:\n  - Mes 4: Documento inicial de proyecto, diagnóstico técnico y ambiental y Plan de Tramitaciones.\n  - Mes 6: Documento de solución definitiva.\n  - Mes 8: Proyecto.\n- ACOSOL puede suspender el plazo sin que proceda reclamación. Tras los hitos puede decidir motivadamente la finalización anticipada, y en ese caso solo se abonan los trabajos realizados y aprobados (PPTP 1.5).\n- **Procedimiento:** abierto, tramitación ordinaria, sin regulación armonizada, con recurso especial. No se admiten variantes (no consta que se permitan).\n- **Presentación:** únicamente electrónica, a través de la Plataforma de Contratación del Sector Público.\n  - El plazo es de 30 días naturales desde la publicación. **La fecha concreta no consta en el texto recibido** (ver anuncio).\n  - Las preguntas sobre los pliegos pueden hacerse hasta 7 días antes del fin del plazo. Las respuestas son vinculantes.\n- **Garantías:** no hay garantía provisional. La definitiva es del **5 %** del precio final ofertado, sin IVA.\n- **CPV:** 74231110-1 y 74276200-6.\n- **Trabajos específicos obligatorios (según el PPT), todos incluidos en el precio:**\n  - Levantamiento topográfico y base cartográfica georreferenciada.\n  - **Campaña geotécnica** (propuesta que aprueba la Dirección del Contrato; Anejo geotécnico).\n  - Investigación de redes existentes (catas e inspecciones) y localización de servicios afectados.\n  - Modelización hidráulica de las tres redes.\n  - Cálculo estructural y electromecánico/telemando de instalaciones singulares.\n  - Determinación del régimen de evaluación ambiental y redacción de la documentación ambiental. Se cita la Ley 21/2013 y la Ley 2/2026 de Andalucía.\n  - Autorizaciones de dominio público hidráulico, cauces y vertidos.\n  - Plan de Calidad, cronograma Gantt y separatas (expropiaciones, servicios afectados, etc.).\n  - Arqueología: no se menciona expresamente (patrimonio solo como condicionante a analizar).\n- **Incoherencias del pliego (⚠ REVISAR):**\n  - Anexo I-12 habla del «silo suministrado», con plazo de garantía mínimo de 2 años. Es texto copiado de otro contrato y no queda claro el plazo de garantía real.\n  - El Anexo V habla de «precio por lectura» y «suministro».\n  - El PPTP 1.3.1 cita la urbanización «La Sierrezuela».\n  - El PCAP declara el contrato de naturaleza privada y a la vez susceptible de recurso especial (cláusula 1 frente al Anexo I-6).\n\n## Bloque 2 – Solvencia\n\n### Económica y financiera\nImportes de referencia con el valor estimado de 203.331,14 €:\n\n1. **Volumen anual de negocios** del mejor ejercicio de los 3 últimos, igual o superior a **0,75 × VE = 152.498,36 €**.\n   - Se acredita con cuentas anuales depositadas, certificado AEAT de importe neto de cifra de negocios o modelo 390.\n2. **Seguro de RC profesional** por importe mínimo igual al valor estimado (**203.331,14 €**).\n   - Se acredita con certificado de la aseguradora con importes, riesgos y vencimiento, más compromiso de renovación.\n3. **Patrimonio neto** del último ejercicio aprobado superior a **0,75 × VE = 152.498,36 €**.\n   - Se acredita con cuentas anuales depositadas.\n\nNo se exige clasificación ni inscripción en ROLECE. La solvencia puede integrarse con medios externos (cláusula 6.2.c) y las UTE están admitidas.\n\n### Técnica y profesional\n- **Servicios similares:**\n  - Relación de los principales servicios con importe, fecha y destinatario.\n  - **Al menos 3 certificados** (órgano competente si el destinatario es público; certificado del comprador o declaración con documentos si es privado).\n  - El **importe anual acumulado del año de mayor ejecución** debe ser igual o superior al **70 % de la anualidad**, en servicios de igual o similar naturaleza. Periodo: **3 últimos años**.\n  - ⚠ REVISAR: la «anualidad» no está definida para un contrato de 8 meses. Tomando el VE, el 70 % serían unos **142.332 €**. Si se anualizara (VE/8×12), serían unos 213.498 €.\n- **Medios materiales (PPTP 3.1.3):**\n  - Declaración de maquinaria, material y equipo técnico.\n  - Oficina técnica operativa desde la firma, con software de cálculo estructural, hidráulico y geotécnico, CAD y SIG.\n  - Acceso, propio o mediante acuerdos con terceros, a equipos de topografía y a laboratorios geotécnicos.\n- **Personal:** obligación de indicar en la oferta los nombres y la cualificación del personal responsable.\n- **Adscripción de medios:** escrito de designación y Anexo IX por cada técnico. El equipo **no puede modificarse** sin autorización de ACOSOL.\n\n### Equipo mínimo (según el PPT, apartado 3.1.1)\n| Puesto | Titulación mínima | Experiencia mínima |\n|---|---|---|\n| Autor del Proyecto (firma el proyecto) | Ingeniero superior, Arquitecto o Máster en Ingeniería | 10 años en proyectos de infraestructuras hidráulicas |\n| Especialista en Hidráulica | Ingeniero superior o Máster en Ingeniería | 5 años en proyectos de abastecimiento, saneamiento, pluviales y modelización |\n| Especialista en Obra Civil | Ingeniero superior, Arquitecto o Máster en Ingeniería | 5 años en proyectos de urbanización, trazados, firmes y servicios afectados |\n| Especialista en Estructuras | ICCP o Máster en Ingeniería Estructural | 5 años en cálculo estructural de obras civiles |\n| Especialista en Instalaciones Eléctricas, Electromecánicas e Instrumentación | Grado en Ingeniería Eléctrica o Industrial | 5 años en proyectos de estaciones de bombeo |\n| Técnico de Medio Ambiente | Graduado en Biología, Ciencias Ambientales, Ciencias del Mar o equivalente | 5 años en estudios ambientales y de impacto ambiental |\n\n- No se exige colegiación expresamente para ningún puesto.\n- La lista no es exhaustiva: se completa con delineantes, especialistas en tramitación ambiental, juristas urbanísticos, etc.\n- **Subcontratación y medios externos:**\n  - El PPTP permite que los responsables de disciplina sean de plantilla o contratados específicamente, y admite consultores especializados bajo responsabilidad del adjudicatario (1.3.2.2 y 1.3.2.3).\n  - La cláusula 6.2.c permite recurrir a medios de otras entidades, pero solo si estas prestan los servicios para los que se necesita la capacidad.\n  - ⚠ REVISAR: el Anexo I-10 dice «Sí» a que determinadas partes deban ejecutarse directamente por el contratista, pero **no indica cuáles**. Habría que consultarlo antes de contar con externos para algún puesto.\n- **Criterio de mejora de equipo:** no hay criterio de adjudicación de experiencia adicional del equipo.\n  - ⚠ REVISAR: el subapartado 1 del juicio de valor puntúa «la idoneidad del personal asignado». Es criterio de valoración, no el mínimo de solvencia.\n\n## Bloque 3 – Criterios de Adjudicación\n\nTotal: **100 puntos** (48 por juicio de valor, 3 automáticos de certificaciones y 49 de precio).\n\n### Automáticos (fórmulas)\n- **Precio: 49 puntos.** **Pi = 49 × (Ob / Oi)**, donde:\n  - Pi es la puntuación obtenida.\n  - Oi es la oferta evaluada.\n  - Ob es la oferta más baja.\n  - La oferta se expresa como porcentaje de baja sobre el VE (Anexo V). El precio no puede superar 203.331,14 €.\n- **Certificaciones de sistemas de gestión: 3 puntos** (automático, aportado en el Sobre B):\n\n| Certificación | Puntos |\n|---|---|\n| ISO 9001:2015 (calidad) | 1 |\n| ISO 14001 (ambiental; el PCAP dice «14001:2026») | 1 |\n| ISO 45001:2018 (seguridad y salud) | 1 |\n\n- ⚠ REVISAR: «ISO 14001:2026» parece una errata (la versión vigente es 2015).\n- **Oferta anormalmente baja:** el Anexo remite al art. 149 LCSP y a los arts. 85 y 86 RGLCAP, sin parámetros numéricos propios. La cláusula 10.5 exigía incluirlos (⚠ REVISAR).\n- **Desempate:**\n  1. Mayor porcentaje de plantilla con discapacidad (más del 2 %).\n  2. Medidas de igualdad.\n  3. Menor precio.\n\n### Juicio de valor\n**Bloque 1 – Desarrollo de los trabajos: máximo 48 puntos.** Se valora con la escala siguiente, sin detallar páginas ni formato en lo recibido:\n\n| Nivel | % de la puntuación |\n|---|---|\n| Excelente | 100 % |\n| Muy adecuado | 80 % |\n| Bastante adecuado | 60 % |\n| Adecuado | 50 % |\n| Poco adecuado | 25 % |\n| Nada adecuado / No presenta | 0 % |\n\n| Nº | Subapartado | Puntos |\n|---|---|---|\n| 1 | Desglose de trabajos y asignación de responsables | 9 |\n| 2 | Trabajos de la primera fase (recopilación y análisis de instalaciones) | 8 |\n| 3 | Alcance del Documento Inicial, Diagnóstico y Plan de Tramitaciones | 7 |\n| 4 | Desarrollo de la redacción del proyecto | 8 |\n| 5 | Programa de trabajos (justificación de duraciones y vinculaciones) | 9 |\n| 6 | Estudio de riesgos de cumplimiento de plazo (el pliego dice «redacción del anteproyecto») | 7 |\n\n- No se ha localizado el límite de páginas ni el formato exigido para la memoria. ⚠ REVISAR en el PCAP completo y en el anuncio.\n\n### Umbrales mínimos de puntuación\nNo se localiza ningún umbral mínimo en el Anexo I-8.\n\n## Bloque 4 – Forma de Pago\n\n- **Facturación:** factura electrónica (art. 10.1 RD 1007/2023) con códigos DIR3 (LA0011264) y albaranes conformados por el responsable del contrato.\n  - Debe presentarse dentro de los 5 primeros días hábiles del mes siguiente al facturado.\n  - Se envía a acosol.sedelectronica.es/e-invoice.\n- **Pago:** transferencia bancaria a **30 días desde la validación** de la factura (Ley 3/2004). Los gastos de un medio distinto a la transferencia corren por cuenta del adjudicatario.\n- **Valoración y certificaciones:** el Anexo I remite a los puntos 5.2 y 5.3 del PPTP, y el Técnico Responsable emite certificaciones mensuales según la calidad y el grado de cumplimiento (PPTP 1.3.1 y 4.1.1). **No localizado el detalle** (los puntos 5.x del PPT no están en el texto recibido).\n- **Condiciones adicionales:**\n  - Revisión de precios: no procede.\n  - No hay pagos directos a subcontratistas.\n  - Finalización anticipada: solo se abonan los trabajos efectivamente realizados y aprobados.\n  - Las modificaciones derivadas de la tramitación ambiental, sectorial o de información pública no dan derecho a incremento económico, y los requerimientos de ACOSOL se responden en 2 semanas.\n  - Penalidades: el Anexo remite al PPTP y a la cláusula 17 del PCAP. **No localizadas** en el texto recibido.\n  - Garantía definitiva: 5 %.\n\n## Bloque 5 – Documentación a Presentar\n\n### Sobre A – Documentación acreditativa de los requisitos previos\n- **DEUC** (Anexo II-A): firmado electrónicamente.\n  - Basta la sección α de la parte IV.\n  - Se presenta un DEUC por cada empresa de una UTE y por cada entidad cuya solvencia se integre.\n- **DRU – Declaración responsable unificada** (Anexo II-B): declaración de grupo empresarial, subcontratación prevista (parte, importe y perfil), prohibiciones de contratar, adscripción de medios y sumisión a jurisdicción.\n- **Declaración de confidencialidad** (Anexo III): opcional; no puede ser genérica ni abarcar toda la documentación.\n- **Compromiso de UTE** (Anexo IV): solo si se concurre en UTE, con participación de cada miembro y representante único.\n\n### Sobre B – Oferta técnica (criterios de juicio de valor y automáticos)\n- **Memoria técnica** del Bloque 1, con los 6 subapartados del apartado 8.A.\n- **Programa de trabajos / cronograma Gantt:** su inclusión en la oferta es incierta, porque el Anexo I-3 lo pide al «Consultor», pero se puntúa en el subapartado 5.\n- **Certificados ISO 9001, 14001 y 45001** para el criterio automático de 3 puntos.\n- **Declaración de confidencialidad** (Anexo III), si procede.\n\nNo se localiza el detalle de formato ni de extensión. El resumen del PCAP indica que el Sobre B incluye también criterios objetivos automáticos.\n\n### Sobre C – Oferta económica\n- **Anexo V – Modelo de proposición económica:** porcentaje de baja sobre el VE, precio total, IVA y precio con IVA.\n- **Declaración de confidencialidad** (Anexo III), si procede.\n\n### Documentación posterior (solo el propuesto como adjudicatario)\nPlazo de 10 días hábiles desde el requerimiento (cláusula 10.7).\n- **Personalidad y capacidad:** escritura o estatutos, CIF y NIF del apoderado, y poder de representación (inscrito en el Registro Mercantil si es poder general).\n- **Solvencia económica y técnica:**\n  - Cuentas anuales, certificado AEAT o modelo 390.\n  - Certificado del seguro de RC.\n  - Relación de servicios con **3 certificados**.\n  - Declaración de maquinaria y equipo.\n  - Compromisos de medios externos, si procede.\n- **Adscripción de medios personales:** escrito designando el equipo mínimo y **Anexo IX** firmado por cada técnico.\n- **Obligaciones tributarias y con la Seguridad Social:** AEAT, certificado IAE, Agencia Tributaria de Andalucía y TGSS.\n- **Anexo VI** (certificación de personas trabajadoras con discapacidad). El plan de igualdad y la cuota del 2 % solo aplican a empresas de 50 o más personas.\n- **Anexo VII** (ubicación de servidores): solo si hay tratamiento de datos, como en este contrato.\n- **Garantía definitiva** del 5 % del precio final, sin IVA, por aval o seguro de caución.\n\nDocumentos a suscribir en la formalización: Anexo VIII (confidencialidad), Anexo IX, Anexo X (coordinación de prevención de riesgos laborales) y Anexo XI (acceso a datos por cuenta de terceros).\n- ⚠ REVISAR: el Anexo IX aparece a la vez como documentación previa y como documento de formalización.\n- Falta el organigrama previo a la firma del contrato exigido por el PPTP 3.1.1, con memoria de funciones, que debe aprobar ACOSOL.\n\n## Bloque 6 – Conclusiones / Análisis Preliminar\n\n**Precio y duración.** El VE de 203.331 € para 8 meses equivale a unos 25.400 €/mes. Ese precio debe cubrir:\n- Un equipo de 6 especialistas más apoyo.\n- Topografía, campaña geotécnica con ensayos y catas de localización de servicios.\n- Modelización hidráulica en tres redes.\n- Cálculo estructural y electromecánico.\n- Documentación ambiental y tramitación sectorial completa con asistencia.\n- Separatas.\n\nEl precio parece ajustado para un alcance tan amplio, sobre todo si topografía y geotecnia se subcontratan. La garantía definitiva rondará los 10.000 € como máximo (frente a los 4.494 a 7.980 € que CAI constituye habitualmente).\n\n**Solvencia económica.**\n- **Cifra de negocio:** CAI cumple con holgura. El requisito es de 152.498 € y la mejor cifra declarada es 1.876.061 € (2024; certificado AEAT 1.559.018 €, discrepancia sin aclarar). Es la cifra a usar según el criterio de la dirección.\n- **Seguro de RC:** el requisito es de 203.331 € y CAI tiene 2,5 M€. Cumple, aunque el certificado de 2026 está pendiente de aportar [SIN VERIFICAR].\n- **Patrimonio neto:** el requisito es superior a 152.498 €. **No consta en el perfil**, es una carencia por acreditar con las cuentas depositadas.\n\n**Solvencia técnica (experiencia).** No hay coincidencia por CPV (el pliego usa 742 y CAI tiene 712, 713, 714, 715 y 907), pero el pliego manda con su criterio de «igual o similar naturaleza» en los últimos 3 años (2023–2026). Precedentes propios de CAI, sin UTE:\n- Acuerdos marco de proyectos de abastecimiento y alcantarillado del canon de mejora de Mijas para ACOSOL (2023; 13.750 € y 12.500 €).\n- Dirección de obra y asistencia técnica para ACOSOL: saneamiento Hacienda las Chapas (2023; 76.295 €) y la interconexión Costa del Sol Occidental-Guadalhorce-Limonero (2025; 248.876 €).\n- Estudio hidrológico e hidráulico para Ronda (2025; 8.000 €).\n\nQuedan por confirmar tres cosas:\n- Si la dirección de obra hidráulica cuenta como «similar» a la redacción de proyectos.\n- Cuál es la anualidad de referencia del 70 %.\n- Que se dispone de 3 certificados válidos.\n\nLos certificados de buena ejecución de CAI son sobre todo de urbanización y obra civil, y menos de proyectos de redes hidráulicas.\n\n**Equipo mínimo.** El perfil cubre sobre el papel la mayoría de los puestos. Las experiencias en años por especialidad no constan, así que quedan «por confirmar».\n\n| Puesto | Cobertura posible | Observación |\n|---|---|---|\n| Autor del Proyecto | Enrique de la Torre Lara o J. J. Piñero Soto | 10 años en proyectos hidráulicos por acreditar |\n| Hidráulica | J. J. Piñero Soto | Experiencia por confirmar; los ICCP incorporados en 2025 tienen poca antigüedad en CAI |\n| Obra Civil | L. Jiménez Camacho o C. Torralba Loyo | Experiencia por confirmar |\n| Estructuras | E. de la Torre Lara (ICCP) | Experiencia en cálculo estructural por confirmar; alternativa externa con UG21 |\n| Eléctrica e instrumentación | Ingenieros técnicos industriales (Cívico, Martín, Manzano) | El pliego pide Grado en Ingeniería Eléctrica o Industrial y el perfil no acredita equivalencia ni experiencia en bombeos; alternativa externa (E. de Vega) |\n| Medio Ambiente | Á. Romeo Jurado (Graduada en Ciencias Ambientales, en CAI desde 05/2024 y actividad desde 2022) | Probablemente no llegue a los 5 años exigidos; alternativa externa con C. Ruiz Peinado (colegiada nº 02205) |\n\nEl pliego permite medios externos y consultores especializados, pero queda la duda del Anexo I-10 sobre las partes que deben ejecutarse directamente.\n\n**Clasificación:** no exigida (no hace falta marcar «criterio pendiente»).\n**Certificaciones:** CAI tiene ISO 9001 y 14001 (2 de los 3 puntos). No consta ISO 45001.\n\n### Semáforo de presentación\n**NARANJA.**\n- **Requisitos:** de 12 (3 económicos, 3 técnicos de empresa, 6 puestos de equipo), **4 se cumplen o se consideran cubiertos** (cifra de negocio, seguro RC, medios materiales, indicación de nombres), **7 quedan parciales por confirmar** (servicios similares y la experiencia de los 6 perfiles) y **1 no consta** (patrimonio neto).\n- **Qué falta:**\n  - Cuentas con el patrimonio neto superior a 152.498 €.\n  - Certificado del seguro de 2026.\n  - 3 certificados de servicios similares con el importe anual exigido.\n  - Años de experiencia y titulaciones de los perfiles (en especial eléctrico y ambiental).\n- **¿Se puede subcontratar o cubrir con medios externos?** Sí en general (cláusula 6.2.c y PPTP 1.3.2). El Anexo I-10 exige ejecución directa de ciertas partes sin concretarlas (⚠ REVISAR). Es cubrible con externos o UTE.",
+      "usa_ppt": true,
+      "uso": {
+        "entrada": 100976,
+        "salida": 20328,
+        "cache_leida": 0,
+        "cache_escrita": 25538
+      },
+      "coste_estimado_usd": 0.4691,
+      "semaforo": "naranja",
+      "semaforo_motivo": "Cumplimos solvencia económica; faltan patrimonio neto, certificados de servicios hidráulicos similares y experiencia de varios perfiles, todo cubrible con externos o UTE según el pliego.",
+      "datos_excel": {
+        "info": {
+          "valor_estimado": 203331.14,
+          "iva_pct": 21,
+          "fecha_presentacion": null,
+          "plazo_ejecucion": "8 meses; hitos: mes 4 (documento inicial/diagnóstico), mes 6 (solución definitiva), mes 8 (proyecto)",
+          "consultas": "Hasta 7 días antes del fin del plazo de presentación; respuestas vinculantes",
+          "garantia_provisional": "No",
+          "garantia_definitiva": "5% del precio final ofertado (IVA excluido)",
+          "seguro_rc": "RC profesional por importe mínimo igual al valor estimado (203.331,14 €)",
+          "lotes": "No hay división en lotes",
+          "revision_precios": "No procede",
+          "plazo_garantia": "No claro: Anexo I-12 dice 2 años 'del silo suministrado' (error de copia); revisar",
+          "ute": "Admitida (Anexo IV; DEUC por cada empresa)",
+          "subcontratacion": "Declarar en DRU parte e importe; Anexo I-10: determinadas partes de ejecución directa sin concretar (revisar); sin pagos directos; medios externos permitidos (cl. 6.2.c)",
+          "umbral_tecnico": "No localizado"
+        },
+        "solvencia": {
+          "nota": "Sin clasificación ni ROLECE. Medios externos y UTE admitidos; PPTP permite responsables de disciplina contratados y consultores especialistas. Equipo no modificable tras adjudicación sin autorización de ACOSOL. Anexo I-10 exige ejecución directa de ciertas partes sin concretarlas.",
+          "economica": [
+            {
+              "nombre": "Volumen anual de negocios",
+              "valor": "≥ 0,75 × VE = 152.498,36 € (mejor de los 3 últimos ejercicios)",
+              "acreditacion": "Cuentas anuales depositadas, certificado AEAT o modelo 390",
+              "cai": "cumple",
+              "cai_nota": "1.876.061 € declarado en 2024 (AEAT 1.559.018 €)"
+            },
+            {
+              "nombre": "Seguro de RC profesional",
+              "valor": "≥ valor estimado: 203.331,14 €",
+              "acreditacion": "Certificado de la aseguradora con importes, riesgos y vencimiento, más compromiso de renovación",
+              "cai": "cumple",
+              "cai_nota": "2,5 M€ con Caser; certificado 2026 pendiente de aportar"
+            },
+            {
+              "nombre": "Patrimonio neto",
+              "valor": "> 0,75 × VE = 152.498,36 € (último ejercicio aprobado)",
+              "acreditacion": "Cuentas anuales depositadas en el Registro Mercantil",
+              "cai": "no_consta",
+              "cai_nota": "No consta patrimonio neto en el perfil"
+            }
+          ],
+          "tecnica": [
+            {
+              "nombre": "Servicios similares (últimos 3 años)",
+              "valor": "Al menos 3 certificados; importe anual acumulado del año de mayor ejecución ≥ 70% de la anualidad (≈142.332 €, a aclarar)",
+              "acreditacion": "Relación de servicios y certificados del órgano competente o del comprador privado",
+              "cai": "parcial",
+              "cai_nota": "Hay proyectos y DO hidráulicos para ACOSOL, pero por confirmar la similitud, la anualidad y los 3 certificados"
+            },
+            {
+              "nombre": "Maquinaria, material y equipo técnico",
+              "valor": "Oficina técnica operativa, software de cálculo, CAD y SIG; acceso a topografía y geotecnia por acuerdos",
+              "acreditacion": "Declaración con documentación acreditativa",
+              "cai": "cumple",
+              "cai_nota": "Oficinas en Estepona y Málaga; topografía y geotecnia subcontratables"
+            },
+            {
+              "nombre": "Nombres y cualificación del personal responsable",
+              "valor": "Indicar en la oferta nombres y cualificación",
+              "acreditacion": "Declaración del equipo y Anexo IX por técnico",
+              "cai": "cumple",
+              "cai_nota": "Se puede designar con la plantilla actual y externos"
+            }
+          ],
+          "equipo": [
+            {
+              "nombre": "Autor del Proyecto",
+              "valor": "Ingeniero superior, Arquitecto o Máster en Ingeniería; 10 años en proyectos de infraestructuras hidráulicas",
+              "acreditacion": "CV y Anexo IX con contratos",
+              "cai": "parcial",
+              "cai_nota": "Titulación válida; experiencia hidráulica por confirmar",
+              "cai_personas": "Enrique de la Torre Lara (ICCP, CICCP 16917; actividad desde 1995; experiencia hidráulica por confirmar) | Juan José Piñero Soto (ICCP; estudios hidrológicos e hidráulicos; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Especialista en Hidráulica",
+              "valor": "Ingeniero superior o Máster en Ingeniería; 5 años en proyectos de abastecimiento, saneamiento, pluviales y modelización",
+              "acreditacion": "CV y Anexo IX con contratos",
+              "cai": "parcial",
+              "cai_nota": "Titulación válida; experiencia por confirmar",
+              "cai_personas": "Juan José Piñero Soto (ICCP; estudios hidrológicos e hidráulicos; experiencia por confirmar) | Carlos García Rueda (ICCP, en CAI desde 12/2025; experiencia por confirmar) | Mohammed Alí Chioua (ICCP, en CAI desde 09/2025; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Especialista en Obra Civil",
+              "valor": "Ingeniero superior, Arquitecto o Máster en Ingeniería; 5 años en urbanización, trazados, firmes y servicios afectados",
+              "acreditacion": "CV y Anexo IX con contratos",
+              "cai": "parcial",
+              "cai_nota": "Perfiles disponibles; experiencia por confirmar",
+              "cai_personas": "Luis Jiménez Camacho (ICCP, CICCP 36616; jefe de área de Movilidad; trazado; experiencia por confirmar) | Enrique de la Torre Lara (ICCP; urbanización y obra civil) | Carmen Torralba Loyo (Arquitecta; jefa de área de Diseño Urbano; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Especialista en Estructuras",
+              "valor": "ICCP o Máster en Ingeniería Estructural; 5 años en cálculo estructural de obras civiles",
+              "acreditacion": "CV y Anexo IX con contratos",
+              "cai": "parcial",
+              "cai_nota": "ICCP en plantilla; cálculo estructural por confirmar; alternativa externa UG21",
+              "cai_personas": "Enrique de la Torre Lara (ICCP; experiencia en cálculo estructural por confirmar) | Ozgur Unay (estructuras, trabajador de UG21; titulación por confirmar) (externo)"
+            },
+            {
+              "nombre": "Especialista en Instalaciones Eléctricas, Electromecánicas e Instrumentación",
+              "valor": "Grado en Ingeniería Eléctrica o Industrial; 5 años en proyectos de estaciones de bombeo",
+              "acreditacion": "CV y Anexo IX con contratos",
+              "cai": "parcial",
+              "cai_nota": "Hay ingenieros técnicos industriales; equivalencia con el Grado y experiencia en bombeos por confirmar",
+              "cai_personas": "Francisco José Cívico Melendo (Ingeniero Técnico Industrial, COPITI 2590; jefe de Instalaciones; experiencia en bombeos por confirmar) | Sergio Martín Teniente (Ingeniero Técnico Industrial; experiencia por confirmar) | Enrique de Vega (ingeniero industrial) (externo)"
+            },
+            {
+              "nombre": "Técnico de Medio Ambiente",
+              "valor": "Graduado en Biología, Ciencias Ambientales o del Mar; 5 años en estudios ambientales y de impacto ambiental",
+              "acreditacion": "CV y Anexo IX con contratos",
+              "cai": "parcial",
+              "cai_nota": "Titulación válida; la experiencia de 5 años probablemente no se alcance",
+              "cai_personas": "Águeda Romeo Jurado (Graduada en Ciencias Ambientales 2022; en CAI desde 05/2024; experiencia por confirmar, probablemente insuficiente) | Natalia Rodríguez (Bióloga, en CAI desde 05/2026; experiencia por confirmar) | Carolina Ruiz Peinado (ambientóloga colegiada nº 02205) (externo)"
+            }
+          ]
+        },
+        "juicio_valor": [
+          {
+            "nombre": "Bloque 1 – Desarrollo de los trabajos a realizar (memoria técnica)",
+            "puntos": 48,
+            "paginas_a4": null,
+            "paginas_a3": null,
+            "formato": "No localizado",
+            "acreditacion": "Memoria en Sobre B; escala 100/80/60/50/25/0 %",
+            "apartados": [
+              {
+                "nombre": "Desglose de trabajos y asignación de responsables",
+                "puntos": 9,
+                "filas": 1
+              },
+              {
+                "nombre": "Trabajos de la primera fase: recopilación y análisis de instalaciones",
+                "puntos": 8,
+                "filas": 1
+              },
+              {
+                "nombre": "Alcance del Documento Inicial, Diagnóstico y Plan de Tramitaciones",
+                "puntos": 7,
+                "filas": 1
+              },
+              {
+                "nombre": "Desarrollo de los trabajos de redacción del proyecto",
+                "puntos": 8,
+                "filas": 1
+              },
+              {
+                "nombre": "Programa de trabajos del contrato",
+                "puntos": 9,
+                "filas": 1
+              },
+              {
+                "nombre": "Estudio de riesgos de cumplimiento de plazo",
+                "puntos": 7,
+                "filas": 1
+              }
+            ]
+          }
+        ],
+        "formulas": [
+          {
+            "nombre": "Oferta económica",
+            "puntos": 49,
+            "formula": "Pi = 49 × (Ob / Oi); Pi = puntuación obtenida; Oi = oferta del licitador; Ob = oferta más baja",
+            "acreditacion": "Anexo V – Sobre C"
+          }
+        ],
+        "otros": [
+          {
+            "nombre": "Certificaciones de sistemas de gestión",
+            "puntos": 3,
+            "acreditacion": "Certificados vigentes aportados en el Sobre B",
+            "apartados": [
+              {
+                "nombre": "ISO 9001:2015 Calidad",
+                "puntos": 1,
+                "regla": "1 punto si se dispone del certificado",
+                "filas": 1
+              },
+              {
+                "nombre": "ISO 14001 Gestión ambiental (el PCAP dice 2026, probable errata)",
+                "puntos": 1,
+                "regla": "1 punto si se dispone del certificado",
+                "filas": 1
+              },
+              {
+                "nombre": "ISO 45001:2018 Seguridad y salud",
+                "puntos": 1,
+                "regla": "1 punto si se dispone del certificado",
+                "filas": 1
+              }
+            ]
+          }
+        ],
+        "umbral": "No hay umbral mínimo localizado en el Anexo I-8"
+      },
+      "fecha_analisis": "2026-12-16T15:10:28.095691+00:00",
+      "solicitada_por": "Luis Hens del Campo"
+    }
   },
   {
     "folder_id": "S-04770-2026",
