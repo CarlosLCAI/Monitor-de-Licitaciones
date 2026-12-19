@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "folder_id": "CONTR 2026 0000383707",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "rp, do y css demolición de cuartos de armadores en el puerto de estepona",
+    "updated": "2026-12-18T20:06:58.910+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041412",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450349",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450348",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450360"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450361"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450363"
+      },
+      {
+        "nombre": "DEUC online 383707.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450364"
+      }
+    ],
+    "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
+    "importe": "16200.00",
+    "importe_num": 18144.0,
+    "fecha_limite": "2027-01-07",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "REDACCIÓN DEL PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD LABORAL DE LA DEMOLICIÓN DE CUARTOS DE ARMADORES EN EL PUERTO DE ESTEPONA",
+    "junta_consultado": "2026-12-19"
+  }
+]

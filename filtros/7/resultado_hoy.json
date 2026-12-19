@@ -1,1 +1,196 @@
-[]
+[
+  {
+    "folder_id": "CONTR 2026 0000364468",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "rp, do y css obras mejora pavimentación viales puerto la bajadilla y conil ",
+    "updated": "2026-12-18T21:12:37.336+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042490",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71311000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452271",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452270",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452305"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452308"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452310"
+      },
+      {
+        "nombre": "DEUC online 2026_364468.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452311"
+      }
+    ],
+    "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
+    "importe": "60000.00",
+    "importe_num": 67200.0,
+    "fecha_limite": "2027-01-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "REDACCIÓN DE PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LAS OBRAS DE MEJORA DE LA PAVIMENTACIÓN DE LOS VIALES DEL PUERTO DE LA BAJADILLA Y MEJORA DE LA PAVIMENTACIÓN PUERTO DE CONIL",
+    "junta_consultado": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000371751",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "df terminación rehabilitación banco españa huelva como museo f1",
+    "updated": "2026-12-18T21:01:36.295+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042248",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71200000",
+      "71221000",
+      "71000000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451745",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451744",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451761"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451762"
+      },
+      {
+        "nombre": "Anuncio DOUE Licitación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451764"
+      },
+      {
+        "nombre": "Documento Europeo Único de Contratación.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451765"
+      },
+      {
+        "nombre": "Anuncio consigna decargar Proyecto Obra.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451937"
+      },
+      {
+        "nombre": "Convocatoria visita.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452044"
+      }
+    ],
+    "organo": "Consejería de Cultura y Deporte. Secretaría General Técnica (En Transición)",
+    "importe": "335607.99",
+    "importe_num": 335607.99,
+    "fecha_limite": "2027-01-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LAS OBRAS DE TERMINACIÓN DE LA REHABILITACIÓN DEL ANTIGUO BANCO DE ESPAÑA DE HUELVA COMO MUSEO E INTEGRACIÓN DE LOS RESTOS ARQUEOLÓGICOS HALLADOS (FASE 1: REHABILITACIÓN DEL EDIFICIO)",
+    "junta_consultado": "2026-12-19"
+  },
+  {
+    "folder_id": "P.A.03/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de Prevención Ajeno en las especialidades de Medicina del Trabajo y Seguridad en el Trabajo de la Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM, M.P. por procedimiento abierto sujeto a regulación armonizada.",
+    "updated": "2026-12-18T20:57:57.471+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1024721",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71317200"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451926",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451925",
+    "docs_adicionales": [
+      {
+        "nombre": "DEUC",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451939"
+      },
+      {
+        "nombre": "DEUC",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451941"
+      },
+      {
+        "nombre": "ACUERDO DE INICIO",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451930"
+      },
+      {
+        "nombre": "MEMORIA JUSTIFICATIVA",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451934"
+      },
+      {
+        "nombre": "DECLARACIÓN DE URGENCIA",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451935"
+      }
+    ],
+    "organo": "Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM",
+    "importe": "89730.00",
+    "importe_num": 393556.0,
+    "fecha_limite": "2026-12-31",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "Servicio de Prevención Ajeno en las especialidades de Medicina del Trabajo y Seguridad en el Trabajo de la Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM, M.P. por procedimiento abierto sujeto a regulación armonizada.",
+    "junta_consultado": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000391074",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "00753/ise/2026/se - obras reparación junta estructural ies albert einstein",
+    "updated": "2026-12-18T20:32:58.667+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041973",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71000000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451301",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451300",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451343"
+      },
+      {
+        "nombre": "Proyecto de obras.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451344"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451345"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451389"
+      }
+    ],
+    "organo": "Agencia Pública Andaluza de Educación",
+    "importe": "60655.79",
+    "importe_num": 60655.79,
+    "fecha_limite": "2027-01-11",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "999",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "00753/ISE/2026/SE - OBRAS REPARACIÓN JUNTA ESTRUCTURAL IES ALBERT EINSTEIN",
+    "junta_consultado": "2026-12-19"
+  }
+]

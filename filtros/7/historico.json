@@ -306,8 +306,8 @@
   },
   {
     "folder_id": "CONTR 2026 0000239512",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Redacción de proyecto completo y Direccion Facultativa Obra LA Rambla",
     "updated": "2026-10-06T13:42:14.089+02:00",
     "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1005249",
@@ -332,9 +332,9 @@
     "fecha_captura": "2026-10-07",
     "junta_consultado": "2026-10-09",
     "descripcion": "Redacción de proyecto basico, ejecución, coordinacion y seguridad y Direccion Facultativa obra nueva sede La Rambla",
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-10-22",
-    "estado_updated": "2026-10-21T19:41:40.991+02:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:55:45.724+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000297628",
@@ -3439,8 +3439,8 @@
   },
   {
     "folder_id": "CONTR 2026 0000352283",
-    "estado": "ADJ",
-    "resultado": "adjudicada",
+    "estado": "RES",
+    "resultado": "formalizada",
     "titulo": "dirección obra rehabilitación 88 vvdas pgno. puerta madrid, andújar",
     "updated": "2026-10-21T10:42:37.185+02:00",
     "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1024648",
@@ -3478,9 +3478,9 @@
     "descripcion": "DIRECCIÓN DE LAS OBRAS DE REHABILITACIÓN DE 88 VVDAS EN SECTOR ALMERIA DEL PGNO. PUERTA MADRID Y AVDA. SANTO REINO DE ANDÚJAR",
     "junta_consultado": "2026-10-22",
     "fecha_captura": "2026-10-22",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-12-03",
-    "estado_updated": "2026-12-02T14:42:06.180+01:00"
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:22:41.099+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000286170",
@@ -4655,7 +4655,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000256565",
-    "estado": "PUB",
+    "estado": "ANUL",
     "resultado": null,
     "titulo": "0000452/2026 servicio de redacción de proyecto, estudio básico de seguridad y salud, dirección facultativa y coordinación de seguridad y salud para la instalación de energía solar fotovoltaica en distintos centros sanitarios y hospitales del servicio andaluz de salud de la provincia de jaén. financiado 85% fondos feder del marco 21-27",
     "updated": "2026-10-30T13:42:07.964+01:00",
@@ -4701,7 +4701,7 @@
     "organo": "Servicio Andaluz de Salud",
     "importe": "392147.16",
     "importe_num": 392147.16,
-    "fecha_limite": "2026-12-04",
+    "fecha_limite": "2026-12-28",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
@@ -4711,11 +4711,11 @@
     "descripcion": "SERVICIO DE REDACCIÓN DE PROYECTO, ESTUDIO BÁSICO DE SEGURIDAD Y SALUD, DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD PARA LA INSTALACIÓN DE ENERGÍA SOLAR FOTOVOLTAICA EN DISTINTOS CENTROS SANITARIOS Y HOSPITALES DEL SERVICIO ANDALUZ DE SALUD DE LA PROVINCIA DE JAÉN. FINANCIADO 85% FONDOS FEDER DEL MARCO 21-27",
     "junta_consultado": "2026-10-31",
     "fecha_captura": "2026-10-31",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-17",
-    "estado_updated": "2026-11-23T09:42:08.581+01:00",
-    "fecha_limite_anterior": "2026-11-23",
-    "fecha_limite_cambiada_el": "2026-11-24"
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:27:24.739+01:00",
+    "fecha_limite_anterior": "2026-12-04",
+    "fecha_limite_cambiada_el": "2026-12-19"
   },
   {
     "folder_id": "32/2026",
@@ -5784,7 +5784,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000179890",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "dirección de obra coord. seguridad salud obras depuración varias provincias",
     "updated": "2026-11-09T15:41:22.647+01:00",
@@ -5830,7 +5830,10 @@
     "fuente": "agregadas",
     "descripcion": "DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE OBRAS DE DEPURACIÓN EN VARIAS PROVINCIAS DE ANDALUCÍA, FASE V (ALMERÍA Y HUELVA)",
     "junta_consultado": "2026-11-10",
-    "fecha_captura": "2026-11-10"
+    "fecha_captura": "2026-11-10",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:47:20.952+01:00"
   },
   {
     "folder_id": "C46-26",
@@ -6124,8 +6127,8 @@
   },
   {
     "folder_id": "CONTR 2026 0000358656",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "Servicio de reconocimiento e inspección del suministro de un tercer buque",
     "updated": "2026-11-10T13:42:17.287+01:00",
     "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036888",
@@ -6172,9 +6175,9 @@
     "descripcion": "Contrato de servicios para reconocimiento e inspección del suministro de un tercer buque tipo catamarán, con destino al servicio de transporte marítimo regular de pasajeros perteneciente al Consorcio Metropolitano de Transportes Bahía de Cádiz.",
     "junta_consultado": "2026-11-11",
     "fecha_captura": "2026-11-11",
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-11-27",
-    "estado_updated": "2026-11-26T15:41:18.403+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:25:20.315+01:00"
   },
   {
     "folder_id": "1257/2026",
@@ -6653,7 +6656,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000354263",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Serv. DF. y CSS de la obra de consolidación de los baños Hernando de Zafra",
     "updated": "2026-11-17T00:41:09.741+01:00",
@@ -6711,7 +6714,10 @@
     "fuente": "agregadas",
     "descripcion": "Dirección Facultativa y Coordinación en materia de Seguridad y Salud de la obra de Consolidación de los Baños de Hernando de Zafra",
     "junta_consultado": "2026-11-17",
-    "fecha_captura": "2026-11-17"
+    "fecha_captura": "2026-11-17",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:33:32.252+01:00"
   },
   {
     "folder_id": "3786/2026",
@@ -8222,7 +8228,7 @@
     "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
     "importe": "6868536.98",
     "importe_num": 11433197.95,
-    "fecha_limite": "2026-12-16",
+    "fecha_limite": "2026-12-23",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
@@ -8231,7 +8237,10 @@
     "fuente": "agregadas",
     "descripcion": "SERVICIO DE MANTENIMIENTO Y CONSERVACIÓN DE LAS PRESAS E INFRAESTRUCTURAS DE ADUCCIÓN, BOMBEO, TRANSPORTE Y DISTRIBUCIÓN DE AGUA BRUTA EN EL ÁMBITO DE LAS CUENCAS MEDITERRÁNEAS ANDALUZAS EN LAS PROVINCIAS DE ALMERÍA Y GRANADA. 2027-2029.",
     "junta_consultado": "2026-11-21",
-    "fecha_captura": "2026-11-21"
+    "fecha_captura": "2026-11-21",
+    "fecha_limite_anterior": "2026-12-16",
+    "fecha_limite_cambiada_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:41:01.372+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000320192",
@@ -8279,7 +8288,7 @@
     "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. D.G. de Infraestructuras del Agua (En Transición)",
     "importe": "7706231.43",
     "importe_num": 12850651.18,
-    "fecha_limite": "2026-12-16",
+    "fecha_limite": "2026-12-23",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
@@ -8288,7 +8297,10 @@
     "fuente": "agregadas",
     "descripcion": "SERVICIO DE MANTENIMIENTO Y CONSERVACIÓN DE LAS PRESAS E INFRAESTRUCTURAS DE ADUCCIÓN, BOMBEO, TRANSPORTE Y DISTRIBUCIÓN DE AGUA BRUTA EN EL ÁMBITO DE LAS CUENCAS MEDITERRÁNEAS ANDALUZAS EN LAS PROVINCIAS DE CÁDIZ Y MÁLAGA. 2027-2029.",
     "junta_consultado": "2026-11-21",
-    "fecha_captura": "2026-11-21"
+    "fecha_captura": "2026-11-21",
+    "fecha_limite_anterior": "2026-12-16",
+    "fecha_limite_cambiada_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:41:13.876+01:00"
   },
   {
     "folder_id": "454/2026",
@@ -8410,7 +8422,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000373931",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio de prevención ajeno de riesgos laborales para el personal del IAPH",
     "updated": "2026-11-25T10:42:17.592+01:00",
@@ -8446,7 +8458,10 @@
     "fuente": "agregadas",
     "descripcion": "Servicio de prevención ajeno de riesgos laborales para el personal del Instituto Andaluz de Patrimonio Histórico, en la modalidad de concierto total de la actividad preventiva",
     "junta_consultado": "2026-11-26",
-    "fecha_captura": "2026-11-26"
+    "fecha_captura": "2026-11-26",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:10:44.803+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000367616",
@@ -11114,5 +11129,203 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-15"
+  },
+  {
+    "folder_id": "CONTR 2026 0000364468",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "rp, do y css obras mejora pavimentación viales puerto la bajadilla y conil ",
+    "updated": "2026-12-18T21:12:37.336+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042490",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71311000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452271",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452270",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452305"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452308"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452310"
+      },
+      {
+        "nombre": "DEUC online 2026_364468.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452311"
+      }
+    ],
+    "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
+    "importe": "60000.00",
+    "importe_num": 67200.0,
+    "fecha_limite": "2027-01-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "REDACCIÓN DE PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LAS OBRAS DE MEJORA DE LA PAVIMENTACIÓN DE LOS VIALES DEL PUERTO DE LA BAJADILLA Y MEJORA DE LA PAVIMENTACIÓN PUERTO DE CONIL",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000371751",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "df terminación rehabilitación banco españa huelva como museo f1",
+    "updated": "2026-12-18T21:01:36.295+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042248",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71200000",
+      "71221000",
+      "71000000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451745",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451744",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451761"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451762"
+      },
+      {
+        "nombre": "Anuncio DOUE Licitación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451764"
+      },
+      {
+        "nombre": "Documento Europeo Único de Contratación.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451765"
+      },
+      {
+        "nombre": "Anuncio consigna decargar Proyecto Obra.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451937"
+      },
+      {
+        "nombre": "Convocatoria visita.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452044"
+      }
+    ],
+    "organo": "Consejería de Cultura y Deporte. Secretaría General Técnica (En Transición)",
+    "importe": "335607.99",
+    "importe_num": 335607.99,
+    "fecha_limite": "2027-01-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LAS OBRAS DE TERMINACIÓN DE LA REHABILITACIÓN DEL ANTIGUO BANCO DE ESPAÑA DE HUELVA COMO MUSEO E INTEGRACIÓN DE LOS RESTOS ARQUEOLÓGICOS HALLADOS (FASE 1: REHABILITACIÓN DEL EDIFICIO)",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "P.A.03/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de Prevención Ajeno en las especialidades de Medicina del Trabajo y Seguridad en el Trabajo de la Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM, M.P. por procedimiento abierto sujeto a regulación armonizada.",
+    "updated": "2026-12-18T20:57:57.471+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1024721",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71317200"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451926",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451925",
+    "docs_adicionales": [
+      {
+        "nombre": "DEUC",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451939"
+      },
+      {
+        "nombre": "DEUC",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451941"
+      },
+      {
+        "nombre": "ACUERDO DE INICIO",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451930"
+      },
+      {
+        "nombre": "MEMORIA JUSTIFICATIVA",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451934"
+      },
+      {
+        "nombre": "DECLARACIÓN DE URGENCIA",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451935"
+      }
+    ],
+    "organo": "Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM",
+    "importe": "89730.00",
+    "importe_num": 393556.0,
+    "fecha_limite": "2026-12-31",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "Servicio de Prevención Ajeno en las especialidades de Medicina del Trabajo y Seguridad en el Trabajo de la Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM, M.P. por procedimiento abierto sujeto a regulación armonizada.",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000391074",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "00753/ise/2026/se - obras reparación junta estructural ies albert einstein",
+    "updated": "2026-12-18T20:32:58.667+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041973",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71000000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451301",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451300",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451343"
+      },
+      {
+        "nombre": "Proyecto de obras.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451344"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451345"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451389"
+      }
+    ],
+    "organo": "Agencia Pública Andaluza de Educación",
+    "importe": "60655.79",
+    "importe_num": 60655.79,
+    "fecha_limite": "2027-01-11",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "999",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "00753/ISE/2026/SE - OBRAS REPARACIÓN JUNTA ESTRUCTURAL IES ALBERT EINSTEIN",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
   }
 ]

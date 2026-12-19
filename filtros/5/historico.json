@@ -5281,8 +5281,8 @@
   },
   {
     "folder_id": "CONTR 2026 0000183803",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": "gbio-recogida, transporte e incineración residuos crea almeria.",
     "updated": "2026-10-16T14:41:33.477+02:00",
     "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1015310",
@@ -5305,9 +5305,9 @@
     "descripcion": "GBIO-SERVICIO DE RECOGIDA, TRANSPORTE E INCINERACIÓN DE MATERIAL BIOLÓGICO (SANDACH) PROCEDENTE DEL CENTRO DE RECUPERACIÓN DE ESPECIES AMENAZADAS LAS ALMOHALLAS  Y RETIRADA DE MORTANDADES EVENTUALES DE ANIMALES SILVESTRES Y MARINOS AMAyA",
     "junta_consultado": "2026-10-17",
     "fecha_captura": "2026-10-17",
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-10-31",
-    "estado_updated": "2026-10-30T13:41:54.890+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:18:38.358+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000105137",
@@ -6140,8 +6140,8 @@
   },
   {
     "folder_id": "CONTR 2026 0000352283",
-    "estado": "ADJ",
-    "resultado": "adjudicada",
+    "estado": "RES",
+    "resultado": "formalizada",
     "titulo": "dirección obra rehabilitación 88 vvdas pgno. puerta madrid, andújar",
     "updated": "2026-10-21T10:42:37.185+02:00",
     "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1024648",
@@ -6179,9 +6179,9 @@
     "descripcion": "DIRECCIÓN DE LAS OBRAS DE REHABILITACIÓN DE 88 VVDAS EN SECTOR ALMERIA DEL PGNO. PUERTA MADRID Y AVDA. SANTO REINO DE ANDÚJAR",
     "junta_consultado": "2026-10-22",
     "fecha_captura": "2026-10-22",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-12-03",
-    "estado_updated": "2026-12-02T14:42:06.180+01:00"
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:22:41.099+01:00"
   },
   {
     "folder_id": "AGP-159/2026",
@@ -7758,7 +7758,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000256565",
-    "estado": "PUB",
+    "estado": "ANUL",
     "resultado": null,
     "titulo": "0000452/2026 servicio de redacción de proyecto, estudio básico de seguridad y salud, dirección facultativa y coordinación de seguridad y salud para la instalación de energía solar fotovoltaica en distintos centros sanitarios y hospitales del servicio andaluz de salud de la provincia de jaén. financiado 85% fondos feder del marco 21-27",
     "updated": "2026-10-30T13:42:07.964+01:00",
@@ -7804,7 +7804,7 @@
     "organo": "Servicio Andaluz de Salud",
     "importe": "392147.16",
     "importe_num": 392147.16,
-    "fecha_limite": "2026-12-04",
+    "fecha_limite": "2026-12-28",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
@@ -7814,11 +7814,11 @@
     "descripcion": "SERVICIO DE REDACCIÓN DE PROYECTO, ESTUDIO BÁSICO DE SEGURIDAD Y SALUD, DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD PARA LA INSTALACIÓN DE ENERGÍA SOLAR FOTOVOLTAICA EN DISTINTOS CENTROS SANITARIOS Y HOSPITALES DEL SERVICIO ANDALUZ DE SALUD DE LA PROVINCIA DE JAÉN. FINANCIADO 85% FONDOS FEDER DEL MARCO 21-27",
     "junta_consultado": "2026-10-31",
     "fecha_captura": "2026-10-31",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-17",
-    "estado_updated": "2026-11-23T09:42:08.581+01:00",
-    "fecha_limite_anterior": "2026-11-23",
-    "fecha_limite_cambiada_el": "2026-11-24"
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:27:24.739+01:00",
+    "fecha_limite_anterior": "2026-12-04",
+    "fecha_limite_cambiada_el": "2026-12-19"
   },
   {
     "folder_id": "2026/AR44U/00004632E",
@@ -8699,7 +8699,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000028355",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "desarrollo de una plataforma innov.de análisis integ. datos espaciales",
     "updated": "2026-11-03T11:42:07.000+01:00",
@@ -8746,7 +8746,7 @@
     "organo": "Consejería de Sostenibilidad y Medio Ambiente. Secretaría General de Medio Ambiente y Cambio Climático (En Transición)",
     "importe": "6411570.19",
     "importe_num": 7693884.23,
-    "fecha_limite": "2026-12-11",
+    "fecha_limite": "2026-12-15",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
@@ -8758,7 +8758,12 @@
     "fecha_captura": "2026-11-05",
     "descartado": true,
     "descartado_fecha": "2026-11-05T11:41:14.783Z",
-    "descartado_por": "Luis Hens del Campo"
+    "descartado_por": "Luis Hens del Campo",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "fecha_limite_anterior": "2026-12-11",
+    "fecha_limite_cambiada_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:35:31.405+01:00"
   },
   {
     "folder_id": "30/2026",
@@ -9450,7 +9455,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000179890",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "dirección de obra coord. seguridad salud obras depuración varias provincias",
     "updated": "2026-11-09T15:41:22.647+01:00",
@@ -9496,7 +9501,10 @@
     "fuente": "agregadas",
     "descripcion": "DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE OBRAS DE DEPURACIÓN EN VARIAS PROVINCIAS DE ANDALUCÍA, FASE V (ALMERÍA Y HUELVA)",
     "junta_consultado": "2026-11-10",
-    "fecha_captura": "2026-11-10"
+    "fecha_captura": "2026-11-10",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T20:47:20.952+01:00"
   },
   {
     "folder_id": "C46-26",
@@ -11955,7 +11963,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000288074",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "servicio de organización de la fase final de la vi ed de la liga led 2027",
     "updated": "2026-11-20T10:43:07.982+01:00",
@@ -11993,7 +12001,10 @@
     "fuente": "agregadas",
     "descripcion": "SERVICIO DE ORGANIZACIÓN DE LA FASE FINAL DE LA VI EDICIÓN DE LA LIGA EDÚCATE EN EL DEPORTE 2027",
     "junta_consultado": "2026-11-21",
-    "fecha_captura": "2026-11-21"
+    "fecha_captura": "2026-11-21",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:22:25.733+01:00"
   },
   {
     "folder_id": "7323/2026",
@@ -12189,7 +12200,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000383730",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "p.b.e, e.s.s., c.s.s. en fase de obra y resp contrato demolición 6vp puche",
     "updated": "2026-11-24T13:42:29.308+01:00",
@@ -12227,7 +12238,10 @@
     "fuente": "agregadas",
     "descripcion": "REDACCIÓN DE PROYECTO BÁSICO Y DE EJECUCIÓN, ESTUDIO DE SEGURIDAD Y SALUD, DIRECCIÓN DE OBRA, COORDINACIÓN DE SEGURIDAD Y SALUD EN FASE DE OBRA Y RESPONSABLE DEL CONTRATO DE OBRA DEMOLICIÓN DE 6 VIVIENDAS DE LA PROMOCIÓN PUCHE CENTRO AL-0012, ALMERÍA",
     "junta_consultado": "2026-11-26",
-    "fecha_captura": "2026-11-26"
+    "fecha_captura": "2026-11-26",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T21:22:53.997+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000344224",
@@ -15012,5 +15026,227 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-15"
+  },
+  {
+    "folder_id": "CONTR 2026 0000364431",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "estudio contam.atmos.contribución de fuentes pm2,5 y aerosoles marinos pm10",
+    "updated": "2026-12-18T21:26:10.933+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041342",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "90731400",
+      "71318000",
+      "71900000",
+      "90731000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450182",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450183",
+    "docs_adicionales": [
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452542"
+      },
+      {
+        "nombre": "Documento Europeo Único de Contratación DEUC.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451804"
+      }
+    ],
+    "organo": "Consejería de Sostenibilidad y Medio Ambiente. Dirección General de Sostenibilidad Ambiental y Cambio Climático (En Transición)",
+    "importe": "315600.00",
+    "importe_num": 315600.0,
+    "fecha_limite": "2027-01-11",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "SERVICIO PARA EL SEGUIMIENTO DE PLANES DE MEJORA DE CALIDAD DEL AIRE: ESTUDIO DE LA CONTAMINACIÓN ATMOSFÉRICA CONTRIBUCIÓN DE FUENTES  DE PM2,5 Y AEROSOLES MARINOS DE PM10",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000397686",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "rp y do peatonalización del dique de poniente del puerto de adra",
+    "updated": "2026-12-18T21:13:49.398+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042521",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452341",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452340",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452353"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452354"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452356"
+      },
+      {
+        "nombre": "DEUC online 2026_397686.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/452357"
+      }
+    ],
+    "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
+    "importe": "20573.96",
+    "importe_num": 22631.36,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "REDACCIÓN DE PROYECTO Y DIRECCIÓN FACULTATIVA DE LAS OBRAS DE PEATONALIZACIÓN DEL DIQUE DE PONIENTE DEL PUERTO DE ADRA",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000273348",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "elaboración plan parcial y ev. amb. estrategica sus-dcaj-01 y ari-dca-05",
+    "updated": "2026-12-18T21:00:15.003+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041888",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71410000",
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451180",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451179",
+    "docs_adicionales": [
+      {
+        "nombre": "DEUC en PDF.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451296"
+      },
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451271"
+      },
+      {
+        "nombre": "DEUC en XML.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451294"
+      },
+      {
+        "nombre": "PCAP Editable.ODT",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/451293"
+      }
+    ],
+    "organo": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+    "importe": "209276.55",
+    "importe_num": 209276.55,
+    "fecha_limite": "2027-02-01",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "ELABORACIÓN Y FORMULACIÓN DEL PLAN PARCIAL Y DOCUMENTO PARA LA EVALUACIÓN AMBIENTAL ESTRATÉGICA DEL SUS-DCA-01 PALMENTE Y ARI-DCA-05 COLEGIO SAN JOSÉ PALMENTE (SEVILLA). EXPTE G3 2026/001171",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000383707",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "rp, do y css demolición de cuartos de armadores en el puerto de estepona",
+    "updated": "2026-12-18T20:06:58.910+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041412",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450349",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450348",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450360"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450361"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450363"
+      },
+      {
+        "nombre": "DEUC online 383707.XML",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450364"
+      }
+    ],
+    "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
+    "importe": "16200.00",
+    "importe_num": 18144.0,
+    "fecha_limite": "2027-01-07",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "REDACCIÓN DEL PROYECTO, DIRECCIÓN DE OBRA Y COORDINACIÓN DE SEGURIDAD Y SALUD LABORAL DE LA DEMOLICIÓN DE CUARTOS DE ARMADORES EN EL PUERTO DE ESTEPONA",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
+  },
+  {
+    "folder_id": "CONTR 2026 0000318677",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "servicio gestion residuos peligrosos centros adscritos a infoca",
+    "updated": "2026-12-18T20:03:37.514+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1041217",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "90520000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449945",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449944",
+    "docs_adicionales": [
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449949"
+      },
+      {
+        "nombre": "Memoria justificativa ADAPTADA.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/449950"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/450191"
+      }
+    ],
+    "organo": "Agencia de Emergencias de Andalucía",
+    "importe": "10671.90",
+    "importe_num": 21343.8,
+    "fecha_limite": "2027-01-04",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "SERVICIO GESTION RESIDUOS PELIGROSOS CENTROS ADSCRITOS A INFOCA",
+    "junta_consultado": "2026-12-19",
+    "fecha_captura": "2026-12-19"
   }
 ]

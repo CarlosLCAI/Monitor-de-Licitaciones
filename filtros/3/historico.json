@@ -631,7 +631,7 @@
   },
   {
     "folder_id": "6012600298",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio para la elaboración y revisión de estudios de seguridad y salud, estudios básicos de seguridad y salud (ESS/EBSS) y coordinador en fase de proyecto",
     "updated": "2026-11-17T09:10:51.763+01:00",
@@ -657,7 +657,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "agregadas",
-    "fecha_captura": "2026-11-19"
+    "fecha_captura": "2026-11-19",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-19",
+    "estado_updated": "2026-12-18T18:56:28.468+01:00"
   },
   {
     "folder_id": "26.109.GCRF3703.PY.10",
