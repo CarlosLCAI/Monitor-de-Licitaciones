@@ -14651,7 +14651,7 @@
     ],
     "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
     "importe": "60000.00",
-    "importe_num": 67200.0,
+    "importe_num": 67200,
     "fecha_limite": "2027-01-15",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
@@ -14764,7 +14764,10 @@
     "fuente": "agregadas",
     "descripcion": "ELABORACIÓN Y FORMULACIÓN DEL PLAN PARCIAL Y DOCUMENTO PARA LA EVALUACIÓN AMBIENTAL ESTRATÉGICA DEL SUS-DCA-01 PALMENTE Y ARI-DCA-05 COLEGIO SAN JOSÉ PALMENTE (SEVILLA). EXPTE G3 2026/001171",
     "junta_consultado": "2026-12-19",
-    "fecha_captura": "2026-12-19"
+    "fecha_captura": "2026-12-19",
+    "revisado_humano": true,
+    "revisado_fecha": "2026-12-21T09:54:33.295Z",
+    "revisado_por": "CarlosLCAI"
   },
   {
     "folder_id": "P.A.03/2026",
@@ -14804,7 +14807,7 @@
     ],
     "organo": "Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM",
     "importe": "89730.00",
-    "importe_num": 393556.0,
+    "importe_num": 393556,
     "fecha_limite": "2026-12-31",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
@@ -14908,7 +14911,7 @@
     ],
     "organo": "Agencia Pública de Puertos de Andalucía (APPA)",
     "importe": "16200.00",
-    "importe_num": 18144.0,
+    "importe_num": 18144,
     "fecha_limite": "2027-01-07",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
