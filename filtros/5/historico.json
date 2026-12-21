@@ -15162,7 +15162,174 @@
     "fecha_captura": "2026-12-19",
     "revisado_humano": true,
     "revisado_fecha": "2026-12-21T09:54:33.295Z",
-    "revisado_por": "CarlosLCAI"
+    "revisado_por": "CarlosLCAI",
+    "revision_ia": {
+      "informe": "## Bloque 1 – Características Principales del Contrato\n\n### Objeto de la licitación\nContrato de servicios de AVRA (Dirección Provincial de Sevilla) para **elaborar y formular el Plan Parcial de ordenación conjunta de ARI-DCA-05 «Colegio San José de Palmete» y SUS-DCA-01 «Palmete» (Sevilla), junto con el documento ambiental para la Evaluación Ambiental Estratégica**. Incluye los documentos complementarios, el asesoramiento hasta la aprobación definitiva y publicación, y los informes de tramitación. Expediente 2026/001171 (G3 2026/001171). CPV 71410000-5 y 71240000-2.\n\nObjetivos y trabajos principales (según el PPT):\n- Plan Parcial conforme a la LISTA, partiendo del documento de Avance y de la Modificación Puntual nº 34 del PGOU.\n- Documento Inicial Estratégico (DIE) y Estudio Ambiental Estratégico (EAE), con resumen no técnico.\n- Estudios sectoriales: hidrológico e inundabilidad, acústico, tráfico y afección a carreteras, servidumbres aeronáuticas (separata a AESA), suficiencia de redes, paisaje, y sostenibilidad económica y viabilidad.\n- Proceso de participación ciudadana: al menos una sesión abierta durante la información pública.\n- Informes de alegaciones e informes sectoriales, y entrega en formato normalizado según las Normas Directoras (Orden 18/02/2026), con GIS y CAD.\n\n**PPT:** analizado. El texto recibido llega cortado en la Fase 4 (apartados 11 a 15 incompletos, incluida la «Valoración de las ofertas»). **PCAP:** faltan las páginas 13 a 17 (cláusula 9.1 y 9.2.1) y las páginas 25 a 31 (cláusula 10.7, en parte). Todo lo que dependa de ellas figura como no localizado.\n\n### División en lotes\nNo hay división en lotes (Anexo I 1.A: «División en lotes: No»; oferta integradora: No).\n\n### Características del contrato\n| Concepto | Dato |\n|---|---|\n| Presupuesto base de licitación (sin IVA) | **209.276,55 €** (Plan Parcial 130.797,84 € + EAE 78.478,71 €) |\n| IVA / Total | 43.948,08 € / **253.224,63 €** |\n| Valor estimado | **209.276,55 €** (sin prórrogas ni modificaciones; tarifas colegiales) |\n| Anualidades (IVA incl.) | 2027: 116.160 € · 2028: 101.640 € · 2029: 35.424,63 € |\n| Sistema de precio | Tanto alzado |\n| Plazo total | **27 meses**, sin prórroga |\n| Procedimiento | Abierto, no sujeto a regulación armonizada, tramitación ordinaria |\n| Presentación | Electrónica por SiREC-Portal de licitación electrónica |\n| Garantías | Provisional: no. Definitiva: **5 %** del precio final ofertado (sin IVA), con opción de retención en el precio |\n| Revisión de precios | No |\n| Plazo de garantía | No (⚠ REVISAR: el PPT habla de subsanaciones «durante el periodo de garantía») |\n\n- **Plazo y lugar de presentación de ofertas:** no localizado (cláusula 9.1 no incluida en el texto). Consultar el anuncio en el perfil de contratante.\n- **Plazos parciales:** F1 DIE, 2 meses desde la firma; el DAEAE lo emite la Consejería (3 meses). F2 Aprobación Inicial y EAE, 3 meses desde el DAEAE; después aprobación inicial (3 meses) e información pública e informes sectoriales (6 meses). F3 informe de alegaciones y documento final, 2 meses; DAE de la Consejería, 3 meses. F4 aprobación definitiva, 2 meses; informe previo y aprobación del Ayuntamiento, 2 meses. F5 texto refundido, 1 mes. Acumulado: 27 meses.\n- **Trabajos específicos obligatorios:** EAE/DIE, estudios hidrológico, acústico, de tráfico y aeronáutico, y participación ciudadana. Topografía, geotecnia y arqueología no se exigen expresamente en el texto recibido; la cartografía sí debe documentarse.\n- **Medios materiales (PPT):**\n  - Oficina técnica en la provincia de Sevilla tras la adjudicación, con al menos un miembro del equipo disponible de forma permanente.\n  - Presencia quincenal del director en AVRA.\n  - Software CAD/GIS.\n- **Condición especial de ejecución:** el 50 % del equipo redactor (incluidas las mejoras) debe ser mujeres.\n\n## Bloque 2 – Solvencia\n\n### Económica y financiera\n- **Volumen anual de negocios:** mínimo **209.276,55 €** (1 vez el valor estimado) en el mejor de los tres últimos ejercicios. Se acredita con cuentas anuales depositadas, certificado AEAT o modelo 390.\n- **Seguro de RC profesional:** el importe mínimo del apartado 4.C está en blanco. Se exige, en ejecución, un seguro de RC por daños a terceros de **500.000 €/siniestro**, con AVRA como asegurado adicional (Anexo I-13).\n- **Patrimonio neto y otros medios:** en blanco.\n- **Clasificación:** no exigida (campo vacío).\n\n### Técnica y profesional\n- **Servicios similares:**\n  - Relación de servicios de igual o similar naturaleza con importe, fecha y destinatario, acreditada con certificados del órgano público o del comprador privado.\n  - El importe anual acumulado en el año de mayor ejecución debe ser ≥ **139.517,70 €**.\n  - Similitud por **código CPV**. Período: **tres últimos años**.\n  - ⚠ REVISAR: el pliego lo presenta como el «70 % de la anualidad media», pero 139.517,70 € equivale a 209.276,55 / 1,5. El 70 % de la anualidad media real (27 meses) sería unos 65.100 €. Aclarar cuál es la cifra vinculante.\n- **Equipo mínimo, adscripción obligatoria y esencial (Anexo I-4.H):** tres personas distintas, una por puesto. Se justifican con título y CV (Anexo XV) tras el requerimiento.\n\n| Puesto | Titulación | Experiencia (PCAP / PPT) |\n|---|---|---|\n| Director/a coordinador/a y redactor/a principal | Arquitectura o ICCP, o equivalente (MECES 3) | 5 años; ≥ 2 instrumentos de planeamiento en los últimos 5 años |\n| Asesor/a jurídico/a | Grado o Licenciatura en Derecho | 5 años; ≥ 2 instrumentos de planeamiento o gestión en los últimos 5 años |\n| Técnico/a medioambiental | Grado en Ciencias Ambientales o equivalente | 5 años; ≥ 2 DAE o IAE en los últimos 5 años |\n\n- **Colegiación:** no exigida para ningún puesto.\n- **Integración con medios externos (cláusula 6.2.c):** permitida mediante compromiso por escrito. Para títulos y experiencia, la entidad externa debe prestar los servicios para los que se necesita esa capacidad.\n- **Subcontratación:** «La redacción del documento de planeamiento» es tarea crítica y debe ejecutarla directamente el licitador o un miembro de la UTE. El resto no se declara subcontratable en la oferta (Anexo I-10: «No»). El asesor y el técnico ambiental pueden cubrirse con medios externos o UTE.\n- **UTE:** admitida (Anexo IV).\n- ⚠ REVISAR — criterio de mejora de equipo, no confundir con el mínimo de solvencia. Las mejoras de adscripción de especialistas puntúan 7 puntos cada una (ver Bloque 3):\n  - ICCP con 3 años de experiencia, en hidráulica y cauces.\n  - ICCP o técnico acústico con 3 años de experiencia, en carreteras y acústica.\n  - Ingeniero Aeronáutico con 3 años de experiencia, en servidumbres aeronáuticas.\n\n## Bloque 3 – Criterios de Adjudicación\n\nTotal: **100 puntos** = 30 (juicio de valor) + 49 (precio) + 21 (mejoras).\n\n### Automáticos (fórmulas)\n**1. Proposición económica: 49 puntos.**\n- X = Max × (PL − Of) / (PL − Omb).\n- PL = presupuesto de licitación; Max = 49; Omb = oferta más baja admitida; Of = oferta del licitador.\n- La oferta más baja obtiene 49 puntos y la oferta igual al presupuesto de licitación obtiene 0. No se admiten ofertas al alza.\n\n**2. Mejoras: 21 puntos (criterio automático no fórmula).** Se puntúan en todo o nada, con 0 puntos si no se ofertan.\n- 2.1 Especialista en Infraestructuras Hidráulicas y Cauces: **7 puntos**. ICCP o equivalente que redacte el Estudio Hidrológico e Inundabilidad y lo defienda ante la administración hidráulica.\n- 2.2 Especialista en Carreteras y Contaminación Acústica: **7 puntos**. ICCP o técnico competente en acústica, para el estudio de movilidad y tráfico ante la A-8028, el estudio acústico y las medidas correctoras.\n- 2.3 Especialista en Servidumbres Aeronáuticas: **7 puntos**. Ingeniero Aeronáutico para el estudio ante AESA.\n- Condiciones comunes: adscripción al menos durante la fase 3 y experiencia mínima de 3 años en trabajos similares.\n- Documentación obligatoria por técnico: título oficial o resguardo, y declaración de compromiso de adscripción firmada por el licitador y el profesional.\n- La mejora se marca en el Anexo V y no se valora si falta esa documentación.\n\n### Juicio de valor\n**Memoria técnica: 30 puntos.** Máximo **20 páginas**, letra mínima 10, incluidos gráficos y planos. No se indica máximo en A3. Se excluye al licitador que incluya en ella documentación de fórmulas (precio).\n\n| Apartado | Puntos |\n|---|---|\n| a) Diagnóstico del Avance (análisis del punto de partida y puntos críticos) | 5 |\n| b) Metodología de redacción (criterios de ordenación detallada, estructura de fichas y ordenanzas) | 5 |\n| c) Estrategia de tramitación y resolución de informes sectoriales | 10 |\n| d) Cronograma analítico y asignación del equipo por fase | 5 |\n| e) Plan de participación ciudadana y transparencia | 5 |\n\n### Umbrales mínimos de puntuación\nSí hay umbral: se necesitan **15 puntos (50 %) de los 30** del juicio de valor. Con menos de 15 el licitador queda excluido (Anexo I-8.A y 8.C).\n\n**Otros datos:**\n- **Oferta anormalmente baja:** el apartado 8.D incluye una frase truncada («se sitúen 3 unidades»). ⚠ REVISAR. Los parámetros aplicables son: con un solo licitador, más de 25 puntos porcentuales por debajo del presupuesto; con dos, más de 20 puntos por debajo de la otra; con tres, más de 10 por debajo de la media (o más de 25 sobre el presupuesto); con cuatro o más, más de 10 por debajo de la media.\n- **Valoración:** la realizan los servicios técnicos de AVRA, sin comité de expertos.\n- **Desempate:** marca de excelencia en igualdad y más del 2 % de personas con discapacidad en plantilla.\n\n## Bloque 4 – Forma de Pago\n\nPagos parciales por hitos (tanto alzado). Plazo de conformidad: 15 días. Facturación electrónica por FACe (DIR3: órgano gestor A01022415, unidad tramitadora GE0017264, oficina contable A01004456).\n\n| Fase | Hito de abono | Importe sin IVA | % |\n|---|---|---|---|\n| F1 Metodología y DIE | Informe del responsable del contrato | 10.463,83 € | 5 |\n| F2 Aprobación Inicial y EAE | Aprobación por la GUMA | 62.782,96 € | 30 |\n| F3 Alegaciones, Plan y EAE | Informes sectoriales favorables | 62.782,96 € | 30 |\n| F4 Aprobación Definitiva | Aprobación por la GUMA | 41.855,31 € | 20 |\n| F5 Texto Refundido o documento final | Publicación de la aprobación en el boletín | 31.391,49 € | 15 |\n| **Total** | | **209.276,55 €** | 100 |\n\n**Observación:** los hitos dependen de trámites ajenos (Ayuntamiento, informes sectoriales, Consejería, boletín). El cobro puede retrasarse más allá de los 27 meses sin que exista compensación específica.\n\n**Condiciones adicionales:**\n- **Revisión de precios:** no.\n- **Abonos a cuenta:** no.\n- **Programa de trabajo:** sí, obligatorio.\n- **Penalidades por demora:** las del art. 193 LCSP. Cada múltiplo del 5 % del precio permite proponer la resolución.\n- **Penalidades por cumplimiento defectuoso:**\n  - Leve: 0,5 a 2 % del precio.\n  - Grave: 2 a 5 %.\n  - Muy grave: más del 5 % y hasta el 10 %, o resolución.\n  - Es muy grave cambiar el equipo sin autorización, disminuir el personal adscrito o incumplir plazos.\n- **Condiciones especiales de ejecución:** su incumplimiento se penaliza con hasta el 5 % del valor estimado.\n- **Modificación:** posible solo por reducción de financiación (hasta el 20 %).\n- **Subcontratación:** sin pagos directos a subcontratistas.\n- **Compensación a licitadores:** 200 € en caso de renuncia o desistimiento.\n- **Falta de formalización:** penalidad del 3 % del presupuesto.\n\n## Bloque 5 – Documentación a Presentar\n\nEl texto de la cláusula 9.2.1 (contenido detallado del sobre 1) no está incluido. Se detalla según los anexos y las cláusulas 9.2.2 y 9.2.3.\n\n### Sobre electrónico nº 1 – Documentación acreditativa de los requisitos previos\n- **DEUC (Anexo II-A):**\n  - Declaración responsable ajustada al DEUC, con indicación global en la parte IV, sección α.\n  - Cada empresa de una UTE presenta el suyo.\n- **Declaración Responsable Unificada, DRU (Anexo II-B):**\n  - Grupo empresarial.\n  - Compromiso de adscripción de medios personales y materiales.\n  - Subcontratación prevista (no se exige indicarla).\n  - Obligaciones del art. 129 LCSP (no procede).\n- **Declaración de confidencialidad (Anexo III):** opcional, una por sobre.\n- **Compromiso de constitución de UTE (Anexo IV):** solo si concurre en UTE; nombres, porcentajes y representante.\n- Garantía provisional: no exigida.\n\n### Sobre electrónico nº 2 – Criterios de juicio de valor\n- **Memoria técnica:** máximo 20 páginas, letra mínima 10. Contiene los cinco apartados: diagnóstico, metodología, estrategia de informes sectoriales, cronograma y equipo, y participación ciudadana.\n- Sin documentación de fórmulas (precio), bajo pena de exclusión.\n- Anexo III si procede.\n\n### Sobre electrónico nº 3 – Criterios evaluables mediante fórmulas\n- **Anexo V – Proposición económica:**\n  - Importe sin IVA, en letra y número.\n  - IVA como partida independiente.\n  - Marcar con una X las mejoras ofertadas (hidráulica, acústica y carreteras, aeronáutica).\n- **Mejoras (documentación obligatoria por técnico):** título oficial o resguardo, y declaración de compromiso de adscripción firmada por el licitador y el profesional.\n  - ⚠ REVISAR: el pliego no dice si estos documentos van en este sobre (ref. 8.B, «adjuntar a la oferta»). Confirmar en el anuncio.\n- Anexo III si procede.\n\n### Documentación posterior (solo el propuesto como adjudicatario)\nPlazo de **10 días hábiles** desde el requerimiento. Cláusula 10.7, con las páginas 25 a 31 parcialmente no incluidas:\n- **Personalidad y capacidad:** escritura o estatutos; en su caso Anexo VII (oposición a la consulta de datos de identidad).\n- **Anexo VI:** declaración de datos de ROLECA y ROLECE.\n- **Anexo VIII:** declaración de no incurrir en incompatibilidad con altos cargos.\n- **Anexo IX:** autorización de cesión de datos tributarios y de Seguridad Social.\n- **Anexo X:** certificación sobre personas trabajadoras con discapacidad.\n- **Anexo XI:** declaración sobre la garantía definitiva (5 %, admite retención en el precio).\n- **Anexo XII:** protección de menores.\n- **Anexo XIII:** ubicación de servidores.\n- **Solvencia económica y técnica:** cuentas anuales o certificado AEAT (volumen de negocios) y relación de servicios con certificados.\n- **Equipo (Anexo XV):** declaración responsable por cada técnico del equipo mínimo, con título académico y CV. Compromiso por escrito de las entidades externas si se recurre a ellas.\n- **Seguro:** seguro de responsabilidad civil por daños a terceros de 500.000 €/siniestro, con AVRA como asegurado adicional.\n- **Medios materiales (PPT):** relación detallada de medios, software y recursos. ⚠ REVISAR: el PPT la sitúa «durante la fase de licitación», mientras que el PCAP la incluye como compromiso de adscripción. Aclarar el momento y el sobre.\n- **Incompatibilidades (PPT):** declaración responsable o jurada, a requerir en el momento de la adjudicación provisional.\n- Con la formalización: Anexo XIV (acuerdo de confidencialidad).\n\n## Bloque 6 – Conclusiones / Análisis Preliminar\n\n### Precio y duración\nEl presupuesto es de **209.276,55 € sin IVA para 27 meses**, unos **7.750 €/mes** (≈ 93.000 €/año). Cubre un Plan Parcial, un EAE y al menos cinco estudios sectoriales: hidrológico, acústico, tráfico, aeronáutico y paisaje. También incluye participación ciudadana, sostenibilidad económica, informes de alegaciones y un equipo mínimo de tres técnicos con presencia quincenal y oficina en Sevilla. Se valora el equilibrio carga/precio como ajustado.\n\nAdemás, el 35 % del precio (F1 y F2) se cobra hacia el mes 11 y el resto depende de aprobaciones administrativas ajenas. El plazo real puede superar los 27 meses por trámites externos, con riesgo de penalidades solo si es imputable al contratista.\n\n### Comparación con el perfil de CAI\n| Requisito | Pliego | CAI | Valoración |\n|---|---|---|---|\n| Volumen de negocios | ≥ 209.276,55 € | 1.876.061 € (2024, la mayor declarada) | **Cumple** (≈ 9 veces el mínimo). Falta aportar el certificado oficial de 2025 y aclarar la discrepancia AEAT de 2024 |\n| Servicios similares (CPV), ≥ 139.517,70 €/año | Últimos 3 años | En 2025, Torremolinos (71240000, 134.132 €) + Conil (71240000, 34.640 €) = **168.772 €** en CPV 712, más Huelin-Ayala 2024 (94.116 €, CPV 71242000) | **Cumple por CPV**, con reservas: certificados y fechas a confirmar; la cifra de 139.517,70 € es dudosa (⚠ REVISAR) |\n| Planeamiento propio | Experiencia equipo | Almuñécar (71410000, 2026, 27.610 €), plan parcial CH-3 El Cuartón, plan parcial SP-12 Marbella, modificación Arcos 2026 | Respaldo en solitario para el equipo. La EAE del PGOM de Málaga (UTE, 150.774,96 €) cuenta solo como precedente en UTE |\n| Seguro de RC | Importe no fijado; 500.000 € en ejecución | 2.500.000 € (Caser) | Cumple en cuantía; certificado 2026 pendiente de aportar [SIN VERIFICAR]. Habrá que añadir a AVRA como asegurado adicional |\n| Clasificación | No exigida | No consta | Sin incidencia |\n| Director/a | Arquitecto/a o ICCP, 5 años, 2 instrumentos | Carmen Torralba Loyo, arquitecta, jefa de Diseño Urbano; o Enrique de la Torre Lara, ICCP | Perfil probable; la participación en 2 instrumentos de planeamiento en 5 años queda por confirmar |\n| Asesor/a jurídico/a | Derecho, 5 años | No consta jurista en plantilla | **Falta.** Cubrible con medios externos o UTE (cláusula 6.2.c) |\n| Técnico/a ambiental | Grado en Ciencias Ambientales, 5 años, 2 DAE o IAE | Águeda Romeo Jurado, graduada en 2022, en CAI desde 05/2024 | Titulación correcta; 5 años de experiencia y 2 DAE/IAE por confirmar (posible carencia). Alternativas externas: Carolina Ruiz Peinado, Natalia Palomares |\n\n**Otros puntos:**\n- **Oficina en Sevilla:** CAI tiene sedes en Estepona y Málaga. Hay que habilitar una oficina técnica en la provincia de Sevilla tras la adjudicación.\n- **Mejoras (21 puntos):**\n  - Hidráulica: Juan José Piñero Soto, ICCP, con estudios hidrológicos.\n  - Carreteras y acústica: Luis Jiménez Camacho, ICCP, tráfico y trazado.\n  - Aeronáutica: sin perfil propio; requiere un ingeniero aeronáutico externo.\n  - Todas son opcionales y cuentan para la puntuación, no para la solvencia.\n- **Condición del 50 % de mujeres:** hay que revisar la composición final del equipo.\n- **Tarea crítica:** la redacción del planeamiento debe hacerla CAI directamente, o un miembro de la UTE. Vicente Guayar puede ser apoyo externo.\n\n### Semáforo de presentación\n**NARANJA.** Se cumplen **3 de 5** requisitos clave: volumen de negocios, servicios similares por CPV y director probable. Faltan el **asesor jurídico**, que no consta en plantilla, y probablemente la **experiencia del técnico ambiental** (5 años y 2 DAE/IAE). Ambos puestos son cubribles con medios externos o UTE según la cláusula 6.2.c. La redacción del planeamiento debe quedar en CAI o en un miembro de la UTE, lo que sí es posible.",
+      "usa_ppt": true,
+      "uso": {
+        "entrada": 146418,
+        "salida": 18127,
+        "cache_leida": 0,
+        "cache_escrita": 25538
+      },
+      "coste_estimado_usd": 0.538,
+      "semaforo": "naranja",
+      "semaforo_motivo": "Cumplimos volumen de negocios y servicios similares; falta asesor jurídico y probablemente la experiencia del técnico ambiental, cubribles con medios externos o UTE.",
+      "datos_excel": {
+        "info": {
+          "valor_estimado": 209276.55,
+          "iva_pct": 21,
+          "fecha_presentacion": null,
+          "plazo_ejecucion": "27 meses (5 fases), sin prórroga",
+          "consultas": "",
+          "garantia_provisional": "No",
+          "garantia_definitiva": "5% del precio final ofertado (sin IVA); admite retención en el precio",
+          "seguro_rc": "RC daños a terceros 500.000 €/siniestro con AVRA asegurado adicional; importe RC profesional en solvencia en blanco",
+          "lotes": "No",
+          "revision_precios": "No",
+          "plazo_garantia": "No (PPT alude a periodo de garantía: revisar)",
+          "ute": "Admitida (Anexo IV)",
+          "subcontratacion": "Redacción del documento de planeamiento no subcontratable (tarea crítica); resto no previsto declarar",
+          "umbral_tecnico": "15 puntos (50%) de los 30 de juicio de valor"
+        },
+        "solvencia": {
+          "nota": "Tres puestos distintos obligatorios (no acumulables). Medios externos permitidos (cláusula 6.2.c). Redacción del planeamiento ejecutada por el licitador o miembro de la UTE. Colegiación no exigida. Aviso: la cifra 139.517,70 € del año de mayor ejecución no coincide con el 70% de la anualidad media.",
+          "economica": [
+            {
+              "nombre": "Volumen anual de negocios",
+              "valor": ">= 209.276,55 € en el mejor de los 3 últimos ejercicios",
+              "acreditacion": "Cuentas anuales depositadas, certificado AEAT o modelo 390",
+              "cai": "cumple",
+              "cai_nota": "1.876.061 € (2024); certificado oficial 2025 pendiente"
+            },
+            {
+              "nombre": "Seguro RC",
+              "valor": "Importe RC profesional no fijado; 500.000 €/siniestro en ejecución (AVRA asegurado adicional)",
+              "acreditacion": "Certificado de la aseguradora con importes, riesgos y vencimiento",
+              "cai": "parcial",
+              "cai_nota": "Caser 2,5 M€; certificado 2026 pendiente de aportar"
+            }
+          ],
+          "tecnica": [
+            {
+              "nombre": "Servicios similares (CPV)",
+              "valor": ">= 139.517,70 € en el año de mayor ejecución, últimos 3 años",
+              "acreditacion": "Relación de servicios y certificados del destinatario",
+              "cai": "cumple",
+              "cai_nota": "2025: Torremolinos + Conil (CPV 712) = 168.772 €; certificados por confirmar"
+            },
+            {
+              "nombre": "Oficina técnica en provincia de Sevilla (tras adjudicación)",
+              "valor": "Oficina con al menos 1 miembro del equipo disponible",
+              "acreditacion": "Declaración de medios materiales",
+              "cai": "no",
+              "cai_nota": "Sedes en Estepona y Málaga; habilitar oficina en Sevilla"
+            }
+          ],
+          "equipo": [
+            {
+              "nombre": "Director/a coordinador/a y redactor/a principal",
+              "valor": "Arquitectura o ICCP (MECES 3); 5 años; >= 2 instrumentos de planeamiento en 5 años",
+              "acreditacion": "Título y CV (Anexo XV)",
+              "cai": "parcial",
+              "cai_nota": "Perfil probable; experiencia en 2 instrumentos por confirmar",
+              "cai_personas": "Carmen Torralba Loyo (Arquitecta, jefa de área Diseño Urbano; experiencia en planeamiento por confirmar) | Enrique de la Torre Lara (ICCP, colegiado 16917; experiencia en planeamiento por confirmar)"
+            },
+            {
+              "nombre": "Asesor/a jurídico/a",
+              "valor": "Grado o Licenciatura en Derecho; 5 años; >= 2 instrumentos de planeamiento o gestión en 5 años",
+              "acreditacion": "Título y CV (Anexo XV)",
+              "cai": "no",
+              "cai_nota": "No consta jurista; cubrir con medios externos o UTE",
+              "cai_personas": "Sin perfil propio; cubrir con colaborador o subcontrata"
+            },
+            {
+              "nombre": "Técnico/a medioambiental",
+              "valor": "Grado en Ciencias Ambientales; 5 años; >= 2 DAE o IAE en 5 años",
+              "acreditacion": "Título y CV (Anexo XV)",
+              "cai": "parcial",
+              "cai_nota": "Titulación correcta; 5 años y 2 DAE/IAE por confirmar",
+              "cai_personas": "Águeda Romeo Jurado (Graduada en Ciencias Ambientales 2022; experiencia por confirmar) | Carolina Ruiz Peinado (externo; ambientóloga colegiada; experiencia por confirmar) | Natalia Palomares (externo; técnica ambiental EAE PGOM; titulación por confirmar)"
+            }
+          ]
+        },
+        "juicio_valor": [
+          {
+            "nombre": "Memoria técnica",
+            "puntos": 30,
+            "paginas_a4": 20,
+            "paginas_a3": null,
+            "formato": "Letra mínima 10, incluye gráficos y planos",
+            "acreditacion": "Sobre electrónico nº 2",
+            "apartados": [
+              {
+                "nombre": "Diagnóstico del Avance",
+                "puntos": 5,
+                "filas": 1
+              },
+              {
+                "nombre": "Metodología de la redacción",
+                "puntos": 5,
+                "filas": 1
+              },
+              {
+                "nombre": "Estrategia de tramitación e informes sectoriales",
+                "puntos": 10,
+                "filas": 1
+              },
+              {
+                "nombre": "Cronograma analítico y asignación del equipo",
+                "puntos": 5,
+                "filas": 1
+              },
+              {
+                "nombre": "Plan de participación ciudadana y transparencia",
+                "puntos": 5,
+                "filas": 1
+              }
+            ]
+          }
+        ],
+        "formulas": [
+          {
+            "nombre": "Proposición económica",
+            "puntos": 49,
+            "formula": "X = Max × (PL − Of) / (PL − Omb); X = puntuación; Max = 49; PL = presupuesto de licitación; Of = oferta del licitador; Omb = oferta más baja admitida. Oferta igual a PL = 0 puntos",
+            "acreditacion": "Anexo V (sobre nº 3)"
+          }
+        ],
+        "otros": [
+          {
+            "nombre": "Mejoras: adscripción temporal de especialistas",
+            "puntos": 21,
+            "acreditacion": "Título oficial o resguardo + declaración de compromiso de adscripción firmada por licitador y profesional; marcar con X en el Anexo V",
+            "apartados": [
+              {
+                "nombre": "Especialista en Infraestructuras Hidráulicas y Cauces (ICCP, 3 años)",
+                "puntos": 7,
+                "regla": "7 puntos si se ofrece, 0 si no",
+                "filas": 1
+              },
+              {
+                "nombre": "Especialista en Carreteras y Contaminación Acústica (ICCP o técnico acústico, 3 años)",
+                "puntos": 7,
+                "regla": "7 puntos si se ofrece, 0 si no",
+                "filas": 1
+              },
+              {
+                "nombre": "Especialista en Servidumbres Aeronáuticas (Ingeniero Aeronáutico, 3 años)",
+                "puntos": 7,
+                "regla": "7 puntos si se ofrece, 0 si no",
+                "filas": 1
+              }
+            ]
+          }
+        ],
+        "umbral": "15 puntos (50%) de los 30 del juicio de valor; por debajo, exclusión"
+      },
+      "fecha_analisis": "2026-12-21T09:59:59.533174+00:00",
+      "solicitada_por": "CarlosLCAI"
+    }
   },
   {
     "folder_id": "CONTR 2026 0000383707",
