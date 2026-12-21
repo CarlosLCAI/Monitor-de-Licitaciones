@@ -15112,7 +15112,10 @@
     "fuente": "agregadas",
     "descripcion": "REDACCIÓN DE PROYECTO Y DIRECCIÓN FACULTATIVA DE LAS OBRAS DE PEATONALIZACIÓN DEL DIQUE DE PONIENTE DEL PUERTO DE ADRA",
     "junta_consultado": "2026-12-19",
-    "fecha_captura": "2026-12-19"
+    "fecha_captura": "2026-12-19",
+    "descartado": true,
+    "descartado_fecha": "2026-12-21T12:35:32.760Z",
+    "descartado_por": "Kike"
   },
   {
     "folder_id": "CONTR 2026 0000273348",
