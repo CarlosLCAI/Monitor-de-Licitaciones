@@ -44,6 +44,10 @@ NOMBRE_RESULTADO_HOY = "resultado_hoy.json"
 NOMBRE_ULTIMA_LECTURA = "ultima_lectura.json"
 HORAS_AVISO_FEED_PRINCIPAL = 54  # aviso si «perfiles» lleva más de 54 h sin entradas (antes 96 h)
 MARGEN_ULTIMA_ENTRADA_H = 6  # horas de solape con la última entrada vista en la lectura anterior
+DIAS_RETROCESO_NORMAL = 7    # lo máximo que se retrocede por la última entrada anterior de un feed que sí publica
+DIAS_RETROCESO_PARADO = 14   # ... y de uno que venía parado (más de HORAS_AVISO_FEED_PRINCIPAL h sin entradas): al volver, vuelca de golpe
+MAX_PAGINAS_PARADO = 60      # páginas máximas por feed en ese caso (14 días de «perfiles» son unas 50)
+PAGINAS_POR_DIA = 4          # estimación (perfiles ≈ 3,6 páginas al día) para sugerir max_paginas en una lectura manual
 
 # Se usa solo si la carpeta del filtro "1" no tiene config.json todavía (primera ejecución).
 # A partir de ahí, filtros/<id>/config.json es la fuente de verdad y se edita desde el visor.
@@ -1175,16 +1179,19 @@ def notificar_teams(resultados, paginas, total_entries, nombre_filtro="Monitor")
         print(f"Error notificando a Teams: {e}")
 
 
-def leer_feed(nombre, url_inicial, contextos, limite_fecha, fecha_captura_hoy):
+def leer_feed(nombre, url_inicial, contextos, limite_fecha, fecha_captura_hoy, max_paginas=None):
     """Recorre un feed (de más reciente a más antiguo) hasta salir de la ventana de tiempo y
-    evalúa cada entrada contra todos los filtros. Devuelve (páginas leídas, entradas leídas)."""
+    evalúa cada entrada contra todos los filtros. Devuelve (páginas leídas, entradas leídas, fecha de la entrada
+    más reciente, completo): «completo» es False si se paró por el límite de páginas sin llegar a la fecha pedida."""
+    max_paginas = max_paginas or MAX_PAGINAS
     url_actual = url_inicial
+    parar = False
     pagina = 0
     entradas_leidas = 0
     versiones_vistas = set()
     ultima_entrada = None  # fecha de la entrada más reciente del feed: sirve para detectar feeds congelados
 
-    while url_actual and pagina < MAX_PAGINAS:
+    while url_actual and pagina < max_paginas:
         pagina += 1
         root = fetch_pagina(url_actual)
         entries = root.findall('atom:entry', NS)
@@ -1284,7 +1291,8 @@ def leer_feed(nombre, url_inicial, contextos, limite_fecha, fecha_captura_hoy):
         if url_actual:
             time.sleep(2)  # pausa entre páginas para no parecer scraping automático agresivo
 
-    return pagina, entradas_leidas, (ultima_entrada.isoformat() if ultima_entrada else None)
+    completo = parar or not url_actual
+    return pagina, entradas_leidas, (ultima_entrada.isoformat() if ultima_entrada else None), completo
 
 
 # Marcas que pone el equipo desde el visor: "revisado", "presentado" y "descartado". Valen para la licitación en
@@ -1388,6 +1396,13 @@ def registrar_salud_lectura(estado, info_feeds=None, mensaje=""):
         print(f"Aviso: no se pudo registrar la salud de la lectura: {e}")
 
 
+def sugerir_lectura_manual(horas_parado):
+    """(ventana_horas, max_paginas) a pedir en una lectura manual para cubrir una caída de `horas_parado` horas
+    (con dos días de margen, en múltiplos de 24 h)."""
+    ventana = (int(horas_parado // 24) + 3) * 24
+    return ventana, max(MAX_PAGINAS_PARADO, (ventana // 24) * PAGINAS_POR_DIA + 10)
+
+
 def main():
     filtros_desc = cargar_manifiesto_filtros()
     # Ejecución manual: FILTROS_SOLO="8" (ids separados por coma) procesa únicamente esos filtros y deja intactos los demás
@@ -1436,21 +1451,35 @@ def main():
     except (OSError, ValueError, KeyError, TypeError):
         pass
 
+    ahora = datetime.now(timezone.utc)
+    avisos_lectura = []  # avisos de esta lectura sobre la ventana de cada feed (se añaden a los del estado al final)
     for nombre_feed, url_feed, obligatorio in FEEDS:
         print(f"== Feed {nombre_feed}")
         limite_feed = limite_fecha
+        max_pag_feed = MAX_PAGINAS
+        previo_dt = None
+        parado_antes = False
         try:
             if previo_feeds.get(nombre_feed):
-                desde_previo = datetime.fromisoformat(previo_feeds[nombre_feed]) - timedelta(hours=MARGEN_ULTIMA_ENTRADA_H)
-                # lo que se retrocede por la última entrada anterior no pasa de 7 días (MAX_PAGINAS acota igualmente el volumen),
-                # pero nunca se acorta una ventana más amplia pedida a mano (p. ej. la recuperación de 14 días)
-                limite_feed = min(limite_fecha, max(desde_previo, datetime.now(timezone.utc) - timedelta(days=7)))
+                previo_dt = datetime.fromisoformat(previo_feeds[nombre_feed])
+                parado_antes = (ahora - previo_dt).total_seconds() / 3600 > HORAS_AVISO_FEED_PRINCIPAL
+                # Un feed que publica con normalidad se retrocede hasta 7 días por su última entrada anterior; uno que venía
+                # parado (más de 54 h sin entradas) hasta 14 días y con más páginas, porque al volver vuelca de golpe lo
+                # publicado durante la caída. Nunca se acorta una ventana más amplia pedida a mano (p. ej. una recuperación).
+                dias_max = DIAS_RETROCESO_PARADO if parado_antes else DIAS_RETROCESO_NORMAL
+                desde_previo = previo_dt - timedelta(hours=MARGEN_ULTIMA_ENTRADA_H)
+                limite_feed = min(limite_fecha, max(desde_previo, ahora - timedelta(days=dias_max)))
+                if parado_antes:
+                    max_pag_feed = max(MAX_PAGINAS, MAX_PAGINAS_PARADO)
                 if limite_feed < limite_fecha:
-                    print(f"   (se lee desde {limite_feed.isoformat()}: la última entrada anterior es de {previo_feeds[nombre_feed]})")
+                    print(f"   (se lee desde {limite_feed.isoformat()}: la última entrada anterior es de {previo_feeds[nombre_feed]}"
+                          f"{'; el feed venía parado: ventana ampliada a 14 días' if parado_antes else ''})")
         except ValueError:
             limite_feed = limite_fecha
+            previo_dt = None
         try:
-            paginas_feed, entradas_feed, ultima_entrada_feed = leer_feed(nombre_feed, url_feed, contextos, limite_feed, fecha_captura_hoy)
+            paginas_feed, entradas_feed, ultima_entrada_feed, completo = leer_feed(
+                nombre_feed, url_feed, contextos, limite_feed, fecha_captura_hoy, max_pag_feed)
         except Exception as e:
             if obligatorio:
                 raise
@@ -1463,6 +1492,25 @@ def main():
                            "entradas": entradas_feed, "ultima_entrada": ultima_entrada_feed})
         pagina += paginas_feed
         total_entries_leidas += entradas_feed
+
+        # Avisos de recuperación: qué se ha podido leer y cuándo hay que lanzar una lectura manual
+        if previo_dt is not None:
+            horas_desde_previo = (ahora - previo_dt).total_seconds() / 3600
+            ventana_manual, paginas_manual = sugerir_lectura_manual(horas_desde_previo)
+            sugerencia = (f"Lanza una lectura manual (GitHub → Actions → Monitor licitaciones PLACSP → Run workflow) con "
+                          f"ventana_horas={ventana_manual} y max_paginas={paginas_manual} para recuperar lo publicado entre el "
+                          f"{previo_dt.astimezone().strftime('%d/%m %H:%M')} y hoy.")
+            if not completo:
+                avisos_lectura.append(f"La lectura del feed «{nombre_feed}» se paró por el límite de {max_pag_feed} páginas sin llegar "
+                                      f"a la fecha de inicio: puede faltar lo más antiguo. {sugerencia}")
+            elif parado_antes and horas_desde_previo > DIAS_RETROCESO_PARADO * 24 + MARGEN_ULTIMA_ENTRADA_H:
+                avisos_lectura.append(f"El feed «{nombre_feed}» llevaba {int(horas_desde_previo)} h parado, más de los "
+                                      f"{DIAS_RETROCESO_PARADO} días que cubre la lectura automática: faltan licitaciones de los primeros días. {sugerencia}")
+            elif (nombre_feed == "perfiles" and parado_antes and ultima_entrada_feed
+                  and datetime.fromisoformat(ultima_entrada_feed) > previo_dt + timedelta(hours=1)):
+                avisos_lectura.append(f"El feed «perfiles» ha vuelto a publicar tras {int(horas_desde_previo)} h parado; esta lectura ha "
+                                      f"recuperado lo publicado desde el {limite_feed.astimezone().strftime('%d/%m %H:%M')}. "
+                                      "Revisa las licitaciones nuevas de esos días.")
 
     print(f"Páginas leídas: {pagina}")
     print(f"Licitaciones leídas (total entries): {total_entries_leidas}")
@@ -1558,8 +1606,18 @@ def main():
             except ValueError:
                 horas = 0
             if horas > HORAS_AVISO_FEED_PRINCIPAL:  # el feed publica a diario, también fines de semana; fines de semana flojos y retrasos de lectura caben aquí
-                avisos.append(f"El feed «perfiles» de la Plataforma no trae entradas nuevas desde hace {int(horas)} horas "
-                              "(posible caída de la Plataforma): pueden estar sin aparecer licitaciones nuevas.")
+                aviso = (f"El feed «perfiles» de la Plataforma no trae entradas nuevas desde hace {int(horas)} horas "
+                         "(posible caída de la Plataforma): pueden estar sin aparecer licitaciones nuevas.")
+                ventana_manual, paginas_manual = sugerir_lectura_manual(horas)
+                if horas < DIAS_RETROCESO_PARADO * 24 - 24:
+                    aviso += (f" Cuando vuelva a publicar, la lectura automática recuperará lo publicado durante la caída (hasta "
+                              f"{DIAS_RETROCESO_PARADO} días); si la caída pasa de ese plazo, habrá que lanzar una lectura manual.")
+                else:
+                    aviso += (f" La caída ya está cerca de los {DIAS_RETROCESO_PARADO} días que cubre la lectura automática: cuando vuelva a "
+                              f"publicar, lanza una lectura manual (GitHub → Actions → Monitor licitaciones PLACSP → Run workflow) con "
+                              f"ventana_horas={ventana_manual} y max_paginas={paginas_manual} para recuperar todo lo publicado en esos días.")
+                avisos.append(aviso)
+    avisos.extend(avisos_lectura)
     escribir_estado_monitor("parcial" if avisos else "ok", "", avisos)
     registrar_salud_lectura("parcial" if avisos else "ok", info_feeds)
 
