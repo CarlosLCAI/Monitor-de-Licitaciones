@@ -1,0 +1,46 @@
+name: Diagnóstico de fuentes (solo lectura)
+
+# Comprueba desde un runner de GitHub si responden las fuentes que se estudian como respaldo del feed de perfiles
+# de PLACSP: portal de la Junta, API de TED, ficha y buscador de PLACSP. No escribe en el repositorio.
+# Ejecución solo manual: Actions -> Diagnóstico de fuentes (solo lectura) -> Run workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Sondear fuentes (HTTP)
+        run: python diagnostico_fuentes.py
+
+      # Chrome ya viene en el runner (lo usa preparar_carpeta.yml). Aquí solo se comprueba que puede cargar el
+      # portal del buscador de PLACSP desde la IP del runner; un fallo no detiene el diagnóstico.
+      - name: Cargar el buscador con Chrome
+        continue-on-error: true
+        run: |
+          google-chrome --version
+          timeout 120 google-chrome --headless=new --no-sandbox --disable-gpu --virtual-time-budget=20000 \
+            --dump-dom "https://contrataciondelestado.es/wps/portal/plataforma/buscadores/licitaciones" > /tmp/dom.html || true
+          BYTES=$(wc -c < /tmp/dom.html)
+          HALLADO=$(grep -c "Búsqueda de licitaciones" /tmp/dom.html || true)
+          CAPTCHA=$(grep -ci "captcha" /tmp/dom.html || true)
+          echo "Chrome: ${BYTES} bytes, 'Búsqueda de licitaciones' en ${HALLADO} líneas, 'captcha' en ${CAPTCHA} líneas"
+          {
+            echo ""
+            echo "### Chrome headless cargando el buscador"
+            echo "- Bytes recibidos: ${BYTES}"
+            echo "- Aparece el texto «Búsqueda de licitaciones»: ${HALLADO} línea(s)"
+            echo "- Aparece «captcha»: ${CAPTCHA} línea(s)"
+          } >> "$GITHUB_STEP_SUMMARY"
