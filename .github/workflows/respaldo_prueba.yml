@@ -1,0 +1,50 @@
+name: Respaldo de fuentes, modo prueba (solo lectura)
+
+# Busca licitaciones por vías independientes del feed de perfiles de PLACSP (buscador web de PLACSP, portal de la Junta
+# y API de TED), las compara con los históricos del repositorio y escribe en el resumen de la ejecución un informe de las
+# que cumplen los filtros y el monitor no tiene. NO modifica históricos ni ningún archivo: es una prueba.
+# Ejecución solo manual: Actions -> Respaldo de fuentes, modo prueba (solo lectura) -> Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: 'Días hacia atrás que se consultan (14 cubre las 18 licitaciones de control)'
+        required: false
+        default: '14'
+      max_fichas:
+        description: 'Máximo de fichas de PLACSP que se leen (cada una tarda unos 3 s)'
+        required: false
+        default: '250'
+      max_minutos:
+        description: 'Tiempo máximo de las consultas al buscador, en minutos'
+        required: false
+        default: '35'
+
+permissions:
+  contents: read
+
+jobs:
+  respaldo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Buscar licitaciones por las vías de respaldo
+        env:
+          DIAS: ${{ inputs.dias }}
+          MAX_FICHAS: ${{ inputs.max_fichas }}
+          MAX_MINUTOS: ${{ inputs.max_minutos }}
+        run: |
+          python respaldo_fuentes.py \
+            --dias "${DIAS:-14}" \
+            --max-fichas "${MAX_FICHAS:-250}" \
+            --max-minutos "${MAX_MINUTOS:-35}" \
+            --control control_recuperacion.json \
+            --salida informe_respaldo.md
