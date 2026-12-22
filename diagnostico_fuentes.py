@@ -8,6 +8,7 @@ buscador de PLACSP y el propio feed de perfiles (para ver hasta qué fecha llega
 No escribe en el repositorio ni toca históricos o filtros. Deja una tabla en el resumen de la ejecución
 (GITHUB_STEP_SUMMARY) y en el log. Termina siempre con código 0: es un diagnóstico, no un control.
 """
+import http.client
 import http.cookiejar
 import json
 import os
@@ -58,20 +59,38 @@ def get_texto(url, max_bytes=None):
 
 def sonda_junta_abiertos():
     """El servicio ignora los filtros de rango y prefijo (devuelve todo el índice), pero respeta 'match' sobre
-    el estado. Los expedientes abiertos (PUB) son unos cientos: se piden todos y se filtra aquí por CPV y fecha."""
-    estado, d = post_json(JUNTA_URL, {
-        "size": 500, "track_total_hits": True, "sort": [{"fechaPublicacion": "desc"}],
-        "query": {"match": {"estado.codigo": "PUB"}},
-        "_source": ["numeroExpediente", "fechaPublicacion", "codigosCpv", "lugarEjecucion"]})
-    total = d["hits"]["total"]["value"]
-    docs = [h["_source"] for h in d["hits"]["hits"]]
+    el estado. Los expedientes abiertos (PUB) son unos cientos: se piden en páginas pequeñas (una respuesta
+    única de 3,5 MB se cortó a mitad desde el runner) y se filtra aquí por CPV y fecha."""
+    docs, total, pagina = [], None, 40
+    while total is None or len(docs) < total:
+        for intento in range(3):
+            try:
+                estado, d = post_json(JUNTA_URL, {
+                    "from": len(docs), "size": pagina, "track_total_hits": True,
+                    "sort": [{"fechaPublicacion": "desc"}, {"idExpediente": "asc"}],
+                    "query": {"match": {"estado.codigo": "PUB"}}})
+                break
+            except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError):
+                if intento == 2:
+                    raise
+                time.sleep(3)
+        total = d["hits"]["total"]["value"]
+        lote = [dict(h["_source"], _id=h["_id"]) for h in d["hits"]["hits"]]
+        if not lote:
+            break
+        docs.extend(lote)
+    # El índice tiene un documento por _id; algunos expedientes (idExpediente) salen en varios (26 de 275 hoy).
+    # Se deduplica por _id, por si el índice cambia mientras se pagina.
+    docs = list({x["_id"]: x for x in docs}.values())
+    ids = len(docs)
+    expedientes = len({x.get("idExpediente") for x in docs})
     con71 = [x for x in docs if any(str(c.get("codigo", "")).startswith("71") for c in (x.get("codigosCpv") or []))]
     limite = hace7.strftime("%Y-%m-%d")
     recientes = [x for x in docs if str(x.get("fechaPublicacion", ""))[:10] >= limite]
     ult = docs[0].get("fechaPublicacion") if docs else None
-    ok = estado == 200 and 0 < total and len(docs) == total
-    return ok, (f"{total} expedientes abiertos (PUB), {len(docs)} descargados; {len(con71)} con algún CPV 71*; "
-                f"{len(recientes)} publicados/actualizados en 7 días; el más reciente: {ult}")
+    ok = bool(total) and ids >= 0.95 * total
+    return ok, (f"{total} expedientes abiertos (PUB), {ids} documentos distintos descargados ({expedientes} expedientes distintos); {len(con71)} con algún "
+                f"CPV 71*; {len(recientes)} publicados/actualizados en 7 días; el más reciente: {ult}")
 
 
 def sonda_ted():
@@ -92,11 +111,16 @@ def sonda_ficha():
 
 
 def sonda_buscador():
-    estado, url, html = get_texto(BUSCADOR_URL)
-    marcas = {"Buscadores": "Buscadores" in html, "Licitaciones": "Licitaciones" in html,
-              "ViewState": "ViewState" in html, "captcha": bool(re.search(r"captcha|recaptcha", html, re.I))}
-    ok = estado == 200 and marcas["Licitaciones"] and not marcas["captcha"]
-    return ok, f"HTTP {estado}, {len(html)//1024} KB, marcas: {marcas}"
+    """Flujo completo del buscador por HTTP: abrir formulario, añadir CPV, buscar y paginar (módulo placsp_buscador)."""
+    from placsp_buscador import buscar_licitaciones
+    desde = (hoy - timedelta(days=3)).strftime("%d-%m-%Y")
+    hasta = hoy.strftime("%d-%m-%Y")
+    filas, paginas, _ = buscar_licitaciones(["71240000"], desde, hasta, "PUB", max_paginas=6)
+    con_enlace = sum(1 for f in filas if f["idEvl"])
+    ejemplo = filas[0]["expediente_texto"][:40] if filas else None
+    ok = len(filas) > 0 and con_enlace == len(filas)
+    return ok, (f"CPV 71240000, publicadas {desde} a {hasta}: {len(filas)} filas en {paginas} página(s), "
+                f"{con_enlace} con enlace directo; ejemplo: {ejemplo}")
 
 
 def sonda_feed_perfiles():
@@ -109,7 +133,7 @@ SONDAS = [
     ("Junta: expedientes abiertos (PUB)", sonda_junta_abiertos),
     ("TED: Andalucía + CPV 71* (7 días)", sonda_ted),
     ("PLACSP: ficha por enlace directo", sonda_ficha),
-    ("PLACSP: portal del buscador", sonda_buscador),
+    ("PLACSP: búsqueda real por HTTP (CPV + fechas)", sonda_buscador),
     ("PLACSP: feed de perfiles (referencia)", sonda_feed_perfiles),
 ]
 
