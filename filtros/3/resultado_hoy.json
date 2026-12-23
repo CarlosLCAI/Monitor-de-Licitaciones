@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "folder_id": "300/2026/01758",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios de Asistencia Técnica al Planeamiento Urbanístico.",
+    "updated": "2026-12-17T13:37:19.205+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A3q19MkQRLgkJPJS%2BPS9vg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71410000",
+      "71000000",
+      "71600000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=s4vQW3/n3poJRwhDG14NrzQQybyzCYxbDGvaYDx4%2B3uLLfX5xJ9l7peVc9vtKk6GT4bzpD7RANPKTqfYSAgeDvhui6kXf3ch65rzAaM85oW1aXEvq3KHa/AEHgtDrQw0",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=d8%2Bc7JY7jje1CYrXP2CI2oqDeobcn9%2BDhV16E0f9PqPksBeD/S7zW4BM7nO8uoD3Ma05OyaONhU8UiWAUrF1QInTDUpcRURfREgr6SJLxRoZyAJWGsSt0OzTSTyw9JAs",
+    "docs_adicionales": [],
+    "organo": "Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad del Ayuntamiento de Madrid",
+    "importe": "1005912",
+    "importe_num": 1676520.0,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles"
+  }
+]

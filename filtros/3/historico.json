@@ -193,7 +193,7 @@
   },
   {
     "folder_id": "IC-2026000015",
-    "estado": "ADJ",
+    "estado": "RES",
     "titulo": "Servicio de Redacción de Proyecto de Ejecución, Dirección Facultativa y Coordinación de Seguridad y Salud de las Obras de Restauración de la Envolvente del edificio de la Sede Central del Instituto Cervantes en Madrid, en la calle Alcalá número 49.",
     "updated": "2026-09-17T12:22:53.339+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fyzip8xCiGx9Zh%2FyRJgM8w%3D%3D",
@@ -220,12 +220,12 @@
     "fecha_captura": "2026-09-18",
     "revisado_humano": true,
     "revisado_fecha": "2026-10-02T11:34:05.296Z",
-    "estado_anterior": "EV",
-    "resultado": "adjudicada",
-    "estado_cambiado_el": "2026-11-18",
+    "estado_anterior": "ADJ",
+    "resultado": "formalizada",
+    "estado_cambiado_el": "2026-12-22",
     "fecha_limite_anterior": "2026-10-05",
     "fecha_limite_cambiada_el": "2026-10-10",
-    "estado_updated": "2026-11-17T12:42:51.539+01:00",
+    "estado_updated": "2026-12-17T15:33:16.780+01:00",
     "docs_adicionales": [
       {
         "nombre": "report_Visita informativa 1.pdf",
@@ -693,5 +693,34 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-11-27"
+  },
+  {
+    "folder_id": "300/2026/01758",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios de Asistencia Técnica al Planeamiento Urbanístico.",
+    "updated": "2026-12-17T13:37:19.205+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A3q19MkQRLgkJPJS%2BPS9vg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71410000",
+      "71000000",
+      "71600000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=s4vQW3/n3poJRwhDG14NrzQQybyzCYxbDGvaYDx4%2B3uLLfX5xJ9l7peVc9vtKk6GT4bzpD7RANPKTqfYSAgeDvhui6kXf3ch65rzAaM85oW1aXEvq3KHa/AEHgtDrQw0",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=d8%2Bc7JY7jje1CYrXP2CI2oqDeobcn9%2BDhV16E0f9PqPksBeD/S7zW4BM7nO8uoD3Ma05OyaONhU8UiWAUrF1QInTDUpcRURfREgr6SJLxRoZyAJWGsSt0OzTSTyw9JAs",
+    "docs_adicionales": [],
+    "organo": "Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad del Ayuntamiento de Madrid",
+    "importe": "1005912",
+    "importe_num": 1676520.0,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-22"
   }
 ]
