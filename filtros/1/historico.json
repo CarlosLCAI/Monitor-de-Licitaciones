@@ -1076,7 +1076,7 @@
   },
   {
     "folder_id": "63-26 (5316)",
-    "estado": "EV",
+    "estado": "ADJ",
     "titulo": "Servicio de redacción del estudio de alternativas, estudios ambientales y anteproyecto de la remodelación de la E.D.A.R. Cerro del Águila (Fuengirola - Mijas) para ACOSOL, S.A.",
     "updated": "2026-08-03T09:00:00.000+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EFuDWPmaJjQ2wEhQbcAqug%3D%3D",
@@ -1105,10 +1105,10 @@
       "fecha_analisis": "2026-08-04T05:58:34.095657+00:00"
     },
     "fecha_captura": "2026-08-04",
-    "estado_anterior": "PUB",
-    "resultado": null,
-    "estado_cambiado_el": "2026-10-21",
-    "estado_updated": "2026-10-20T11:04:31.895+02:00"
+    "estado_anterior": "EV",
+    "resultado": "adjudicada",
+    "estado_cambiado_el": "2026-12-23",
+    "estado_updated": "2026-12-23T11:52:24.100+01:00"
   },
   {
     "folder_id": "79-26",
@@ -2894,12 +2894,12 @@
     "fecha_captura": "2026-10-13",
     "docs_adicionales": [
       {
-        "nombre": "MEMORIA JUSTIFICATIVA DO_DEO_CSS PARQUE DE BOMBEROS.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=I0Y3NDvM3NqhUhs2v%2Btrlgyg%2BHyx3v%2BL%2BLL3lINLdubCCYwdpEbPMR49ejbD7QAQelSyWcRNqfELttLumzaMSO4ywxlCVFN2VCnCtVIGYv2B0nvVKRzfe4rpHcnlPhSZ"
-      },
-      {
         "nombre": "Certificado de acuerdo aprobacion 4165.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CZ9sQrBnEDc83v2kq80bV1gnZ6QHC5mu2ZzVuPy8wSQl72o9J4sD5pdhdwXEanEjCQyeccx4vdEY7J5T8CvXa7CmKtLrKeAUif/yYxRm0i0C1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "nombre": "MEMORIA JUSTIFICATIVA DO_DEO_CSS PARQUE DE BOMBEROS.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=I0Y3NDvM3NqhUhs2v%2Btrlgyg%2BHyx3v%2BL%2BLL3lINLdubCCYwdpEbPMR49ejbD7QAQelSyWcRNqfELttLumzaMSO4ywxlCVFN2VCnCtVIGYv2B0nvVKRzfe4rpHcnlPhSZ"
       }
     ],
     "estado_anterior": "PUB",
@@ -5193,7 +5193,7 @@
   },
   {
     "folder_id": "2026/135",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicios de redacción de proyecto básico y de ejecución, dirección de las obras, coordinación de seguridad y salud y otros servicios relacionados, para la construcción del nuevo Centro de Servicios Sociales Comunitarios \"San Eulogio\" del Excmo Ayuntamiento de Córdoba. ",
     "updated": "2026-11-18T09:41:35.035+01:00",
@@ -5229,7 +5229,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-11-20"
+    "fecha_captura": "2026-11-20",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-23",
+    "estado_updated": "2026-12-22T13:52:27.997+01:00"
   },
   {
     "folder_id": "P4102500H-2026/000100-PEAS",
@@ -6512,14 +6515,17 @@
     "organo": "Junta de Gobierno Local del Ayuntamiento de Alcalá del Valle",
     "importe": "503271.62",
     "importe_num": 503271.62,
-    "fecha_limite": "2027-01-02",
+    "fecha_limite": "2027-01-07",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-12-22"
+    "fecha_captura": "2026-12-22",
+    "fecha_limite_anterior": "2027-01-02",
+    "fecha_limite_cambiada_el": "2026-12-23",
+    "estado_updated": "2026-12-23T13:54:22.718+01:00"
   },
   {
     "folder_id": "A41555749-2026/001524-PeAS",
@@ -6767,5 +6773,141 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-22"
+  },
+  {
+    "folder_id": "1035/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacción proyectos básicos y de ejecución, dirección facultativa de obras y coordinación de seguridad y salud para reforma de los caminos:Casa Catana,Tierras Nuevas,Las Rejas, Guariño, La Torre, Los Pajaritos. La Ponza, Tocino en San Juan del Puerto",
+    "updated": "2026-12-23T18:31:50.706+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=g0e4fZKZyniTylGzYmBF9Q%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71200000",
+      "71242000",
+      "71240000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=idlA0fBBB8tKVLDAe0Az5pqC%2Bsr1QZzHcY1AXu44svd4sE3mkmGnzbio/5uBno6IPLUlumAYKIXQtr8YKEJRCT4T6v5L5QQxMjrzbw0818q1aXEvq3KHa/AEHgtDrQw0",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=DnVZlAVxGn8N1dyqm9N5k%2B7gF4qdJxMpUPS8hn462VwOA7lqxsxgQ8SY7UxKEPYv%2Bwc6nWW4j%2BXrp%2BE54e54uj0ks9r8VyYljdrjh5ScbnHfdyQgZAdTm3EfcUAC7CJ6",
+    "docs_adicionales": [],
+    "organo": "Alcaldía del Ayuntamiento de San Juan del Puerto",
+    "importe": "146481.61",
+    "importe_num": 146481.61,
+    "fecha_limite": "2027-01-07",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-23"
+  },
+  {
+    "folder_id": "P4100200G-2026/000049-PEAS",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Adaptación a la normativa vigente del proyecto básico y de  ejecución existente",
+    "updated": "2026-12-23T12:36:35.734+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Af8Wn%2FRbOMJJ8Trn0ZPzLw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71356200",
+      "71240000",
+      "71242000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jikdtFpMYSjDG8WrYbchLc/MsFDZSwNlc/O9wAcn/7YXmJK2KNLtjABLKKwILJjAYP2mXqsI/YKyy8XtiYqjR5vNm6InloEZ9dBn2wYqSLsZyAJWGsSt0OzTSTyw9JAs",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Y1PD7T9wJXAhMwI1SJjYhWrBD8qj0NJgG8T%2BGlB19ydp4nkrHehCHrTui4IyL6oNJWV6P4KbZT9BJcb4%2BWwpysC4To%2BkDt8Z2hMUHEYRrejfdyQgZAdTm3EfcUAC7CJ6",
+    "docs_adicionales": [],
+    "organo": "Alcaldia del Ayuntamiento de Alanís",
+    "importe": "24793.39",
+    "importe_num": 24793.39,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-23"
+  },
+  {
+    "folder_id": "566/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "el contrato tiene por objeto la contratacion de los servicios profesionales para la redaccion de Proyecto Basico y de Ejecucion Direccion Facultativa y Coordinacion de seguridad y salud  para la construccion de seis viviendas de proteccion publica",
+    "updated": "2026-12-22T15:55:32.301+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YgEUEqJCjk3ECtSnloz%2BZQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000",
+      "71317210",
+      "71242000",
+      "71247000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A5zh2%2BYo4AXH6/jV/9Wpl5X845Ve4w8WYcXPAT6bYRxXnbjfXMLbTm7gF8zXZs2JJWNFF6aB9I6yBQWXDkacOFAWbdSth%2BgbsndoV/Y//Zp7QB3HKyQaFUExmUVQCerk",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qerKtE3ixTnxcgbgBLKVjl2qLOql%2BJIZi0DygmKVuw9ctOtRnrTlusfwB2ksPVXvlyAuY0Sr9fLihxh9dhtZcqsPLeBiXCZzY%2Bg3xSoueurVTD3T98KC0nSgQFM0q%2B5s",
+    "docs_adicionales": [
+      {
+        "nombre": "Anexo 1 DR.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IYldEG3dV41gI75mbgKsr9QBOYXXDwRw8yB5TPqXFbcApmN7WVqjg8UdU3qqdwZuYaU4NAnP33ARukLzn6QElkLlOfbz9oqXtVG68XwXQ3j6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "Anexo 2 Modelo proposicion economica y documentacion cuantificable de forma automatica.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ljdIZD%2B%2BRcaGSkmgxSUGQ3tLanlUWywEuLhlKQGnW674Fa/r%2ByICSOOhRjI/0XGZ/uKDDfZRyvRYRAoBFdVi88kcvjaU/AcNIkjfePnWTCGCx2e6p7hqtlp2aFupgHMr"
+      },
+      {
+        "nombre": "Anexo 5 1  Modelo de declaracion responsable de vigencia de los datos anotados en el Registro de licitadores.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=y1cCjWnjZODyYjwncvCA9jh1k/LCwEUJYbmYHgbmT7zj6n18bbmzGSwEKbg9jFsD0iyu76IgNRETNrRlsaa2%2BLRD7gT00%2BT1FSQHIZAvppfDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "nombre": "Anexo 3 compromiso de adscripcion de medios.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=IrYBlC1i3GIznHQ8eJ3OFEAmNXq314T9bwqPlag3nQxHLaRANBdyjLTPnV9JOuYdv1xZH5mxgAvWmJfkjBtvpOv7S0PKqL5yKDS4Qfm7iEH3GVhXrFFqN7yFncy7YfRK"
+      },
+      {
+        "nombre": "Anexo 4 Solvencia economica y financiera y tecnica o profesional.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fWh/oFEtvOL4fshOilgm6EWRhA5iMmRLBEMKU%2BIqbNNAxRmSw2JbaJXbeZ%2BTGLp5/h85X4JPATqDExPycAw36Q19/QDC6MWV5bfMiBsJDFwC1/zDIE0Kw/PWNnLS0Z0z"
+      }
+    ],
+    "organo": "Alcaldia del Ayuntamiento de El Castillo de las Guardas",
+    "importe": "48560",
+    "importe_num": 48560.0,
+    "fecha_limite": "2027-01-06",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-23"
+  },
+  {
+    "folder_id": "11554/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio asistencia técnica para obtención de información de campo, documentación patrimonial y apoyo técnico al Ayuntamiento de Écija en revisión de las fichas del Catálogo del Plan Especial Protección, Reforma Interior y Catálogo del Conjunto Histórico (PEPRICCHA) de  Écija, financiado con cargo a subvención concedida por Diputación Provincial de Sevilla...",
+    "updated": "2026-12-22T13:08:30.309+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N%2F0JzeKPEk6P66GS%2BONYvQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ywjSOl4/gDtMzprHn4WKGcwcVvXCn8uC5Ite3fPGNJHUgLDHzWucEw3gkFEccr52U1KO8pEX0UsvASwHxSrnYEIZanuntd7%2Bjlxc2gOB0bnfdyQgZAdTm3EfcUAC7CJ6",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=orNh1flC2p9SqpZ5W545zkpFkt7bxKNNBA14ILoLZ5Qu1CDTcFR0CRTBtcuLxN2zcHtM3%2BiQb37gkTjN2Ya10MqCbbdtiujWofPbH09Gi3GHAj0WEJrB5sP7amrh2jBD",
+    "docs_adicionales": [],
+    "organo": "Junta de Gobierno del Ayuntamiento de Ecija",
+    "importe": "82644.63",
+    "importe_num": 82644.63,
+    "fecha_limite": "2027-01-07",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-23"
   }
 ]

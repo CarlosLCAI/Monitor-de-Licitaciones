@@ -299,5 +299,37 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-22"
+  },
+  {
+    "folder_id": "031/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de Delegado de Protección de Datos de la Empresa Malagueña de Transportes, S.A.M. (EMTSAM) y servicio de diagnosis de su sistema de protección de datos, conforme a lo dispuesto en el Reglamento (UE) 2016/679, General de Protección de Datos, y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.",
+    "updated": "2026-12-23T09:38:06.331+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ks3rAFnhT4l4zIRvjBVCSw%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "72310000",
+      "72810000",
+      "79411000",
+      "79212200",
+      "72322000",
+      "79417000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vjpdFNGIVuc16ARkOWG6Q5wQnreaFPfMNrhwzYcixsLwCsylkEHLN%2B4alRLD881xvuMhMGhMMP6Fkt5ZP3arTctxR6tp1aGnE83v4voJgCA//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=t698HFBw4o7mp8YO2mjevO8IDQpOrx%2BG0CGTKhwLDw6WGztFy0B6uRStnvDUBQECHXdGv7ZhTvRpNi2Dlv1iNc7kJUUZpTuFRVpgL%2Br2TMFJOVDbGCDM%2BMigrvuVS7Rv",
+    "docs_adicionales": [],
+    "organo": "Gerencia de la Empresa Malagueña de Transportes S.A.M.",
+    "importe": "19800",
+    "importe_num": 83760.0,
+    "fecha_limite": "2027-01-08",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-23"
   }
 ]

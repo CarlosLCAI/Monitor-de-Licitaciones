@@ -1,185 +1,31 @@
 [
   {
-    "folder_id": "2026000086",
+    "folder_id": "031/2026",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "Contrato de servicios de asistencia técnica especializada para la gestión y justificación del Plan de Actuación Integrado (PAI) de Jaén. Financiado por el Fondo Europeo de Desarrollo Regional (FEDER), en el marco del Desarrollo Urbano Sostenible correspondiente al periodo de programación 2021-2027",
-    "updated": "2026-12-21T12:08:18.401+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tY5JAynr%2FNTzAq95uGTrDQ%3D%3D",
+    "titulo": "Servicio de Delegado de Protección de Datos de la Empresa Malagueña de Transportes, S.A.M. (EMTSAM) y servicio de diagnosis de su sistema de protección de datos, conforme a lo dispuesto en el Reglamento (UE) 2016/679, General de Protección de Datos, y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales.",
+    "updated": "2026-12-23T09:38:06.331+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ks3rAFnhT4l4zIRvjBVCSw%3D%3D",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
-      "79411000"
-    ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xwLjrejys2TrR0YUrFhTvUb%2Bat3myl26SJ/LlhIwoO3lCyKTKVojesLoSnFN319XgGKoytacK1r3ETX%2BKanIx28q84Vd0tRWn1OPHEuEFUbVTD3T98KC0nSgQFM0q%2B5s",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AhFI/0rYASYrHPEcgkg%2BuTQHJ34vh0phD/0cVfOYraD6/WInAmD/e8hYC8/gbeVCVYrsaXuHCgeG%2BiL2AkgM/af7WYXFYp66wpp4B2Us16X3GVhXrFFqN7yFncy7YfRK",
-    "docs_adicionales": [
-      {
-        "nombre": "DEUC.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=PpBL0mVOvdIBDLj5O9YbAcMtAl8e%2BUcF1MHk9u4WjVaYji5s4qmywW5XHbrSnRyCsL7gKdGSBFE8Tokc9wdTTN/9SU9CtzNQFu2T3JxZwx5JOVDbGCDM%2BMigrvuVS7Rv"
-      },
-      {
-        "nombre": "DEUC.xml",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jtq6RgfH2GAq1wrcp6ryi/fy/Cfe76zIopbrxePJo7FdO%2B3XbXrxmr8LnNOpgzK2Rm2D8ZGUW1JCDtIRV5q4aoKRYlF8eGD/Ii/oEb8o5LrfdyQgZAdTm3EfcUAC7CJ6"
-      }
-    ],
-    "organo": "Alcaldía del Ayuntamiento de Jaén",
-    "importe": "215497.8",
-    "importe_num": 215497.8,
-    "fecha_limite": "2027-01-04",
-    "tipo_contrato": "2",
-    "tipo_contrato_match": true,
-    "procedimiento": "1",
-    "procedimiento_match": true,
-    "importe_match": true,
-    "fuente": "perfiles"
-  },
-  {
-    "folder_id": "SERV-2026000142",
-    "estado": "PUB",
-    "resultado": null,
-    "titulo": "Contrato de servicios de Delegado de Protección de Datos para el Ayuntamiento de Granada",
-    "updated": "2026-12-18T14:33:01.158+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ynz0Tbz6uDfi0Kd8%2Brcp6w%3D%3D",
-    "es_andalucia": true,
-    "cpv_match": true,
-    "cpv_codes": [
-      "79111000",
-      "79411000",
-      "72220000"
-    ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Lz02EZApWJgUl6Xv4RN/7q89VXBRH76RPze/XkITXKG%2BE/i61ig0bKkZ1axZdWjXH/KevwRAz91ayTH3KQ1KLekCEko96hiZQ20UaEnGKv4C1/zDIE0Kw/PWNnLS0Z0z",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3%2BuK7UZzJv6bR8rwKyCueiv%2BM4wP283yny7nxFUXADCIOMEBez9qQtT7mbvlY%2BR%2BRUZS277GmpKm0nd404P9vWfODfDWZX3jpBJAsDHNvFlt/o8fNevwsujgRzaBbugn",
-    "docs_adicionales": [
-      {
-        "nombre": "Plantilla DEUC.xml",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ccLMvAlYkM5ucB/0h3JJRN8FDJZ/2WN5zqTEXa2Kv6sgPWbrQR8OIAWH5ZLTPXptTDvUxJJ7P4MDnw/9/r2KAsqpoewaUSbBBy2PuixpOq3DdQD9RyhUmzT4jZ2In4zL"
-      },
-      {
-        "nombre": "CLAUSULA PROTECCION DE DATOS CIBERSEGURIDAD.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=BrHP1pT7CNVIOlg2zeTG7it1U4vqlJOzHOC7hB2Bbpf/jcJE5eILDdSYxIjycPYzb2LYQwDHleeSqjaiUF9PFxN099LNNib82sg6Zqxfo/H6CYyL7SIrUOBFfNf52ZqA"
-      }
-    ],
-    "organo": "Junta de Gobierno del Ayuntamiento de Granada",
-    "importe": "95684.28",
-    "importe_num": 191368.56,
-    "fecha_limite": "2027-01-04",
-    "tipo_contrato": "2",
-    "tipo_contrato_match": true,
-    "procedimiento": "1",
-    "procedimiento_match": true,
-    "importe_match": true,
-    "fuente": "perfiles"
-  },
-  {
-    "folder_id": "2026PL137",
-    "estado": "PUB",
-    "resultado": null,
-    "titulo": "Servicio de consultoría y asistencia técnica para el mantenimiento, actualización y mejora continua del Sistema Integrado de Gestión de LIMASAM.",
-    "updated": "2026-12-16T15:35:29.093+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NniyAzzDZN56nTs9LZ9RhQ%3D%3D",
-    "es_andalucia": true,
-    "cpv_match": true,
-    "cpv_codes": [
-      "79419000",
-      "79212200"
-    ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kIwwj1BGtzYwH6JXCeuNu1W75BzGIF5Zwv0m8/HtHFRReG%2B7ojLlPkwbUBf4XUOFhIKL0yoDd6R9QZ5EiTbeYq2mkx5mTLuMb0DK/cA3MiQZyAJWGsSt0OzTSTyw9JAs",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1NP4M3KX%2Bh2jbpyeTs0Y79xZSW1ixY7sfiXDbVOvyWFTl9ZGeFX6Ct5OwRq0DovsEV8BQUqe8E5PdzaP3Q%2BpAy6s1dDI2PSf02H2DRODMI4//q7NB2iMZvNyf0xrJmjt",
-    "docs_adicionales": [
-      {
-        "nombre": "Anexos  Sobre 3.docx",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=EvNLXcH34YGE/AkgGXmdu0rJNyZLNEUDuadc1bD0/IofrCrObka6446YtLkDsgoL%2BHZvlgX0szvuRdCU1COc8uZw4mjidNOVkz%2BOaVUE/p0//q7NB2iMZvNyf0xrJmjt"
-      },
-      {
-        "nombre": "Anexos Sobre 1.docx",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kslHmmgSUYlXDZ6X90HL0n1vEH1T6eSAB9mzYsyEgnEGdaGQfdS5Dxufr3sO0eqgdZFtWeVy6wRArx3ODeF8o7c/IPLsW1sp613BTmIKwX3DdQD9RyhUmzT4jZ2In4zL"
-      },
-      {
-        "nombre": "Anexos Propuesto Adj.docx",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kVizWPHMGxHYRzBsYhNt0SzM7VdSN05H2umK2CDQ1NcoUafRLe2nsNIkRNiQwEMR9f7oiNbA0r3CEjjqfo3tU4B%2BzE8VFOP8YkSO3KbjUfh7QB3HKyQaFUExmUVQCerk"
-      }
-    ],
-    "organo": "Dirección Gerencia de Limpieza de Málaga Sociedad Anónima Municipal",
-    "importe": "21840",
-    "importe_num": 87360.0,
-    "fecha_limite": "2026-12-31",
-    "tipo_contrato": "2",
-    "tipo_contrato_match": true,
-    "procedimiento": "1",
-    "procedimiento_match": true,
-    "importe_match": true,
-    "fuente": "perfiles"
-  },
-  {
-    "folder_id": "CO-2026/001594",
-    "estado": "PUB",
-    "resultado": null,
-    "titulo": "Contrato de servicio de asistencia técnica para la evaluación final del III Plan provincial de juventud y la elaboración del  IV Plan Provincial de juventud de la Diputación de Jaén (2028-2031).",
-    "updated": "2026-12-16T13:11:40.677+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pm1N6woQQnn9pbnDwlaUlg%3D%3D",
-    "es_andalucia": true,
-    "cpv_match": true,
-    "cpv_codes": [
-      "79411000"
-    ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wGSSzG7Es%2BDniwbr4AMv3RlGtH2OJq6TbPgAyGNg7SPl6wSxJt2wSUvwhVYBW1h756rno4Ob796B9vCx0dC9pJcz8AhVrVKG%2BZ/3m/8fk3w//q7NB2iMZvNyf0xrJmjt",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=auSeO4AQjHHY1b9WWkWNwf1sdk6J56zu1q895em8KeYlL7B7teTj3R4dUKa3S6a7Vd39/Jo/Q23KFhWo8BBeoBne6b9ibplY3StKCCwUvnsC1/zDIE0Kw/PWNnLS0Z0z",
-    "docs_adicionales": [
-      {
-        "nombre": "Anexos Word.doc",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SCZwEV46Fz/UnXU5sOxGvAPyvAZ/bH4OefayXAg%2BjyUzSR3LT2BVE9IBVJ3cNaifpEGeC5SGtALKraIcYr2HwTKvFsHvpH/Wyfz5Am8WmAl7QB3HKyQaFUExmUVQCerk"
-      },
-      {
-        "nombre": "DEUC.zip",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=OeDUlOQcdeolxFoDSN5dwx1xcU2dgMwcu88CQu%2Bv%2BP/PGBvwhmlyzx9RaHGchORec8s%2BdefKntH3In4pEMi59kKnM0amLJqFe%2BYh2op2vt76CYyL7SIrUOBFfNf52ZqA"
-      }
-    ],
-    "organo": "Junta de Gobierno de la Diputación Provincial de Jaén",
-    "importe": "31205.8",
-    "importe_num": 31205.8,
-    "fecha_limite": "2026-12-31",
-    "tipo_contrato": "2",
-    "tipo_contrato_match": true,
-    "procedimiento": "1",
-    "procedimiento_match": true,
-    "importe_match": true,
-    "fuente": "perfiles"
-  },
-  {
-    "folder_id": "13232/2026",
-    "estado": "PUB",
-    "resultado": null,
-    "titulo": "Prestación de un servicio integral de asistencia técnica y consultoría sobre el cumplimiento de la normativa vigente en materia de protección de datos personales, así como el desempeño externo de las funciones de Delegado de Protección de Datos (DPD) para el Excmo. Ayuntamiento de Bormujos",
-    "updated": "2026-12-16T09:36:00.880+01:00",
-    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qPAb0lXZk4qsNfRW6APEDw%3D%3D",
-    "es_andalucia": true,
-    "cpv_match": true,
-    "cpv_codes": [
-      "79140000",
       "72310000",
+      "72810000",
       "79411000",
-      "72300000"
+      "79212200",
+      "72322000",
+      "79417000"
     ],
-    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=k1dRZT0390aqpLHhgD0L321lOwhETm4PqQM8BOWSotYoqfUUqXT26edy1A4G609zFLPubKN5AJjqUd7qPbj%2B7%2BZE6nh2PpZ96D82MV%2BoIzIC1/zDIE0Kw/PWNnLS0Z0z",
-    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XBnODeFTW7x/WgUKXSZ/E1nKZW3m7QPtegp1aRsOh/gqr56DOp38rQJoC8FBjMK%2Bzz2nb%2BHgoY493NiP9WLgjLQThmwjXSSEPW5Ro201fqyB0nvVKRzfe4rpHcnlPhSZ",
-    "docs_adicionales": [
-      {
-        "nombre": "INFORME TECNICO INSUFICIENCIA DE MEDIOS PERSONALES Y MATERIALES.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v6vxO61hQlauzTIN1DMJ4012vGkj1QbMEHaVo60kv2Xsbsb3%2BjAedQdg3tmlWaEXWFyeGGHfMzxvKIU8oDsQ4/6vUxwUl5gax6maCVfYmex7QB3HKyQaFUExmUVQCerk"
-      },
-      {
-        "nombre": "MEMORIA JUSTIFICATIVA PARA LA CONTRATACION DEL SERVICIO DE ASISTENCIA.pdf",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fr3qh/Y1FHt8F1VjAhr3MrXgqEjlyTftgHRKuh5YMbgWqULlTq2coHLTJxeT35xVmyL0SsdSunrkkXGqUwGMc/5b71rR0l98Ruu41CuoThA//q7NB2iMZvNyf0xrJmjt"
-      }
-    ],
-    "organo": "Alcaldía del Ayuntamiento de Bormujos",
-    "importe": "23700",
-    "importe_num": 47400.0,
-    "fecha_limite": "2026-12-31",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=vjpdFNGIVuc16ARkOWG6Q5wQnreaFPfMNrhwzYcixsLwCsylkEHLN%2B4alRLD881xvuMhMGhMMP6Fkt5ZP3arTctxR6tp1aGnE83v4voJgCA//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=t698HFBw4o7mp8YO2mjevO8IDQpOrx%2BG0CGTKhwLDw6WGztFy0B6uRStnvDUBQECHXdGv7ZhTvRpNi2Dlv1iNc7kJUUZpTuFRVpgL%2Br2TMFJOVDbGCDM%2BMigrvuVS7Rv",
+    "docs_adicionales": [],
+    "organo": "Gerencia de la Empresa Malagueña de Transportes S.A.M.",
+    "importe": "19800",
+    "importe_num": 83760.0,
+    "fecha_limite": "2027-01-08",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
-    "procedimiento": "9",
+    "procedimiento": "1",
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles"

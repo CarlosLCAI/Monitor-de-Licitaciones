@@ -1,10 +1,8 @@
 {
-  "estado": "parcial",
-  "fecha": "2026-12-23T00:39:36.829362+00:00",
+  "estado": "ok",
+  "fecha": "2026-12-24T00:38:58.912815+00:00",
   "mensaje": "",
-  "avisos": [
-    "El feed «perfiles» ha vuelto a publicar tras 196 h parado; esta lectura ha recuperado lo publicado desde el 14/12 13:09. Revisa las licitaciones nuevas de esos días."
-  ],
-  "ultima_lectura_ok": "2026-12-23T00:39:36.829362+00:00",
-  "ejecucion": "https://github.com/CarlosLCAI/Monitor-de-Licitaciones/actions/runs/51203099754"
+  "avisos": [],
+  "ultima_lectura_ok": "2026-12-24T00:38:58.912815+00:00",
+  "ejecucion": "https://github.com/CarlosLCAI/Monitor-de-Licitaciones/actions/runs/51467490803"
 }
