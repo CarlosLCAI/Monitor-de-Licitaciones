@@ -2289,7 +2289,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000105137",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "dir. obra y coord. seguridad y salud proyecto vertidos obra edar de posadas",
     "updated": "2026-10-19T14:42:13.504+02:00",
@@ -2320,7 +2320,9 @@
     "fecha_captura": "2026-10-20",
     "fecha_limite_anterior": "2026-12-09",
     "fecha_limite_cambiada_el": "2026-11-11",
-    "estado_updated": "2026-11-10T10:41:48.297+01:00"
+    "estado_updated": "2026-12-24T15:41:40.653+01:00",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-25"
   },
   {
     "folder_id": "CONTR 2026 0000253374",
@@ -5523,8 +5525,8 @@
   },
   {
     "folder_id": "Expte.5631/2026",
-    "estado": "EV",
-    "resultado": null,
+    "estado": "ADJ",
+    "resultado": "adjudicada",
     "titulo": " Contratación de obra consistente en la redacción de proyecto de obra, estudio de Gestión de Residuos, Seguridad y Salud, Dirección de obra y Coordinación de Seguridad y Salud, así como la Ejecución de las Obras de cubrición de las gradas del fútbol.",
     "updated": "2026-11-06T11:56:48.834+01:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FcszAmN5fUr%2B3JAijKO%2Bkg%3D%3D",
@@ -5580,9 +5582,9 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-11-06",
-    "estado_anterior": "PUB",
-    "estado_cambiado_el": "2026-12-22",
-    "estado_updated": "2026-12-17T11:19:00.067+01:00"
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-25",
+    "estado_updated": "2026-12-24T13:45:08.298+01:00"
   },
   {
     "folder_id": "SE(DT)-7518",
@@ -8215,7 +8217,7 @@
   },
   {
     "folder_id": "CONTR 2026 0000315020",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "sº mant. conservación presas agua bruta cuencas mediterraneas andaluzas",
     "updated": "2026-11-20T12:42:13.261+01:00",
@@ -8291,11 +8293,13 @@
     "fecha_captura": "2026-11-21",
     "fecha_limite_anterior": "2026-12-16",
     "fecha_limite_cambiada_el": "2026-12-19",
-    "estado_updated": "2026-12-18T20:41:01.372+01:00"
+    "estado_updated": "2026-12-23T15:42:27.948+01:00",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-25"
   },
   {
     "folder_id": "CONTR 2026 0000320192",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "sº mantenimiento presas agua bruta cuencas mediterraneas cádiz y málaga",
     "updated": "2026-11-20T12:41:52.396+01:00",
@@ -8351,7 +8355,9 @@
     "fecha_captura": "2026-11-21",
     "fecha_limite_anterior": "2026-12-16",
     "fecha_limite_cambiada_el": "2026-12-19",
-    "estado_updated": "2026-12-18T20:41:13.876+01:00"
+    "estado_updated": "2026-12-23T15:42:29.119+01:00",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-25"
   },
   {
     "folder_id": "454/2026",
@@ -9635,7 +9641,7 @@
     "organo": "Consejería de Agricultura, Pesca, Agua y Desarrollo Rural. Secretaría General Técnica (En Transición)",
     "importe": "260558.37",
     "importe_num": 312670.04,
-    "fecha_limite": "2027-01-04",
+    "fecha_limite": "2027-01-25",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
@@ -9644,7 +9650,10 @@
     "fuente": "agregadas",
     "descripcion": "DO, DEO y Coord.Seg/Salud durante ejecución obras Edificio CRAO en Mengíbar (Jaén).",
     "junta_consultado": "2026-12-05",
-    "fecha_captura": "2026-12-05"
+    "fecha_captura": "2026-12-05",
+    "fecha_limite_anterior": "2027-01-04",
+    "fecha_limite_cambiada_el": "2026-12-25",
+    "estado_updated": "2026-12-24T08:42:26.279+01:00"
   },
   {
     "folder_id": "2940/2026",
@@ -12793,5 +12802,226 @@
     "descripcion": "SERVICIO DE PREVENCIÓN AJENO; ESPECIALIDADES DE SEGURIDAD EN EL TRABAJO, HIGIENE INDUSTRIAL, ERGONOMÍA Y PSICOSOCIOLOGÍA APLICADAS Y VIGILANCIA DE LA SALUD",
     "junta_consultado": "2026-12-23",
     "fecha_captura": "2026-12-23"
+  },
+  {
+    "folder_id": "Expte 11794/2026 Edificio multiusos",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacción de Proyecto+Construcción de Edificio Multiusos en Aljaraque. 2 lotes: Lote 1:Redaccion Proyecto de Ejecucion y ejecucion de las obras; Lote 2: Direccion Obra, Direccion Ejecucion Obra y Coordinacion Seguridad+Salud. Operacion cofinanciada por Unión Europea (FEDER), marco del Programa Plurirregional de España 2021-2027 y Plan de Actuación Integrado de Aljaraque (Plan EDIL).",
+    "updated": "2026-12-24T19:27:43.865+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DUbDWvXn0j710HRJw8TEnQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "45210000",
+      "71520000",
+      "71247000",
+      "71317210",
+      "71221000",
+      "71245000",
+      "45210000",
+      "71245000",
+      "71221000",
+      "71247000",
+      "71520000",
+      "71317210"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pn6oaWHrU/GqblQcSi2WCnYe3TCfZ2yZtT0Y9qoQ1u8/YV2q4m/krXqto4TdALasY4QeRdE5g7bRteQ7I%2Bji7UOcYeg5DiejWdWtDBvebec//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kh4wwD%2BWxYlefcgkhXJyNjneGRaZ2%2B30eVfQctK5SWQ0HsNc1J7uyrF1k3b0sy7GQycYWVnhy5/YFZhoSr2/T/TWKQk3si6pY3JjHW7fiWg//q7NB2iMZvNyf0xrJmjt",
+    "docs_adicionales": [
+      {
+        "nombre": "JUSTIFICACION CLIMATE PROOFING HEDIVA Expte 11794-2026.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=139US8Z5SZ7YH2aj5Po7ps0epUnaTK13QIcmsPhcY5ibtH7KJI%2BvYvqOYprU4vvUrbB1PX8TMU8m/LHKsBGT8x87eftLmCpLNrv4JqmNrtW1aXEvq3KHa/AEHgtDrQw0"
+      },
+      {
+        "nombre": "ANEXO-DECLARACION RESPONSABLE Y COMPROMISOS DEL LICITADOR EN MATERIA FEDER Expte 11794-2026.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=AAPA79BN9DkG7BxUYW4CNlunhtoCdQrYa6iVZWp1jyJxAM4b0CdldSEKazFmzCe04/9Tj/pPIf3NXotp6wJBC4UfeAI2XV0H1SrISb2LKucC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "nombre": "DACI LICITADOR Expte 11794-2026.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=XRQGtAD5idIIv7bnrMnyUIXoFC3t2yEVfnUSlNPYY6UzofEPE/2CxnK02MRvEJkWG4LTzoxlsqBaacqmMJPrfbH8tjIw2kax25FhkZ3IQCwZyAJWGsSt0OzTSTyw9JAs"
+      }
+    ],
+    "organo": "Pleno del Ayuntamiento de Aljaraque",
+    "importe": "5397991.74",
+    "importe_num": 5397991.74,
+    "fecha_limite": "2027-01-27",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-25"
+  },
+  {
+    "folder_id": "SEC 010/2026-2268",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Obra que comprende redacción de proyecto y ejecución de obra de limpieza y encauzamiento del arroyo de Salar a su paso por el BIC Villa Romana",
+    "updated": "2026-12-24T13:10:35.605+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=foug%2Bp8bhVy2gkLQ8TeYKA%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "45240000",
+      "45247230",
+      "71000000",
+      "71317200",
+      "45112000",
+      "71310000",
+      "45111291",
+      "45246000",
+      "45246200",
+      "45112500",
+      "45112600",
+      "45246400"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79T%2B5sdVdhEMujkd6m7bv1qevN9/vanT3GtIhHswCIbA0eGXpKFs/8gFDcLnt5C/iQPU8FFIUDslttNY15v4P1W6AWtl6g5VOBysPoT3P8lt/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=tEcRR9XJlo7fGV35DpUxZPgkmyBFT0RPeuRpnIySc5qJLIhFVGHovGYSNIKNBkQnZ/GPfDamC/vCVlyc353hODk5WHXNL3HEhUnTknv6%2B65JOVDbGCDM%2BMigrvuVS7Rv",
+    "docs_adicionales": [
+      {
+        "nombre": "Anexos PCAP 2268.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1ffbZUfV23c1Ei57cY1aXJj51pKzR6z//M%2BR1%2BlNUXiIOau0B/oz/9FgVXBq7HMXJ%2BAMkKJta4jtbzzznjgl6eZAcRkYB3biaPcRpvYSHKvVTD3T98KC0nSgQFM0q%2B5s"
+      }
+    ],
+    "organo": "Alcaldía del Ayuntamiento de Salar",
+    "importe": "352800",
+    "importe_num": 352800.0,
+    "fecha_limite": "2027-01-20",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-25"
+  },
+  {
+    "folder_id": "SEC 010/2026-2224",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Obra que comprende redacción de proyecto y ejecución de obra de acondicionamiento de tramo urbano del arroyo de Salar en su margen derecho",
+    "updated": "2026-12-24T07:18:28.770+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gtfy%2FUam%2BPGTylGzYmBF9Q%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "45240000",
+      "71310000",
+      "71000000",
+      "45246200",
+      "45112500",
+      "45247230",
+      "45111291",
+      "45112600",
+      "45246400",
+      "45112000",
+      "45246000",
+      "71317200"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jeFGpBYopxNJqMa%2B/on4ACmaGGlSxmtTmY6lJCG4qfc3U1e1hZU6eOqD801m1pKwToxpyAGGHlWMBvtUbEcTT1onzeH8B16S9M7pEX9YIA7VTD3T98KC0nSgQFM0q%2B5s",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VAUOLtdhppifGIM83Y8aV901rVi089ej9bBY5kpehp/GL4ege5nOjS4cEqyoriG3XFxpwBzvUzZZD5z2O/GkA05k2jmEx/bLVuwL2/bL86v6CYyL7SIrUOBFfNf52ZqA",
+    "docs_adicionales": [
+      {
+        "nombre": "Anexos PCAP.docx",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Dp/o1VLepyK4K9NW7KM3Y9HTDdX6RHR1jnoVMbleLzNWMQtQJwh5ud99uQ8lTfkK2tvSOjx8HUk6txjO5c7VwKDRHxtbrN6PzQ6WK2ibrNKCx2e6p7hqtlp2aFupgHMr"
+      }
+    ],
+    "organo": "Alcaldía del Ayuntamiento de Salar",
+    "importe": "2308524.79",
+    "importe_num": 2308524.79,
+    "fecha_limite": "2027-01-20",
+    "tipo_contrato": "3",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-25"
+  },
+  {
+    "folder_id": "CONTR 2026 0000416810",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "322/ise/2026/al servicio rp y df obras ampliación espacios ies jose marín",
+    "updated": "2026-12-23T13:43:41.761+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043171",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71000000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453845",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453844",
+    "docs_adicionales": [
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453856"
+      },
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453853"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453854"
+      }
+    ],
+    "organo": "Agencia Pública Andaluza de Educación",
+    "importe": "73640.42",
+    "importe_num": 73640.42,
+    "fecha_limite": "2027-01-11",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "999",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "00322/ISE/2026/AL SERVICIO DE REDACCIÓN DE PROYECTO Y DIRECCIÓN FACULTATIVA PARA OBRAS DE AMPLIACIÓN DE ESPACIOS EN EL IES JOSE MARÍN DE VELEZ-RUBIO",
+    "junta_consultado": "2026-12-25",
+    "fecha_captura": "2026-12-25"
+  },
+  {
+    "folder_id": "CONTR 2026 0000406992",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "318/ise/2026/al serv rp y df ampliación espacios ies picasso el ejido",
+    "updated": "2026-12-23T13:43:39.805+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043172",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71000000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453833",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453832",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453837"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453838"
+      },
+      {
+        "nombre": "Resolución de designación de miembros de la Mesa de Contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453840"
+      }
+    ],
+    "organo": "Agencia Pública Andaluza de Educación",
+    "importe": "37386.82",
+    "importe_num": 37386.82,
+    "fecha_limite": "2027-01-11",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "999",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "00318/ISE/2026/AL SERVICIO DE REDACCIÓN DE PROYECTO Y DIRECCIÓN FACULTATIVA DE AMPLIACIÓN DE ESPACIOS EN EL IES PICASSO DE EL EJIDO",
+    "junta_consultado": "2026-12-25",
+    "fecha_captura": "2026-12-25"
   }
 ]

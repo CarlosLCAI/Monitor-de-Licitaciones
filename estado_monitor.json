@@ -1,8 +1,8 @@
 {
-  "estado": "error",
-  "fecha": "2026-12-24T23:50:00.169309+00:00",
-  "mensaje": "HTTPSConnectionPool(host='contrataciondelestado.es', port=443): Max retries exceeded with url: /sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom (Caused by ConnectTimeoutError(<HTTPSConnection(host='contrataciondelestado.es', port=443) at 0x7f79964db260>, 'Connection to contrataciondelestado.es timed out. (connect timeout=30)'))",
+  "estado": "ok",
+  "fecha": "2026-12-25T23:43:12.705324+00:00",
+  "mensaje": "",
   "avisos": [],
-  "ultima_lectura_ok": "2026-12-24T00:38:58.912815+00:00",
-  "ejecucion": "https://github.com/CarlosLCAI/Monitor-de-Licitaciones/actions/runs/51688902182"
+  "ultima_lectura_ok": "2026-12-25T23:43:12.705324+00:00",
+  "ejecucion": "https://github.com/CarlosLCAI/Monitor-de-Licitaciones/actions/runs/51865045086"
 }

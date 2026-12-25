@@ -277,8 +277,8 @@
   },
   {
     "folder_id": "PA-SER 103/26",
-    "estado": "ADJ",
-    "resultado": "adjudicada",
+    "estado": "RES",
+    "resultado": "formalizada",
     "titulo": "Servicio de redacción del proyecto básico y de ejecución, Dirección de Obra, Dirección de Ejecución, Coordinación de Seguridad y Salud de las Obras de Reforma del área de tratamiento renal sustitutivo y enfermedad renal crónica avanzada, incluida la renovación de la instalación de tratamiento de agua de hemodiálisis.",
     "updated": "2026-10-08T14:11:06.610+02:00",
     "link": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicio-redaccion-proyecto-basico-ejecucion-direccion-obra-direccion-ejecucion-2",
@@ -301,9 +301,9 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fecha_captura": "2026-10-09",
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-26",
-    "estado_updated": "2026-11-25T11:26:42.141+01:00"
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-25",
+    "estado_updated": "2026-12-23T14:41:15.847+01:00"
   },
   {
     "folder_id": "02.07.01.01 2026/78-SS_REYES",
