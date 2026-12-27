@@ -6525,7 +6525,179 @@
     "fecha_captura": "2026-12-22",
     "fecha_limite_anterior": "2027-01-02",
     "fecha_limite_cambiada_el": "2026-12-23",
-    "estado_updated": "2026-12-23T13:54:22.718+01:00"
+    "estado_updated": "2026-12-23T13:54:22.718+01:00",
+    "revision_ia": {
+      "informe": "## Bloque 1 – Características Principales del Contrato\n\n### Objeto de la licitación\nContrato de servicios (SARA, procedimiento abierto, tramitación urgente) para la redacción del proyecto constructivo y del estudio de seguridad y salud, la dirección facultativa y la coordinación de seguridad y salud (CSS) de las obras de prevención de inundaciones en los arroyos Sotillo y Lechar de Alcalá del Valle (Cádiz). Incluye estudios hidrológico-hidráulicos, estudio de alternativas por tramos y asistencia en licitación, recepción y liquidación de las obras. Financiación: ayudas del RDL 5/2026.\n\nObjetivos:\n- Aumentar la capacidad hidráulica y eliminar las zonas inundables T500.\n- Definir una estrategia de actuación priorizada y por fases.\n- Incorporar adaptación al cambio climático (Ley 7/2021 y PNACC).\n\n**Detalle técnico (según el PPT):**\n- Fases: recopilación de información y trabajos de campo; EHH con modelo 2D y periodos de retorno T10, T100 y T500; estudio de alternativas, que incluye la expropiación o compra de inmuebles; proyecto constructivo; asistencia en la licitación de obras; DF/DEO/CSS; recepción y liquidación.\n- Visitas mínimas de dirección de obra: 1 semanal.\n- Visitas mínimas de CSS: 1 semanal, con 1 quincenal coincidente con la DF.\n- Entregables del proyecto: PDF firmado y visado, DOCX, XLSX, BC3, DWG y GIS.\n- Normativa: aguas, DPH, LISTA, evaluación ambiental, RD 1627/1997.\n\n⚠ REVISAR — ambos pliegos contienen restos de otro expediente (río Ubrique, Arroyo Seco, Ayuntamiento de Ubrique, códigos DIR3 L01110380 en la cláusula de pagos). Conviene aclararlo por la vía de consultas.\n\n### División en lotes\nNo hay división en lotes: se justifica por la necesidad de coordinación y de una única dirección.\n\n### Características del contrato\n- **Presupuesto base de licitación:** **608.958,66 €** (IVA 21 % incluido: 105.687,04 €).\n- **Valor estimado:** **503.271,62 €** sin IVA.\n  - Estudios previos, proyecto y ESS: 241.570,38 €.\n  - Dirección de obra y de ejecución: 241.570,38 €.\n  - CSS: 20.130,86 €.\n- **Precio cerrado:** los honorarios no varían con el presupuesto final del proyecto. Se incluyen visado, geotecnia, catas, topografía y gestiones para la licencia.\n- **Plazo:**\n  - Proyecto y ESS: **2 meses** desde la firma. Tras el informe municipal hay 10 días para corregir.\n  - DF y CSS: durante las obras, que se contratan en un expediente independiente. La duración queda sin determinar (⚠ REVISAR). Las obras financiadas deben terminar en 36 meses desde el anticipo.\n- **Presentación de ofertas:** **15 días naturales** desde el envío del anuncio al DOUE. La fecha exacta no figura en el texto, por lo que no está localizada. Solo por vía electrónica en la Plataforma de Contratación del Sector Público; la presentación por otros medios supone exclusión.\n- **Información adicional:** se facilita hasta 4 días antes del fin del plazo.\n- **Trabajos obligatorios incluidos:** topografía, geotecnia, EHH 2D, evaluación ambiental o justificación de su exención, y expropiaciones. Se exigen publicidad de la financiación (cartel de obra y elemento permanente) y entrega digital.\n- **Otros:** revisión de precios no prevista; plazo de garantía de 1 año; clasificación no exigible; órgano de contratación: Junta de Gobierno Local.\n\n## Bloque 2 – Solvencia\n\n### Económica y financiera\n- **Seguro de responsabilidad civil profesional** por importe igual o superior al valor estimado (**503.271,62 €**). Hay que comprometerse a renovarlo durante la ejecución y la garantía. Se acredita con el justificante del seguro.\n- No se localiza exigencia de cifra de negocio mínima. Puede estar en páginas no recibidas.\n- Habilitación empresarial o profesional exigible, y objeto social acorde con los estatutos.\n- Clasificación: no exigible; puede usarse como medio de acreditación.\n- UTE: la solvencia se acumula entre los miembros.\n\n### Técnica y profesional\n**Experiencia de la empresa (10 años):**\n- Se exige que el importe anual acumulado en el año de mayor ejecución sea ≥ 70 % de la anualidad media: **352.290,13 €** sin IVA.\n- Se acredita con certificados del sector público, o de privados, o declaración del licitador.\n- Se consideran servicios de similar naturaleza los de planificación del riesgo de inundación o estudios hidrológico-hidráulicos de delimitación de zonas inundables, con propuesta de medidas.\n- Cuencas de al menos 25 km² y primeras 3 cifras del CPV coincidentes con alguno de los del PCAP (712, 713).\n\n**Equipo mínimo** (personal de la empresa; deben ser personas distintas, salvo el Autor del Proyecto y el Director de Obra, que pueden coincidir):\n\n| Perfil | Titulación | Experiencia mínima |\n|---|---|---|\n| 1. Delegado y Autor del Proyecto | ICCP o Máster en Ingeniería Civil | 15 años en proyectos hidráulicos y direcciones de obra en cauces |\n| 2. Especialista en Hidrología e Hidráulica | ICCP o Máster equivalente, Ingeniero Civil o ITOP | 10 años en EHH, modelización 1D/2D |\n| 3. Especialista en obras hidráulicas | ICCP o Ingeniero Civil (Máster habilitante) | 5 años en proyectos o DO hidráulicos para administraciones |\n| 4. Especialista Ambiental | Ciencias Ambientales, Ing. Montes, ITF, Biólogo o equivalente | 5 años |\n| 5. Director de Obra | ICCP o Máster habilitante | 10 años en DO de obra civil o hidráulica |\n| 6. Coordinador de SS | Titulado superior o medio habilitante | 10 años, de ellos 5 como CSS en ejecución, y 3 obras civiles o hidráulicas de PEM ≥ 2.000.000 € en los últimos 5 años |\n\n**Subcontratación:**\n- No subcontratables (tareas críticas): definición del ámbito y EHH, análisis de alternativas, informes final e intermedios, priorización y síntesis, y **dirección de las obras**.\n- Sí subcontratables: cartografía, topografía, batimetría, trabajos de campo y similares.\n- Las demás prestaciones (proyecto, CSS, etc.) no figuran como críticas, pero el equipo debe ser «personal de la empresa». Se prevé también la integración de medios externos (art. 75 LCSP, Anexo II.A) y la UTE. ⚠ REVISAR si el CSS puede aportarse como medio externo.\n\n⚠ REVISAR — criterio de mejora de equipo, no confundir con el mínimo de solvencia: los 15 puntos por experiencia de los perfiles 1, 2 y 4 (Bloque 3) son distintos de los mínimos anteriores.\n\n## Bloque 3 – Criterios de Adjudicación\n\nTotal: **100 puntos**, de los cuales 40 son juicio de valor y 60 son fórmulas. Los criterios de calidad suman al menos el 51 % según el PCAP; ese cómputo no coincide con la ponderación 40/60. ⚠ REVISAR.\n\n### Automáticos (fórmulas)\n**1. Oferta económica: 45 puntos.**\n- Fórmula: **X = Max × (PL – Of) / (PL – OMB)**.\n- PL es el presupuesto de licitación, Max son 45 puntos, OMB es la oferta más baja y Of la oferta valorada.\n- La oferta igual al presupuesto obtiene 0 puntos.\n- ⚠ REVISAR si PL se refiere al importe con IVA o sin IVA.\n\n**2. Experiencia de los perfiles del equipo: 15 puntos.**\n\n| Perfil | Máximo | Baremo |\n|---|---|---|\n| 1. Delegado | 10 | 0,5 por EHH-Medidas de 25–50 km²; 1 por EHH de 200–500 km²; 2,5 por EHH de más de 500 km² |\n| 2. Hidrología e Hidráulica | 2,5 | 0,5 (25–50 km²); 1,0 (200–500 km²); 1,5 (más de 500 km²). Con programas libres (HEC-RAS, IBER) |\n| 4. Ambiental | 2,5 | 0,3 por Evaluación Ambiental en proyectos de infraestructura hidráulica |\n\n⚠ REVISAR — el baremo no puntúa cuencas de 50–200 km². El Perfil 3 no puntúa. Se acredita con la documentación adjunta al Anexo III.\n\n**Ofertas anormalmente bajas:** art. 149.2 LCSP, según el número de licitadores. Con 4 o más aplica una fórmula Btem cuya redacción es inconsistente (aparecen Bmc, Bmed, Desv y NLA mal combinados). ⚠ REVISAR.\n\n### Juicio de valor\n**Memoria técnica: 40 puntos.** Máximo **40 páginas A4**, excluyendo organigramas, cronogramas, gráficos y cuadros del equipo, más **6 páginas A3**. Formato de letra no especificado. Según el PPT, se presenta en PDF de hasta 10 MB.\n\n| Apartado | Puntos |\n|---|---|\n| 1. Metodología general (conocimiento, hidrología e hidráulica, estudio de alternativas) | 30 |\n| 2. Metodología de dirección facultativa y CSS | 2,5 |\n| 3. Organización del equipo y control de calidad | 2,5 |\n| 4. Programa de trabajos | 5 |\n\nNo se valoran descripciones genéricas ni la reproducción del pliego.\n\n### Umbrales mínimos de puntuación\nExiste un umbral: **25 de 40 puntos** en juicio de valor. Solo se abre el Sobre 3 de los licitadores que lo alcancen.\n\n## Bloque 4 – Forma de Pago\n\n- **48 %** a la entrega del proyecto y ESS, con conformidad técnica municipal. La cláusula 33 y el PPT dicen que se paga a la aprobación del proyecto. ⚠ REVISAR.\n- **52 %** por dirección facultativa y CSS. A petición del adjudicatario puede prorratearse en certificaciones parciales según el avance de la obra.\n- La factura es electrónica (FACE) y se acompaña de certificación de los trabajos. Plazo de presentación: 30 días desde la prestación (10 días en servicios de tracto sucesivo). La Administración paga a 30 días desde la conformidad.\n- Los códigos DIR3 son L01110027 en el cuadro y en la cláusula 33, pero L01110380 con «Ayuntamiento de Ubrique» en la cláusula 18. ⚠ REVISAR.\n- **Revisión de precios:** no procede. Precio cerrado.\n- **Penalidades:**\n  - Leves: 0,5–2 % del precio.\n  - Graves: 2–5 %.\n  - Muy graves: 5–10 % o resolución.\n  - Subcontratación: 3 %.\n  - Impago a subcontratistas: 5 % repetible hasta el 50 %.\n  - Específicas de DO y CSS: 300 € por visita mensual no realizada; 150 €/día por retraso en documentación; 500–1.500 € por otros incumplimientos.\n  - Visitas ofertadas: 60 € por visita diaria no realizada.\n  - Cambiar el equipo sin autorización es incumplimiento muy grave.\n- **Garantías:** definitiva del 5 % del importe de adjudicación sin IVA; complementaria de hasta el 5 % si la oferta resulta anormal; provisional no exigida. La no formalización por causa del adjudicatario supone una penalidad del 3 % del presupuesto base de licitación.\n- **Responsabilidad del redactor (art. 312 LCSP):** hasta el 50 % de los daños, con un límite de 5 veces el precio del proyecto, durante 10 años.\n- **Cesión** permitida con el 20 % ejecutado.\n\n## Bloque 5 – Documentación a Presentar\n\nPresentación solo electrónica, en castellano, con firma electrónica.\n\n### Sobre nº 1 – Documentación administrativa\n- **Índice de documentos y datos de notificación** (correo electrónico para notificaciones).\n- **DEUC** firmado:\n  - Debe cumplimentarse la solvencia económica y técnica.\n  - Una declaración por cada empresa de la UTE y por cada medio externo.\n  - Las instrucciones del DEUC piden contratos similares de los últimos 5 años, frente a los 10 años del pliego. ⚠ REVISAR.\n- **Compromiso de UTE**, en su caso: declaración por empresa, participación de cada una y compromiso de constituirse en UTE.\n- **Declaración responsable de medios externos** (art. 75), en su caso.\n- **Anexo I – Declaración de no prohibiciones**.\n- **Anexo II.A / II.B – Declaración complementaria** para personas jurídicas o físicas.\n  - Ambos anexos están incompletos o ausentes en el texto recibido (páginas 45–47 no localizadas).\n- **Anexo V – DACI** (ausencia de conflicto de interés).\n- **Declaración de sometimiento a tribunales españoles** (empresas extranjeras).\n- **Anexo IX – Confidencialidad**, si procede, motivada y concreta.\n- Anexo IV – Autorización tributaria y de Seguridad Social: figura en los anexos, pero el pliego no dice a qué sobre va.\n\n### Sobre nº 2 – Criterios de juicio de valor\n- **Memoria técnica** con el contenido de los apartados 1 a 4 del Bloque 3. Máximo 40 páginas A4 y 6 A3; PDF de hasta 10 MB (PPT).\n- Contenido mínimo según el PPT: conocimiento del ámbito, metodología y alcance, análisis hidrológico-hidráulico, estudio de alternativas, planificación y asistencia técnica municipal.\n- No debe incluir nada de la oferta económica.\n\n### Sobre nº 3 – Criterios por fórmula\n- **Anexo III – Oferta económica**: precio en número y letra, IVA y total.\n- **Documentación acreditativa de la experiencia de los perfiles** (Perfiles 1, 2 y 4): certificados de los EHH y evaluaciones ambientales.\n\n### Documentación posterior (solo el propuesto como adjudicatario)\n- El pliego remite al art. 150.2 LCSP, con requerimiento de documentación acreditativa de capacidad, solvencia y no prohibición. Los plazos y el listado detallado no están localizados en el texto recibido.\n- **Garantía definitiva** del 5 % (efectivo, aval o seguro de caución; modelos en Anexos VII y VIII).\n- **Justificantes del seguro de RC**, con compromiso de renovación.\n- **Certificados de los servicios** y títulos y experiencia del equipo mínimo.\n- Alta, certificaciones tributarias y de Seguridad Social.\n- Formalización: al menos 15 días hábiles tras la notificación de la adjudicación, y plazo de 5 días tras el requerimiento.\n\n## Bloque 6 – Conclusiones / Análisis Preliminar\n\n### Precio y duración\nEl valor estimado de 503.271,62 € cubre un proyecto de 2 meses (241.570 €, unos 120.000 €/mes) más una DO y CSS cuya duración no está fijada. Hay que estimarla a partir del plazo de ejecución de las obras, que no consta. El precio es cerrado, con geotecnia, topografía, visado y publicidad incluidos. Los criterios de valoración (precio, 45 puntos) incentivan la baja, y las penalidades son elevadas. El presupuesto está financiado por ayudas estatales con calendario estricto, por lo que el riesgo de retraso se penaliza con dureza.\n\n### Comparación con el perfil de CAI\n**Solvencia económica**\n- Seguro de RC de 2.500.000 € frente a 503.271,62 € exigidos: **cumple**. El certificado de 2026 está pendiente de aportar [SIN VERIFICAR].\n- No se exige cifra de negocio en el texto recibido.\n\n**Solvencia técnica de la empresa (352.290,13 € anuales en EHH con medidas, cuencas ≥ 25 km², 10 años)**\n- En el perfil no consta ningún EHH ni estudio de medidas de inundación en cuencas de ≥ 25 km².\n- Los trabajos hidráulicos de CAI (el estudio hidrológico de Ronda por 8.000 €, la DO de abastecimiento y saneamiento para ACOSOL) son de otra naturaleza o de importe muy inferior.\n- **No cumple / no consta** en solitario. Se podría cubrir con una UTE (la solvencia se acumula) o con medios externos (art. 75), con un socio que acredite esa experiencia. En el perfil no consta ningún socio con ella.\n\n**Equipo mínimo (6 perfiles)**\n- Perfil 1 y Perfil 5: Enrique de la Torre Lara (ICCP, actividad desde 1995, colegiado). Pueden coincidir en la misma persona. Experiencia hidráulica por confirmar.\n- Perfil 2: Juan José Piñero Soto (ICCP, estudios hidrológicos e hidráulicos). Los 10 años en EHH 1D/2D y los certificados están por confirmar.\n- Perfil 3: Luis Jiménez Camacho (ICCP, movilidad y trazado) o Carlos García Rueda. Experiencia hidráulica por confirmar.\n- Perfil 4: Águeda Romeo Jurado (Ciencias Ambientales 2022; los 5 años de experiencia están por confirmar) o Luis Hens del Campo (Ingeniero de Montes, desde 07/2026).\n- Perfil 6 (CSS): sin perfil propio. Se cubriría con Coordinaciones y Proyectos de Seguridad LAMS, que figura con CSS en obras de urbanización de PEM > 2 M€. Pero el pliego exige personal de la empresa; ⚠ REVISAR si cabe como medio externo o por UTE.\n\n**Clasificación:** no exigida.\n\n**Criterios de mejora (15 puntos):** CAI no tiene certificados de EHH-Medidas de cuencas ≥ 25 km², por lo que obtendría pocos o ningún punto.\n\n### Semáforo de presentación\n**NARANJA.**\n- **Requisitos cumplidos:** 1 de 3 grupos de forma segura (seguro de RC), y 4 de 6 perfiles probables (P1–P5) con experiencia por confirmar.\n- **Falta:**\n  1. Experiencia de la empresa en estudios hidrológico-hidráulicos con medidas, en cuencas ≥ 25 km² y por 352.290 € anuales. No consta ninguna.\n  2. Perfil 6 (CSS) propio.\n  3. Certificar los años de experiencia hidráulica y ambiental de los perfiles.\n- **Subcontratación:** la experiencia de la empresa solo puede cubrirse con UTE o con medios externos de un tercero que la acredite. El CSS depende de que el pliego admita medios externos. La dirección de obra no se subcontrata.\n- Se presentaría únicamente con un socio hidráulico de experiencia equivalente.\n\nDATOS PARA EL EXCEL:",
+      "usa_ppt": true,
+      "uso": {
+        "entrada": 102202,
+        "salida": 14017,
+        "cache_leida": 25538,
+        "cache_escrita": 0
+      },
+      "coste_estimado_usd": 0.3497,
+      "semaforo": "naranja",
+      "semaforo_motivo": "Seguro RC cumplido y equipo casi cubierto, pero falta experiencia de empresa en EHH con medidas (≥25 km², 352.290 €/año) y CSS propio; requiere UTE o medios externos.",
+      "datos_excel": {
+        "info": {
+          "valor_estimado": 503271.62,
+          "iva_pct": 21,
+          "fecha_presentacion": null,
+          "plazo_ejecucion": "Proyecto y ESS: 2 meses desde la firma; DF y CSS durante las obras (duración no fijada)",
+          "consultas": "Información adicional hasta 4 días antes del fin del plazo de ofertas",
+          "garantia_provisional": "No",
+          "garantia_definitiva": "5% del importe de adjudicación sin IVA; complementaria hasta 5% si oferta anormal",
+          "seguro_rc": "Igual o superior al valor estimado (503.271,62 €)",
+          "lotes": "No hay lotes",
+          "revision_precios": "No procede",
+          "plazo_garantia": "1 año",
+          "ute": "Sí, solvencia acumulable; no se admite participar en solitario y en UTE",
+          "subcontratacion": "Parcial de prestaciones accesorias (topografía, cartografía, campo); tareas críticas y dirección de obras no subcontratables",
+          "umbral_tecnico": "25 de 40 puntos en juicio de valor"
+        },
+        "solvencia": {
+          "nota": "Perfiles no acumulables salvo Autor del Proyecto y Director de Obra, que pueden ser la misma persona. Equipo de personal de la empresa; admite UTE y medios externos (art. 75). Clasificación no exigible.",
+          "economica": [
+            {
+              "nombre": "Seguro de responsabilidad civil profesional",
+              "valor": "≥ 503.271,62 € con compromiso de renovación",
+              "acreditacion": "Justificante del seguro",
+              "cai": "cumple",
+              "cai_nota": "Seguro de 2,5 M€; certificado 2026 pendiente"
+            }
+          ],
+          "tecnica": [
+            {
+              "nombre": "Servicios similares (EHH con medidas, cuencas ≥25 km²)",
+              "valor": "Importe anual del año de mayor ejecución ≥ 352.290,13 € sin IVA, últimos 10 años; CPV 3 primeras cifras",
+              "acreditacion": "Certificados de destinatario público o privado, o declaración del licitador",
+              "cai": "no",
+              "cai_nota": "No consta ningún EHH de medidas de inundación en cuencas ≥25 km²"
+            }
+          ],
+          "equipo": [
+            {
+              "nombre": "Perfil 1 – Delegado y Autor del Proyecto",
+              "valor": "ICCP o Máster Ingeniería Civil; 15 años en proyectos hidráulicos y DO en cauces",
+              "acreditacion": "CV y certificados",
+              "cai": "parcial",
+              "cai_nota": "Titulación cumple; experiencia hidráulica por confirmar",
+              "cai_personas": "Enrique de la Torre Lara (ICCP colegiado nº 16917; actividad desde 1995; experiencia hidráulica por confirmar)"
+            },
+            {
+              "nombre": "Perfil 2 – Especialista en Hidrología e Hidráulica",
+              "valor": "ICCP, Ingeniero Civil o ITOP; 10 años en EHH, modelización 1D/2D",
+              "acreditacion": "CV y certificados",
+              "cai": "parcial",
+              "cai_nota": "Titulación cumple; 10 años en EHH por confirmar",
+              "cai_personas": "Juan José Piñero Soto (ICCP; estudios hidrológicos e hidráulicos; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Perfil 3 – Especialista en diseño de obras hidráulicas",
+              "valor": "ICCP o Ingeniero Civil con Máster habilitante; 5 años en proyectos o DO hidráulicos para administraciones",
+              "acreditacion": "CV y certificados",
+              "cai": "parcial",
+              "cai_nota": "Titulación cumple; experiencia hidráulica por confirmar",
+              "cai_personas": "Luis Jiménez Camacho (ICCP colegiado nº 36616; estudios de trazado; experiencia hidráulica por confirmar) | Carlos García Rueda (ICCP desde 12/2025; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Perfil 4 – Especialista Ambiental",
+              "valor": "Ciencias Ambientales, Ing. Montes, ITF, Biólogo o equivalente; 5 años",
+              "acreditacion": "CV y certificados",
+              "cai": "parcial",
+              "cai_nota": "Titulación cumple; 5 años de experiencia por confirmar",
+              "cai_personas": "Águeda Romeo Jurado (Graduada en Ciencias Ambientales 2022; experiencia por confirmar) | Luis Hens del Campo (Ingeniero de Montes, desde 07/2026; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Perfil 5 – Director de las Obras",
+              "valor": "ICCP o Máster habilitante; 10 años en dirección de obras civiles o hidráulicas",
+              "acreditacion": "CV y certificados",
+              "cai": "parcial",
+              "cai_nota": "Titulación cumple; experiencia en DO hidráulica por confirmar",
+              "cai_personas": "Enrique de la Torre Lara (ICCP; puede coincidir con el Perfil 1; 117 trabajos visados) | Luis Jiménez Camacho (ICCP; experiencia por confirmar)"
+            },
+            {
+              "nombre": "Perfil 6 – Coordinador de Seguridad y Salud",
+              "valor": "Titulación habilitante; 10 años, 5 como CSS en ejecución; 3 obras civiles o hidráulicas con PEM ≥ 2.000.000 € en los últimos 5 años",
+              "acreditacion": "CV y certificados de obra",
+              "cai": "no",
+              "cai_nota": "Sin CSS propio; se cubriría con colaborador externo si el pliego lo permite",
+              "cai_personas": "Sin perfil propio; cubrir con colaborador (Coordinaciones y Proyectos de Seguridad, externo)"
+            }
+          ]
+        },
+        "juicio_valor": [
+          {
+            "nombre": "Memoria técnica. Anteproyecto",
+            "puntos": 40,
+            "paginas_a4": 40,
+            "paginas_a3": 6,
+            "formato": "No especificado; PDF ≤ 10 MB (PPT); excluye organigramas, cronogramas, gráficos y cuadros del equipo",
+            "acreditacion": "Sobre 2",
+            "apartados": [
+              {
+                "nombre": "Metodología general (conocimiento, análisis hidrológico-hidráulico, estudio de alternativas)",
+                "puntos": 30,
+                "filas": 1
+              },
+              {
+                "nombre": "Metodología de dirección facultativa y CSS",
+                "puntos": 2.5,
+                "filas": 1
+              },
+              {
+                "nombre": "Organización del equipo y control de calidad",
+                "puntos": 2.5,
+                "filas": 1
+              },
+              {
+                "nombre": "Programa de trabajos",
+                "puntos": 5,
+                "filas": 1
+              }
+            ]
+          }
+        ],
+        "formulas": [
+          {
+            "nombre": "Oferta económica",
+            "puntos": 45,
+            "formula": "X = Max × (PL – Of) / (PL – OMB); Max = 45; PL = presupuesto de licitación; Of = oferta valorada; OMB = oferta más baja. La oferta igual al presupuesto obtiene 0 puntos",
+            "acreditacion": "Anexo III (Sobre 3)"
+          }
+        ],
+        "otros": [
+          {
+            "nombre": "Experiencia profesional de los perfiles del equipo",
+            "puntos": 15,
+            "acreditacion": "Documentación adjunta al Anexo III (Sobre 3)",
+            "apartados": [
+              {
+                "nombre": "Perfil 1 – Delegado: EHH-Medidas",
+                "puntos": 10,
+                "regla": "0,5 por EHH de 25–50 km²; 1 por EHH de 200–500 km²; 2,5 por EHH de más de 500 km²",
+                "filas": 8
+              },
+              {
+                "nombre": "Perfil 2 – Hidrología e Hidráulica: EHH con programas libres",
+                "puntos": 2.5,
+                "regla": "0,5 por EHH de 25–50 km²; 1 por 200–500 km²; 1,5 por más de 500 km²",
+                "filas": 5
+              },
+              {
+                "nombre": "Perfil 4 – Ambiental: Evaluaciones Ambientales en proyectos hidráulicos",
+                "puntos": 2.5,
+                "regla": "0,3 por evaluación, hasta 2,5",
+                "filas": 8
+              }
+            ]
+          }
+        ],
+        "umbral": "25 de 40 puntos en juicio de valor para abrir la oferta económica"
+      },
+      "fecha_analisis": "2026-12-27T12:38:58.854763+00:00",
+      "solicitada_por": "Kike"
+    }
   },
   {
     "folder_id": "A41555749-2026/001524-PeAS",
