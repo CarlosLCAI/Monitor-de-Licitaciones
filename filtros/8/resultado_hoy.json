@@ -1,1 +1,60 @@
-[]
+[
+  {
+    "folder_id": "CE181960078/26",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicio de análisis y valoración del Programa de Patrocinio de Cetursa Sierra Nevada SA.",
+    "updated": "2026-12-28T13:41:40.713+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042385",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "79342000",
+      "79310000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453082",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454222",
+    "docs_adicionales": [
+      {
+        "nombre": "DACI - Órgano de Contratación fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453084"
+      },
+      {
+        "nombre": "(I-00) Justificación de necesidad ampliado fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453053"
+      },
+      {
+        "nombre": "(I-00) Justificación de necesidad fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453052"
+      },
+      {
+        "nombre": "(I-01) Solicitud de inicio de expediente fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453054"
+      },
+      {
+        "nombre": "DACI - Redactora del PCAP fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453085"
+      },
+      {
+        "nombre": "DACI -Promotora, responsable y redactora del PPT fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453086"
+      },
+      {
+        "nombre": "Designacion de Mesa de Contratacion fd 0078-26",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454226"
+      }
+    ],
+    "organo": "Cetursa Sierra Nevada, S.A.",
+    "importe": "81800.00",
+    "importe_num": 94070.0,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "Servicio de análisis y valoración del Programa de Patrocinio de Cetursa Sierra Nevada SA.",
+    "junta_consultado": "2026-12-30"
+  }
+]

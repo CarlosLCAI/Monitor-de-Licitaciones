@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "folder_id": "P4106300I-2026/000053-PEA",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Servicios de arquitectura y arquitectura técnica para la promoción de 14 viviendas protegidas en Urbanización Los Hornos en Los Molares.",
+    "updated": "2026-12-29T14:31:51.300+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Uqw3irCj3%2FmP%2Bo96UAV7cQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TRI46HqJ87lL6XXkmDKF2QetpimYyiQUUzYnil8y05XOuzc2WQSCkfOXi4vKcIe5JBVJWYq34iCnoGSdEIzBIC6%2BfuqartOLWg9BMxxhII%2B1aXEvq3KHa/AEHgtDrQw0",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfICSSHeSz8a9rtccawUmD6x8V425RTAVzQWDoIHtEgALXaGmLd4trR9CR%2BLnJWYLJLBPzkupXPScKt6LKGleHj%2Bn2%2BR/EhrNP0vQbYAxK145ClyWkoJ44mKM70IFcOu",
+    "docs_adicionales": [],
+    "organo": "Alcaldía del Ayuntamiento de Los Molares",
+    "importe": "164067.15",
+    "importe_num": 164067.15,
+    "fecha_limite": "2027-01-13",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles"
+  },
+  {
+    "folder_id": "23319/2026",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacción del Proyecto de Ejecución, dirección de obras, Coordinación de seguridad y salud y Gestión de residuos de las obras de Rehabilitación integral, modernización y mejora de la seguridad y accesibilidad del carril bici existente",
+    "updated": "2026-12-29T12:41:32.304+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MH0AWWG8kQ4wYTJJ03sHog%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71242000",
+      "71300000",
+      "71420000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LMv/Msrt0BS/Nc0X9wZ%2B9SsH5BmNLZW1htg3Wh3TP/bNNQ3CMASzl3rttfaww1bq%2BkAMSDQdhWqzjKeRbqvo/PwI0T2RVYZubd1fo6PHKZzDdQD9RyhUmzT4jZ2In4zL",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ryGntDUQTZuKAGb/FoS7K8NfRaz412E6xTROKtHUgqB2Dbf2PAN69Qgc00%2BXQyV0Ez%2Bgf7eOzRZj7QmwfS%2BItY9VX%2BlkeGzSvh21DCeXJIjfdyQgZAdTm3EfcUAC7CJ6",
+    "docs_adicionales": [
+      {
+        "nombre": "Anexo VIII Antifraude.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dKwKsoB07FH6kFtmQJPf%2BFcmZT124lqoTBED2Uj0X5Gz0bWFk9SZe05KKpAkkewgezbkhwPcn%2B2EjbvDuryjqya6c89jCWkDHKrGLfILNcht/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "nombre": "Anexo VI DACI.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=T8XjLW6kXt885/Jb4MWU0x6V1qznwuu8M364BOvsrTXTgNa/ChtXAXeKCS/yLwjZOrTQLUV1ZElJop66uon/tzISZ%2BYl62AtNKdYIlgWrbIC1/zDIE0Kw/PWNnLS0Z0z"
+      },
+      {
+        "nombre": "Anexo IV PRL.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xwLjrejys2TrR0YUrFhTvXDoHcX1rYevYLi42kz6hrcz9L5gEidmjVJbN0p3wUBG7NBlLH8zO6lJaFHsnuNCi8dQFTz7U/vJ4POhIh0lglUZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "nombre": "Anexo V Modelo Acta conformidad.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=cnDickEsSSvZD%2BKIa2ne8xbU1fZbWCbc/gjLRbr0qRIN7c3BthnBkQWuqdKSrvJ2xCsF4DGCm1X9X2mh7ScobeblnDPMs/K2QBt7%2Bv8Bd43DdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "nombre": "Anexo II.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WzdTopKQF2ZyBgtIWo08%2BJPALLU6OW3gxq3eTi8S2qWQl5quMTi4DYC02T7XdzGzB7J2JIZ4BkmloQ2T%2BAg7kqR7n6rU9v%2B%2BfkdxLewvnyc//q7NB2iMZvNyf0xrJmjt"
+      },
+      {
+        "nombre": "Anexo VII DNSH.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dsZVdOzLCo7ZhUUXJw77FiQ4WKyxpd9kAkfGeCRFKoTd%2BeDpkAw858yrm7zmUMgBScJSKBG57VRjxkK9wCWKcGAECYKqgX1A07Db/PR1OTL6CYyL7SIrUOBFfNf52ZqA"
+      },
+      {
+        "nombre": "ANEXO I PCAP.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=oB0WUAJQlecMbLb%2Bo05VuZV75KX%2BxZ8VXFG%2BlJ8tKwG0SN/aDxmeAW/n/4zbw%2BIVGPKamtL8tSpHbtrzl4vf/EniYFW2wqg4hZjKCHMO82MZyAJWGsSt0OzTSTyw9JAs"
+      },
+      {
+        "nombre": "2__- MEMORIA TECNICA REDACCION PROYECTO REPARACION CARRIL BICI.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kun%2BPBd0SIK1KWJgi/woloxeugkkmtR6aF4D5wAq6ZH261LzMCXDRGsZhpJoBTzXO2I/99Bx633v8ZzVxe2ugfcCQD/FTrlXKKwB07jEJbFt/o8fNevwsujgRzaBbugn"
+      },
+      {
+        "nombre": "Anexo III.odt",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=yT36AaJiajFCre0eIJqa3F5tQ671JNmYAeiHXpY%2BCCfrdq9skI3JtpRJKw/jlEJH06Hdk0EdqYorUlJ33BcQrpuW4FD/V2OnJcxgfd471gGB0nvVKRzfe4rpHcnlPhSZ"
+      },
+      {
+        "nombre": "RESOLUCION 2026 4380 Aprobacion del expediente.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/VNXeOA8xe7jiZCdPmFj1ETExq9Q82fEGPZt/bjYftfZqko%2BDXdIWjIcl7vQnSKsxR1zAhPCQynIWFxBnvpHNQm1tzKCoIXVRdksiXzWy/0C1/zDIE0Kw/PWNnLS0Z0z"
+      }
+    ],
+    "organo": "Alcaldía del Ayuntamiento de Mairena del Aljarafe",
+    "importe": "39500",
+    "importe_num": 39500.0,
+    "fecha_limite": "2027-01-13",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles"
+  },
+  {
+    "folder_id": "A41555749-2026/001556-PeAS",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacción de proyecto, DF y CSS de las obras de \"Construcción de un centro de formación y vivero de empresas en energía fotovoltaica en HERRERA\"",
+    "updated": "2026-12-28T14:22:58.126+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rwT%2B7w%2FTDVMQyBAnWzHfCg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71200000",
+      "71242000",
+      "71240000",
+      "71200000",
+      "71242000",
+      "71240000",
+      "71200000",
+      "71240000",
+      "71242000",
+      "71200000",
+      "71242000",
+      "71240000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BB3YDJXBVDYSkebzZuXtQF1ahpk8nMgCkIYqrB%2Bp4UQE93aRJXNSwMhW7K2csXyUosIsDT5b%2B4bVpR1GWjBPT2UR6xd4oxcUYYPk8koQsNWCx2e6p7hqtlp2aFupgHMr",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=HdvtfIGi/ny9f3OKNzEONZxIJbjF8/8in1gr28cXJ/kvBcmtxtds3Wx1EhT1r1zLWbezg%2BG8qlEKqRokrWxFhxkij18QfJaY4U0brjJsnzMZyAJWGsSt0OzTSTyw9JAs",
+    "docs_adicionales": [],
+    "organo": "Gerencia de PRODETUR S.A.U.",
+    "importe": "33471.03",
+    "importe_num": 33471.03,
+    "fecha_limite": "2027-01-15",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles"
+  }
+]
