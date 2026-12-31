@@ -1,60 +1,55 @@
 [
   {
-    "folder_id": "CE181960078/26",
+    "folder_id": "2026/10183",
     "estado": "PUB",
     "resultado": null,
-    "titulo": "Servicio de análisis y valoración del Programa de Patrocinio de Cetursa Sierra Nevada SA.",
-    "updated": "2026-12-28T13:41:40.713+01:00",
-    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1042385",
+    "titulo": "Contratacion servicio asistencia tecnica integral ejecucion actuaciones financiadas por el FMA 2026: gestion, seguimiento, control, justificacion; redaccion proyectos, direccion obra y arqueologia; y coordinacion ,seguridad y salud, financiado por Ministerio de Política Territorial y Memoria Democratica, artíiulo 7  real decreto-ley 5/2026, de 17 de febrero. ",
+    "updated": "2026-12-30T10:08:28.316+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a6D3heUGieU7%2B9FIQYNjeQ%3D%3D",
     "es_andalucia": true,
     "cpv_match": true,
     "cpv_codes": [
-      "79342000",
-      "79310000"
+      "79411000",
+      "79412000",
+      "71242000",
+      "71351914",
+      "71520000",
+      "71317200",
+      "71300000",
+      "79411000",
+      "79412000",
+      "71317200",
+      "71520000",
+      "71242000",
+      "71351914",
+      "71300000",
+      "79411000",
+      "71317200",
+      "71520000",
+      "71351914",
+      "71300000",
+      "71242000",
+      "79412000",
+      "79411000",
+      "71300000",
+      "71351914",
+      "71317200",
+      "71242000",
+      "79412000",
+      "71520000"
     ],
-    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453082",
-    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454222",
-    "docs_adicionales": [
-      {
-        "nombre": "DACI - Órgano de Contratación fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453084"
-      },
-      {
-        "nombre": "(I-00) Justificación de necesidad ampliado fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453053"
-      },
-      {
-        "nombre": "(I-00) Justificación de necesidad fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453052"
-      },
-      {
-        "nombre": "(I-01) Solicitud de inicio de expediente fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453054"
-      },
-      {
-        "nombre": "DACI - Redactora del PCAP fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453085"
-      },
-      {
-        "nombre": "DACI -Promotora, responsable y redactora del PPT fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/453086"
-      },
-      {
-        "nombre": "Designacion de Mesa de Contratacion fd 0078-26",
-        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454226"
-      }
-    ],
-    "organo": "Cetursa Sierra Nevada, S.A.",
-    "importe": "81800.00",
-    "importe_num": 94070.0,
-    "fecha_limite": "2027-01-18",
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=zb179kB1cbghIoCbN%2BMX8bTci/NX3An0OhU5OHrAGBMwfPnNd5Qwf3oejdsMPwfxty2C1Dd332FIABGFsd%2BAVWmLTDQm2NnAihiJL7kc3iSCx2e6p7hqtlp2aFupgHMr",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UOzM1/JCF/9fwq3I60NDESsVZ8RFOBvIUJ0ZltEtBNUPLWtY5uC%2BDBW5rOUfNGkY65YT/j1X4AR9bIr3qXCG2MrgQYSU%2BgiMUyt2IlsFHK9t/o8fNevwsujgRzaBbugn",
+    "docs_adicionales": [],
+    "organo": "Concejalía de Contratación y Bienes Patrimoniales del Ayuntamiento de Martos",
+    "importe": "1445519.91",
+    "importe_num": 1445519.91,
+    "fecha_limite": "2027-01-28",
     "tipo_contrato": "2",
     "tipo_contrato_match": true,
     "procedimiento": "1",
     "procedimiento_match": true,
     "importe_match": true,
-    "fuente": "agregadas",
-    "descripcion": "Servicio de análisis y valoración del Programa de Patrocinio de Cetursa Sierra Nevada SA.",
-    "junta_consultado": "2026-12-30"
+    "fuente": "perfiles"
   }
 ]

@@ -362,7 +362,7 @@
   },
   {
     "folder_id": "364/2026",
-    "estado": "EV",
+    "estado": "ADJ",
     "titulo": "Contrato de servicios para la redacción del Plan General de Ordenación Municipal (PGOM) de La Guardia de Jaén, incluyendo toda la documentación urbanística, ambiental y técnica necesaria hasta su aprobación definitiva, con estricta sujeción a las condiciones y requisitos expresados en el Pliego de Prescripciones Técnicas.",
     "updated": "2026-07-15T10:26:42.671+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B%2BgNBb6ROCnIGlsa0Wad%2Bw%3D%3D",
@@ -381,14 +381,20 @@
     "importe": "160000",
     "fecha_limite": "2026-07-20",
     "fecha_captura": "2026-07-16",
-    "resultado": null,
-    "estado_updated": "2026-11-11T07:48:14.977970+00:00",
+    "resultado": "adjudicada",
+    "estado_updated": "2026-12-30T10:38:46.884+01:00",
     "docs_adicionales": [
       {
-        "nombre": "ANEXO I y II.doc",
-        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=xDmAJYmCcDpH3z/8iUmSV8dngEFoEbd1/DpHUuDLIMzBHv5qIoLq4Yhz6rqJNyi%2BMVy%2B/1soKdC/R7CKn7o/jTvJUsuFWpPPgoDQVERTlF1t/o8fNevwsujgRzaBbugn"
+        "nombre": "ACLARACION DOCUMENTACION REQUERIDA.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qp0FALW1I5ihFEGl8qX2WmuWqckvXt4WtCD9iB47HydkInRyo%2BdZl/qoFuWoVPi7/j1OKezwmCrSBB/wwBuzWk5Yie/X6U3JAC4t7FNN9tfVTD3T98KC0nSgQFM0q%2B5s"
+      },
+      {
+        "nombre": "Plantilla Oferta Economica Anexo I.doc",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=wJF0ps35Y0Cpfqwg/vYHg78fwc9Ckr9jkC0qRTp1kKQp85ZdyhLEWcBfxKGUo7DuysIOTlWhOe6VAIYdWOcjTpEJrQTO7et/SCqv9ShnX6QZyAJWGsSt0OzTSTyw9JAs"
       }
-    ]
+    ],
+    "estado_anterior": "EV",
+    "estado_cambiado_el": "2026-12-31"
   },
   {
     "folder_id": "3809/2026",
@@ -1249,7 +1255,7 @@
   },
   {
     "folder_id": "SE 20/2026",
-    "estado": "EV",
+    "estado": "ADJ",
     "titulo": "Realización de trabajos de consultoría para el desarrollo de una estrategia integrada para la transición energética de la provincia de Granada, con especial atención a municipios de menos de 20.000 habitantes",
     "updated": "2026-08-07T10:38:19.514+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M%2BG5tUj57mTgL1BHd3qjQA%3D%3D",
@@ -1278,10 +1284,10 @@
       "fecha_analisis": "2026-08-08T04:23:23.857080+00:00"
     },
     "fecha_captura": "2026-08-08",
-    "estado_anterior": "PUB",
-    "resultado": null,
-    "estado_cambiado_el": "2026-10-19",
-    "estado_updated": "2026-10-19T12:09:43.850+02:00"
+    "estado_anterior": "EV",
+    "resultado": "adjudicada",
+    "estado_cambiado_el": "2026-12-31",
+    "estado_updated": "2026-12-30T10:11:30.123+01:00"
   },
   {
     "folder_id": "13094/2026",
@@ -1443,7 +1449,7 @@
   },
   {
     "folder_id": "2717/2026",
-    "estado": "ADJ",
+    "estado": "RES",
     "titulo": "Servicio de redacción del proyecto básico y de ejecución dividido en tres fases diferenciadas, estudio de seguridad y salud, dirección de obra de la I y II fase, dirección de ejecución de obra de la I y II fase, coordinación de seguridad y salud durante la obra de la I y II fase, de CONSTRUCCIÓN DE POLIDEPORTIVO EN EL CHAPARRAL.",
     "updated": "2026-08-13T23:10:57.236+02:00",
     "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y8t5gxB98YSLAncw3qdZkA%3D%3D",
@@ -1477,16 +1483,16 @@
       "fecha_analisis": "2026-08-15T03:55:26.204330+00:00"
     },
     "fecha_captura": "2026-08-15",
-    "resultado": "adjudicada",
-    "estado_updated": "2026-11-17T14:39:29.709+01:00",
+    "resultado": "formalizada",
+    "estado_updated": "2026-12-30T11:58:14.718+01:00",
     "docs_adicionales": [
       {
         "nombre": "ANTEPROYECTO_PLANO GENERAL PROPUESTA CHAPARRAL.pdf",
         "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=i0hKfovuaGe%2BKQoNgEWqzy%2Bhzd17X9yhQJZ9d%2BuujrMFBy3/YBOI/EIdAaJYBLZRbCfeUFfqYnmR31R3IDjAF4qnQph0V4fH635ckJFmyL97QB3HKyQaFUExmUVQCerk"
       }
     ],
-    "estado_anterior": "EV",
-    "estado_cambiado_el": "2026-11-18"
+    "estado_anterior": "ADJ",
+    "estado_cambiado_el": "2026-12-31"
   },
   {
     "folder_id": "6491/2026",
@@ -5879,7 +5885,7 @@
   },
   {
     "folder_id": "2026/163",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "servicio de asistencia técnica consistente en levantamiento topográfico, redacción del proyecto de ejecución, dirección de obra y coordinación de seguridad y salud. reurbanización de la calle fuente. Atajate.málaga.",
     "updated": "2026-12-04T14:11:44.851+01:00",
@@ -5911,7 +5917,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-12-10"
+    "fecha_captura": "2026-12-10",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-31",
+    "estado_updated": "2026-12-30T13:58:04.923+01:00"
   },
   {
     "folder_id": "CA-0145-2026-00-A",
@@ -7302,5 +7311,82 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-30"
+  },
+  {
+    "folder_id": "EXPTE. 03/2027",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Dirección de obra (DO), dirección de ejecución de la obra (DEO) y coordinación de seguridad y de salud durante la ejecución de las obras (CSYS) de la actuación denominada \"Proyecto básico y de ejecución de obras de emergencia y de rehabilitación de las cubiertas de la Casa de los Corchado de Bailén\"",
+    "updated": "2026-12-30T09:31:07.576+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KEi9askmH3x%2BF6L2uCfUWg%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71210000",
+      "71248000",
+      "71500000",
+      "71247000",
+      "71240000",
+      "71247000",
+      "71240000",
+      "71210000",
+      "71248000",
+      "71247000",
+      "71500000",
+      "71500000",
+      "71247000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=CaiB1y8LFRk4LuJsMXuF3NmlltS1n0/g8dJdaz7f7WDCjGD9pQMgVJ3STJuz/s%2BpsfYSm9NLYHMmiF7qIRaIGSk3UjMENgxHbjMaJuVh3TI//q7NB2iMZvNyf0xrJmjt",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QMKfFA40yPu8i7ZqHuS/jFQPYVZrIrOA541VZLnO8tFFLZj59EDQJEcg%2BRaxwdM/AsKU74Lsphn/wTxIR3vthTGXSQFtpnohe0apNOOcFaR7QB3HKyQaFUExmUVQCerk",
+    "docs_adicionales": [],
+    "organo": "Alcaldía del Ayuntamiento de Bailén",
+    "importe": "30543.53",
+    "importe_num": 30543.53,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "9",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2026-12-31"
+  },
+  {
+    "folder_id": "CONTR 2026 0000391914",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "df y css reordenación itinerarios hacia salon rico madinat al-zahra",
+    "updated": "2026-12-29T13:42:28.890+01:00",
+    "link": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1043543",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454582",
+    "ppt_url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454581",
+    "docs_adicionales": [
+      {
+        "nombre": "Memoria justificativa de la contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454597"
+      },
+      {
+        "nombre": "Acuerdo de iniciación del expediente de contratación por el órgano de contratación.PDF",
+        "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/454599"
+      }
+    ],
+    "organo": "Consejería de Cultura y Deporte. Secretaría General Técnica (En Transición)",
+    "importe": "53313.69",
+    "importe_num": 53313.69,
+    "fecha_limite": "2027-01-18",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "999",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "descripcion": "DIRECCIÓN FACULTATIVA Y COORDINACIÓN DE SEGURIDAD Y SALUD DE LAS OBRAS PARA LA REORDENACIÓN Y ADECUACIÓN DEL ITINERARIO HACIA EL SALÓN RICO POR EL BORDE ORIENTAL DE LA ZONA EXCAVADA DE MADINAT AL-ZAHRA.",
+    "junta_consultado": "2026-12-31",
+    "fecha_captura": "2026-12-31"
   }
 ]

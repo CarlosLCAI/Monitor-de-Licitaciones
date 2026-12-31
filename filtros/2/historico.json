@@ -1871,5 +1871,32 @@
     "importe_match": true,
     "fuente": "agregadas",
     "fecha_captura": "2026-12-23"
+  },
+  {
+    "folder_id": "905889/26",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Redacció del projecte i la direcció de les obres de la transformació urbana dels espais sota la C-31 inclòs en el Pla d'Actuació Integrada (PAI) Impuls Besòs i cofinançat pel Fons Europeu de Desenvolupament Regional (FEDER) en el marc del Programa Pluriregional d’Espanya 2021-2027.",
+    "updated": "2026-12-29T14:02:15.851+01:00",
+    "link": "https://contractaciopublica.cat/ca/detall-publicacio/dc2c36e2-cb06-4272-a594-f10c34d9492d/300982265",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "71240000"
+    ],
+    "pcap_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302956638/E78080FFEBC21A88648F9DC584B556F2",
+    "ppt_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302956642/A7757B57FB66FD168251360F7E1F386D",
+    "docs_adicionales": [],
+    "organo": "Àrea Metropolitana de Barcelona",
+    "importe": "160214.38",
+    "importe_num": 200257.26,
+    "fecha_limite": "2027-02-10",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "8",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "agregadas",
+    "fecha_captura": "2026-12-31"
   }
 ]

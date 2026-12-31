@@ -1085,7 +1085,7 @@
   },
   {
     "folder_id": "2026/163",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "servicio de asistencia técnica consistente en levantamiento topográfico, redacción del proyecto de ejecución, dirección de obra y coordinación de seguridad y salud. reurbanización de la calle fuente. Atajate.málaga.",
     "updated": "2026-12-04T14:11:44.851+01:00",
@@ -1117,7 +1117,10 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "perfiles",
-    "fecha_captura": "2026-12-10"
+    "fecha_captura": "2026-12-10",
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2026-12-31",
+    "estado_updated": "2026-12-30T13:58:04.923+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000383707",
