@@ -481,5 +481,41 @@
     "importe_match": true,
     "fuente": "perfiles",
     "fecha_captura": "2026-12-31"
+  },
+  {
+    "folder_id": "2026/D31000/006-302/00011",
+    "estado": "PUB",
+    "resultado": null,
+    "titulo": "Asistencia Técnica Para La Gestión De Los Planes De Actuación Integrados De La Provincia De Almería Con Asignación De Senda Financiera Feder En El Marco Del Desarrollo Sostenible, Con Cargo Al Fondo D 43SER2026",
+    "updated": "2026-12-31T14:34:56.099+01:00",
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xLXG2QX9xE8tm4eBPtV6eQ%3D%3D",
+    "es_andalucia": true,
+    "cpv_match": true,
+    "cpv_codes": [
+      "79411000"
+    ],
+    "pcap_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FAFUbvOPgPhfrK1bmyMq5U86WB1GgBXCDTSBHlZi24rmCQPHFRdTLGRrBtEprbmIyazeZxJH/dhEBOSdQosRZH9MgV/sBC34pfP8acz56MFt/o8fNevwsujgRzaBbugn",
+    "ppt_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=SZ0SFnLyaAoquDmfs%2BHQ2TPAo8jRxCpoRfxBDBRgRUStnVdJ9BllnNDtj5r/sZLMVgVN4EInBooYWeVVix9YeuKkKFxMJQUjsCW5cRh3UuyB0nvVKRzfe4rpHcnlPhSZ",
+    "docs_adicionales": [
+      {
+        "nombre": "Deuc.zip",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=pvcJ3JSFlE5Jv9jg2cl%2B2XDnRwXDxDC8wu0ossWdnp1n0jM3TFST%2BT%2B00i0aibvl7O%2Bp0d19nzQKVcEoAmBB2sjKUP52U6EHiw8JY73R//TDdQD9RyhUmzT4jZ2In4zL"
+      },
+      {
+        "nombre": "MemoriaJustificativa.pdf",
+        "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=36TRxevIx8tv/XJWGfdjogYcbNsmD2uRM5SsRZ%2BfgM03MQ1/x59R6/SszSz4qCEyugZJ3C9fwAL6gP9uncPkF6w0WX2B7VIsn%2BQakUu0gkY//q7NB2iMZvNyf0xrJmjt"
+      }
+    ],
+    "organo": "Junta de Gobierno de la Diputación Provincial de Almería",
+    "importe": "506036.08",
+    "importe_num": 418211.64,
+    "fecha_limite": "2027-01-29",
+    "tipo_contrato": "2",
+    "tipo_contrato_match": true,
+    "procedimiento": "1",
+    "procedimiento_match": true,
+    "importe_match": true,
+    "fuente": "perfiles",
+    "fecha_captura": "2027-01-01"
   }
 ]

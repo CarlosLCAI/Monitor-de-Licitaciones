@@ -1884,8 +1884,8 @@
     "cpv_codes": [
       "71240000"
     ],
-    "pcap_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302956638/E78080FFEBC21A88648F9DC584B556F2",
-    "ppt_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302956642/A7757B57FB66FD168251360F7E1F386D",
+    "pcap_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302965252/E78080FFEBC21A88648F9DC584B556F2",
+    "ppt_url": "https://contractaciopublica.cat/portal-api/descarrega-document/302965253/A7757B57FB66FD168251360F7E1F386D",
     "docs_adicionales": [],
     "organo": "Àrea Metropolitana de Barcelona",
     "importe": "160214.38",
@@ -1897,6 +1897,7 @@
     "procedimiento_match": true,
     "importe_match": true,
     "fuente": "agregadas",
-    "fecha_captura": "2026-12-31"
+    "fecha_captura": "2026-12-31",
+    "pliego_cambiado_el": "2027-01-01"
   }
 ]
