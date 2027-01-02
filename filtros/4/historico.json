@@ -15112,7 +15112,7 @@
   },
   {
     "folder_id": "P.A.03/2026",
-    "estado": "PUB",
+    "estado": "EV",
     "resultado": null,
     "titulo": "Servicio de Prevención Ajeno en las especialidades de Medicina del Trabajo y Seguridad en el Trabajo de la Fundación Pública Andaluza para la Integración Social de Personas con Enfermedad Mental. FAISEM, M.P. por procedimiento abierto sujeto a regulación armonizada.",
     "updated": "2026-12-18T20:57:57.471+01:00",
@@ -15353,7 +15353,10 @@
       },
       "fecha_analisis": "2026-12-21T12:21:36.928481+00:00",
       "solicitada_por": "ANGELA"
-    }
+    },
+    "estado_anterior": "PUB",
+    "estado_cambiado_el": "2027-01-02",
+    "estado_updated": "2026-12-31T18:41:57.242+01:00"
   },
   {
     "folder_id": "CONTR 2026 0000207746",
